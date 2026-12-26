@@ -1,1 +1,32 @@
 @import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-montserrat), system-ui, sans-serif;
+  --color-ink: #2b2b2b;
+  /* Définies par SiteShell selon la société affichée. */
+  --color-brand: var(--brand);
+  --color-brand-dark: var(--brand-dark);
+}
+
+@layer base {
+  body {
+    background: white;
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-ink);
+    outline-offset: 3px;
+  }
+}
+
+/* La forme extérieure du U des logos : plate en haut, ronde en bas. */
+@utility u-shape {
+  border-radius: 0 0 999px 999px;
+}
+
+/* Menu natif : se ferme avec Échap ou un clic à côté, sans JavaScript. */
+@utility menu-panel {
+  position: absolute;
+  inset: 4.75rem max(1rem, (100vw - 72rem) / 2 + 1rem) auto auto;
+}
