@@ -1,11 +1,13 @@
 import Image from "next/image";
-import { useTranslations } from "next-intl";
+import { useMessages, useTranslations } from "next-intl";
 import { ContactSection } from "@/components/ContactSection";
 import { ExamplePhoto } from "@/components/ExamplePhoto";
 import { MessageBuilder } from "@/components/MessageBuilder";
 import { OrderSteps } from "@/components/OrderSteps";
 import { Todo } from "@/components/Todo";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import type { MessageField } from "@/config/message-fields";
+import { quoteQuestions } from "@/data/quote-questions";
 import { BuildStages } from "./BuildStages";
 
 /** Dans l'ordre d'un chantier. TODO: liste à confirmer par les propriétaires. */
@@ -23,10 +25,18 @@ const projects = [
   { key: "upperFloor", photo: "/images/construction/upper-floor.webp", layout: "" },
 ] as const;
 
-/** Questions pour préparer la demande de prix. */
-const works = ["house", "extension", "repairs", "other"] as const;
-const startingPoints = ["idea", "land", "started"] as const;
-const ready = ["plan", "photos", "measurements"] as const;
+type AskTexts = Record<string, { label: string; short: string; options?: Record<string, string>; placeholder?: string }>;
+
+/** Associe chaque question à ses textes. */
+function getQuoteFields(texts: AskTexts): MessageField[] {
+  return quoteQuestions.map((question) => {
+    const { label, short, options = {}, placeholder = "" } = texts[question.id];
+    const base = { id: question.id, showIf: question.showIf, label, short };
+    return question.type === "text"
+      ? { ...base, type: question.type, placeholder }
+      : { ...base, type: question.type, options: question.options.map((id) => ({ id, label: options[id] })) };
+  });
+}
 
 const quoteSteps = ["describe", "talk", "price"] as const;
 
@@ -34,6 +44,7 @@ const sectionTitle = "text-3xl font-bold tracking-tight text-balance md:text-5xl
 
 export default function ConstructionHomePage() {
   const t = useTranslations("construction");
+  const askTexts = useMessages().construction.ask.fields;
   const tMessage = useTranslations("messageBuilder");
   const badge = useTranslations("examplePhoto")("label");
 
@@ -143,13 +154,7 @@ export default function ConstructionHomePage() {
         title={t("ask.title")}
         body={t("ask.body")}
         intro={t("ask.intro")}
-        fields={[
-          { id: "work", type: "one", label: t("ask.work.label"), options: works.map((key) => t(`ask.work.${key}`)) },
-          { id: "stage", type: "one", label: t("ask.stage.label"), options: startingPoints.map((key) => t(`ask.stage.${key}`)) },
-          { id: "ready", type: "many", label: t("ask.ready.label"), options: ready.map((key) => t(`ask.ready.${key}`)) },
-          { id: "place", type: "text", label: t("ask.place.label"), placeholder: t("ask.place.placeholder") },
-          { id: "size", type: "text", label: t("ask.size.label"), placeholder: t("ask.size.placeholder") },
-        ]}
+        fields={getQuoteFields(askTexts)}
         labels={{ preview: tMessage("preview"), send: tMessage("send"), privacy: tMessage("privacy") }}
       />
 
