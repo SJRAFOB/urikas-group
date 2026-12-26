@@ -297,6 +297,8 @@
       "body": "These photos were taken on our own farms.",
       "previous": "Back",
       "next": "More photos",
+      "pause": "Pause",
+      "play": "Play",
       "items": {
         "rows": {
           "caption": "Planted rows, ready for the day",

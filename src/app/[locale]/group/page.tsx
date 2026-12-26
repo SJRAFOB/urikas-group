@@ -109,7 +109,13 @@ export default function GroupHomePage() {
             alt: t(`group.photos.items.${key}.alt`),
             caption: t(`group.photos.items.${key}.caption`),
           }))}
-          labels={{ list: t("group.photos.title"), previous: t("group.photos.previous"), next: t("group.photos.next") }}
+          labels={{
+            list: t("group.photos.title"),
+            previous: t("group.photos.previous"),
+            next: t("group.photos.next"),
+            pause: t("group.photos.pause"),
+            play: t("group.photos.play"),
+          }}
         />
       </section>
 
