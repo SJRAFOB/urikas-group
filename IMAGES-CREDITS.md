@@ -19,7 +19,8 @@ Prises sur place pour Urikas Farm.
 
 ## Photos libres de droits
 
-Images d'illustration, à remplacer par de vraies photos des produits dès que possible.
+Images d'illustration, à remplacer par de vraies photos dès que possible.
+Elles ne montrent ni les maisons ni les chantiers du groupe.
 Licence : [Unsplash License](https://unsplash.com/license), usage commercial autorisé, crédit facultatif.
 
 | Image | Auteur | Source |
@@ -28,4 +29,6 @@ Licence : [Unsplash License](https://unsplash.com/license), usage commercial aut
 | `products/bell-peppers.webp` | Arthur Tseng | https://unsplash.com/photos/jiHLX4W6Klc |
 | `products/tomatoes.webp` | Martins Cardoso | https://unsplash.com/photos/DZumHRD1f1s |
 | `products/plantains.webp` | Jason Leung | https://unsplash.com/photos/5T3P1p2ZCcE |
+| `real-estate/house.webp` | Ferdinand Asakome | https://unsplash.com/photos/7W6O8y7U30s |
+| `construction/building-site.webp` | Divaris Shirichena | https://unsplash.com/photos/rpyO1YBI6bU |
 | `ice-haven/ice-block.webp` | REGINE THOLEN | https://unsplash.com/photos/XXtIJuB2XGE |

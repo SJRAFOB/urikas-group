@@ -6,6 +6,7 @@ import { sites, type SiteId } from "@/config/sites";
 import { BusinessLinks } from "./BusinessLinks";
 import { GroupStripe } from "./GroupStripe";
 import { SectionMenu } from "./SectionMenu";
+import { WhatsAppIcon } from "./WhatsAppIcon";
 
 export type SectionLink = { href: string; label: string };
 
@@ -42,10 +43,10 @@ export function SiteHeader({ site, sections = [] }: { site: SiteId; sections?: S
           )}
         </Link>
 
-        <div className="flex shrink-0 items-center gap-3">
+        <div className="flex shrink-0 items-center gap-2 xl:gap-3">
           {sections.length > 0 && (
-            <nav aria-label={t("navigation.sections")} className="mr-3 hidden lg:block">
-              <ul className="flex gap-5 text-[0.95rem] font-medium">
+            <nav aria-label={t("navigation.sections")} className="mr-2 hidden lg:block">
+              <ul className="flex gap-4 text-sm font-medium xl:gap-5 xl:text-[0.95rem]">
                 {sections.map(({ href, label }) => (
                   <li key={href}>
                     <a href={href} className="underline-offset-8 hover:underline">
@@ -62,16 +63,18 @@ export function SiteHeader({ site, sections = [] }: { site: SiteId; sections?: S
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden min-h-11 items-center rounded-md border-2 border-ink px-4 text-sm font-semibold hover:bg-ink hover:text-white sm:flex lg:hidden xl:flex"
+              className="flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-md border-2 border-ink text-sm font-semibold hover:bg-ink hover:text-white sm:px-3"
             >
-              {t("navigation.whatsapp")}
+              <WhatsAppIcon />
+              {/* Téléphone : icône seule, le texte reste lu par les lecteurs d'écran. */}
+              <span className="sr-only sm:not-sr-only">{t("navigation.whatsapp")}</span>
             </a>
           )}
 
           <button
             type="button"
             popoverTarget="business-menu"
-            className="min-h-11 rounded-md bg-brand-dark px-4 text-sm font-semibold text-white hover:bg-ink"
+            className="min-h-11 rounded-md bg-brand-dark px-3 text-sm whitespace-nowrap xl:px-4 font-semibold text-white hover:bg-ink"
           >
             <span className="lg:hidden">{t("navigation.menu")}</span>
             <span className="hidden lg:inline">{t("navigation.businesses")}</span>

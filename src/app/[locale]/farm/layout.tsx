@@ -2,7 +2,7 @@ import { useTranslations } from "next-intl";
 import { SiteShell } from "@/components/SiteShell";
 import { getSiteMetadata } from "@/config/metadata";
 
-const sectionIds = ["products", "poultry", "how-to-order", "restaurants", "our-farm", "contact"] as const;
+const sectionIds = ["products", "poultry", "how-to-order", "restaurants", "our-farm", "market", "contact"] as const;
 
 export const generateMetadata = () => getSiteMetadata("farm");
 

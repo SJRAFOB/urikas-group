@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { sites, businessIds, getLinkedSites } from "./sites";
 
@@ -19,8 +20,8 @@ describe("couleurs des sites", () => {
   it.each(Object.entries(sites))("%s : le texte blanc reste lisible", (_id, site) => {
     expect(contrast(site.brandDark, "#FFFFFF")).toBeGreaterThanOrEqual(4.5);
     expect(contrast(site.accent, "#FFFFFF")).toBeGreaterThanOrEqual(4.5);
-    // Les cases portent un grand texte gras : le minimum est de 3.
-    expect(contrast(site.tile, site.onTile)).toBeGreaterThanOrEqual(3);
+    // Les cases portent aussi du petit texte : le minimum est de 4.5.
+    expect(contrast(site.tile, site.onTile)).toBeGreaterThanOrEqual(4.5);
   });
 });
 
@@ -32,5 +33,11 @@ describe("getLinkedSites", () => {
 
   it("montre les quatre sociétés sur le site du groupe", () => {
     expect(getLinkedSites("group")).toEqual([...businessIds]);
+  });
+});
+
+describe("images de partage", () => {
+  it.each(Object.values(sites).map((site) => site.logo))("%s a une image", (logo) => {
+    expect(existsSync(`public/share/${logo}.jpg`)).toBe(true);
   });
 });

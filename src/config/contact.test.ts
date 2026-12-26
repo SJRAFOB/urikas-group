@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { getWhatsAppUrl, whatsappNumber } from "./contact";
+import { getPhoneUrl, getWhatsAppUrl, whatsappNumber } from "./contact";
 
 describe("getWhatsAppUrl", () => {
   it("garde seulement les chiffres et encode le message", () => {
@@ -11,6 +11,12 @@ describe("getWhatsAppUrl", () => {
   it("ne crée aucun lien sans numéro", () => {
     expect(getWhatsAppUrl(null, "Hello")).toBeNull();
     expect(getWhatsAppUrl("  ", "Hello")).toBeNull();
+  });
+});
+
+describe("getPhoneUrl", () => {
+  it("garde le + et les chiffres", () => {
+    expect(getPhoneUrl("+000 (00) 000-0000")).toBe("tel:+000000000000");
   });
 });
 

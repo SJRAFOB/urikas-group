@@ -30,7 +30,7 @@
     "home": "{site}, home page",
     "menu": "Menu",
     "sections": "On this page",
-    "businesses": "Our businesses",
+    "businesses": "Our websites",
     "whatsapp": "WhatsApp"
   },
   "footer": {
@@ -50,7 +50,8 @@
     "unit": "TODO: unit",
     "whatsapp": "TODO: WhatsApp number",
     "marketDays": "TODO: market days and hours",
-    "marketPlace": "TODO: market name and area"
+    "marketPlace": "TODO: market name and area",
+    "availability": "TODO: availability"
   },
   "whatsapp": {
     "action": "Message us on WhatsApp"
@@ -59,9 +60,10 @@
     "nav": {
       "products": "Products",
       "poultry": "Poultry",
-      "how-to-order": "How to order",
+      "how-to-order": "Order",
       "restaurants": "Restaurants",
       "our-farm": "Our farm",
+      "market": "Market",
       "contact": "Contact"
     },
     "hero": {
@@ -114,7 +116,7 @@
           "photoAlt": "Green plantains"
         }
       },
-      "body": "What we grow changes with the season. Each product shows whether it is available now."
+      "body": "What we sell changes with the season. Write to us to know what is available."
     },
     "restaurants": {
       "title": "Cooking for a restaurant?",
@@ -172,15 +174,15 @@
       "steps": {
         "choose": {
           "title": "Choose your products",
-          "body": "Look at what is available and decide how much you need."
+          "body": "Decide which products you need, and how much of each."
         },
         "message": {
           "title": "Send us a message",
-          "body": "Write to us on WhatsApp. We confirm the price and the quantity with you."
+          "body": "Write to us on WhatsApp. We confirm what is available, the price and how to pay."
         },
         "receive": {
           "title": "Delivery or pickup",
-          "body": "We deliver in Ibadan and Lagos, or you come and collect your order. You pay when you receive it."
+          "body": "We deliver in Ibadan and Lagos, or you come and collect your order."
         }
       }
     }
@@ -189,5 +191,9 @@
     "title": "Contact us",
     "body": "Send us a message on WhatsApp. One number for the whole Urikas Group.",
     "message": "Hello {site}, I have a question."
+  },
+  "group": {
+    "businesses": "Our businesses",
+    "illustrationNote": "The ice, house and building site photos are illustrations. They do not show our own work."
   }
 }

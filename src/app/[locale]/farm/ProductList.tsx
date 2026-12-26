@@ -43,7 +43,7 @@ function Product({ product: { id, price, unit, status, color } }: { product: Far
           )}
         </p>
         <p className={`mt-2 font-semibold ${status === "available" ? "text-brand-dark" : ""}`}>
-          {t(`status.${status}`)}
+          {status ? t(`status.${status}`) : <Todo>{todo("availability")}</Todo>}
         </p>
       </div>
     </li>

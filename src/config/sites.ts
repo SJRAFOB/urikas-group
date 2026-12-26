@@ -29,7 +29,7 @@ type SiteConfig = {
   brandDark: string;
   /** Couleur des boutons d'action, avec texte blanc. */
   accent: string;
-  /** Fond et texte de la case de la société, au-dessus du pied de page. */
+  /** Fond et texte de la case de la société. Orange foncé pour Real Estate : le texte blanc reste lisible. */
   tile: string;
   onTile: string;
 };
@@ -53,7 +53,7 @@ export const sites: Record<SiteId, SiteConfig> = {
   "real-estate": {
     subdomain: "realestate", logo: "real-estate",
     brand: "#C4622D", brandDark: "#9C4518", accent: "#9C4518",
-    tile: "#C4622D", onTile: "#FFFFFF",
+    tile: "#B85726", onTile: "#FFFFFF",
   },
   construction: {
     subdomain: "construction", logo: "construction",

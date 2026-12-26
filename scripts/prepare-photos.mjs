@@ -34,6 +34,8 @@ const stockPhotos = [
   { name: "products/bell-peppers", id: "jiHLX4W6Klc", author: "Arthur Tseng", photo: "1769515370665-b6776f12b190" },
   { name: "products/tomatoes", id: "DZumHRD1f1s", author: "Martins Cardoso", photo: "1767978529638-ff1faefa00c5" },
   { name: "products/plantains", id: "5T3P1p2ZCcE", author: "Jason Leung", photo: "1774125364917-5980fa2fba54", crop: [0.1, 0.42, 0.58, 0.58] },
+  { name: "real-estate/house", id: "7W6O8y7U30s", author: "Ferdinand Asakome", photo: "1643297551340-19d8ad4f20ad" },
+  { name: "construction/building-site", id: "rpyO1YBI6bU", author: "Divaris Shirichena", photo: "1787672357652-b1c8c1d17dc8" },
   { name: "ice-haven/ice-block", id: "XXtIJuB2XGE", author: "REGINE THOLEN", photo: "1775126703312-b25d1ece9cbb" },
 ];
 
@@ -77,6 +79,22 @@ await Promise.all(stockPhotos.filter(isMissing).map(async (photo) => {
   await save(Buffer.from(await response.arrayBuffer()), photo, 1200);
 }));
 
+// Images de partage (WhatsApp, Facebook) : logo sur fond blanc et bande de couleur.
+const shareColors = {
+  group: "#2B2B2B", farm: "#1F6F3F", "ice-haven": "#3BA7D9", "real-estate": "#C4622D", construction: "#E8A317",
+};
+await mkdir("public/share", { recursive: true });
+await Promise.all(Object.entries(shareColors).map(async ([site, color]) => {
+  const logo = await sharp(`public/logos/${site}/logo-complet-fond-blanc.jpg`)
+    .resize({ width: 1000, height: 480, fit: "inside" })
+    .toBuffer();
+  const band = await sharp({ create: { width: 1200, height: 40, channels: 3, background: color } }).png().toBuffer();
+  await sharp({ create: { width: 1200, height: 630, channels: 3, background: "#FFFFFF" } })
+    .composite([{ input: logo, gravity: "center" }, { input: band, gravity: "south" }])
+    .jpeg({ quality: 85 })
+    .toFile(`public/share/${site}.jpg`);
+}));
+
 const link = (id) => `https://unsplash.com/photos/${id}`;
 await writeFile(
   "IMAGES-CREDITS.md",
@@ -92,7 +110,8 @@ ${farmPhotos.map(({ name }) => `- \`${name}.webp\``).join("\n")}
 
 ## Photos libres de droits
 
-Images d'illustration, à remplacer par de vraies photos des produits dès que possible.
+Images d'illustration, à remplacer par de vraies photos dès que possible.
+Elles ne montrent ni les maisons ni les chantiers du groupe.
 Licence : [Unsplash License](https://unsplash.com/license), usage commercial autorisé, crédit facultatif.
 
 | Image | Auteur | Source |

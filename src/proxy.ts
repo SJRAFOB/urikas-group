@@ -13,5 +13,5 @@ export function proxy(request: NextRequest) {
 
 export const config = {
   // Les fichiers statiques sont communs à tous les sites : on ne les réécrit pas.
-  matcher: ["/((?!_next/static|_next/image|logos/|images/).*)"],
+  matcher: ["/((?!_next/static|_next/image|logos/|images/|share/).*)"],
 };

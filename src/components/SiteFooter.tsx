@@ -21,7 +21,7 @@ export function SiteFooter({ site }: { site: SiteId }) {
         <ul className="grid grid-cols-2 lg:grid-cols-4">
           {getLinkedSites(site).map((id) => (
             <li key={id} className="flex flex-col" style={{ background: sites[id].tile, color: sites[id].onTile }}>
-              {id === "group" && <GroupStripe onDark />}
+              {id === "group" && <GroupStripe />}
               <a
                 href={getSiteUrl(id)}
                 className="flex min-h-32 flex-1 items-end p-4 text-xl font-bold leading-tight underline-offset-4 outline-offset-[-6px] hover:underline focus-visible:outline-current sm:p-6 lg:min-h-40"

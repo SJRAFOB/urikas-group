@@ -7,7 +7,8 @@ export type FarmProduct = {
   /** Prix en naira. null : pas encore connu. */
   price: number | null;
   unit: ProductUnit | null;
-  status: ProductStatus;
+  /** null : pas encore confirmée. */
+  status: ProductStatus | null;
   /** Couleur de fond de la fiche, tirée du produit. */
   color: string;
 };
@@ -17,11 +18,11 @@ export type FarmProduct = {
  * TODO: prix, unités et disponibilités à confirmer avec les propriétaires.
  */
 export const farmProducts: FarmProduct[] = [
-  { id: "peppers", price: null, unit: "kg", status: "available", color: "#F9D3CB" },
-  { id: "bell-peppers", price: null, unit: null, status: "available", color: "#FFE79A" },
-  { id: "tomatoes", price: null, unit: null, status: "available", color: "#FBC4B8" },
-  { id: "corn", price: null, unit: null, status: "available", color: "#FAD98B" },
-  { id: "plantains", price: null, unit: null, status: "available", color: "#CFE3B4" },
+  { id: "peppers", price: null, unit: "kg", status: null, color: "#F9D3CB" },
+  { id: "bell-peppers", price: null, unit: null, status: null, color: "#FFE79A" },
+  { id: "tomatoes", price: null, unit: null, status: null, color: "#FBC4B8" },
+  { id: "corn", price: null, unit: null, status: null, color: "#FAD98B" },
+  { id: "plantains", price: null, unit: null, status: null, color: "#CFE3B4" },
 ];
 
 /** Élevage : présenté sur le site, sans prix ni panier pour l'instant. */
