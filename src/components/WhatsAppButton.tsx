@@ -13,7 +13,7 @@ export function WhatsAppButton({ message, label }: { message: string; label?: st
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex min-h-12 items-center rounded-md bg-white px-6 font-semibold text-ink outline-2 -outline-offset-2 outline-ink hover:bg-ink hover:text-white"
+      className="inline-flex min-h-12 items-center press rounded-full bg-white px-6 font-semibold text-ink outline-2 -outline-offset-2 outline-ink hover:bg-ink hover:text-white"
     >
       {label ?? t("whatsapp.action")}
     </a>

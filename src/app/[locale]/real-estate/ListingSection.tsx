@@ -23,9 +23,9 @@ export function ListingSection({ id, offer, className = "" }: { id: string; offe
         {houses.length === 0 ? (
           <p className="text-lg">{t("empty")}</p>
         ) : (
-          <ul className="grid gap-6 sm:grid-cols-2">
+          <ul className="rise-list grid gap-6 sm:grid-cols-2">
             {houses.map((house) => (
-              <li key={house.id} className="flex flex-col bg-white text-ink">
+              <li key={house.id} className="flex flex-col rounded-card bg-white p-2 text-ink">
                 <HouseGallery
                   badge={badge}
                   photos={[
@@ -37,7 +37,7 @@ export function ListingSection({ id, offer, className = "" }: { id: string; offe
                     })),
                   ]}
                 />
-                <div className="flex grow flex-col p-5 md:p-6">
+                <div className="flex grow flex-col p-4 md:p-5">
                   <h3 className="text-xl font-bold">{t(`${offer}.example`)}</h3>
                   <dl className="mt-4 mb-6 grid gap-3">
                     {facts.map((fact) => (

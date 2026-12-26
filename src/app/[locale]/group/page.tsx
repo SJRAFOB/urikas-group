@@ -43,20 +43,20 @@ export default function GroupHomePage() {
 
   return (
     <>
-      <section className="mx-auto max-w-6xl px-4 pt-14 pb-12 md:pt-20 md:pb-16">
+      <section className="enter mx-auto max-w-6xl px-4 pt-14 pb-12 md:pt-20 md:pb-16">
         <h1 className="text-5xl font-bold leading-none tracking-tight md:text-7xl">{t("sites.group.name")}</h1>
         <p className="mt-6 max-w-[44ch] text-lg leading-relaxed md:text-xl">{t("sites.group.summary")}</p>
       </section>
 
       <section aria-label={t("group.businesses")}>
-        <ul className="grid sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="enter grid gap-4 px-4 sm:grid-cols-2 lg:grid-cols-4">
           {businessIds.map((id, index) => (
-            <li key={id} style={{ background: sites[id].tile, color: sites[id].onTile }}>
+            <li key={id} className="lift rounded-card" style={{ background: sites[id].tile, color: sites[id].onTile }}>
               <a
                 href={getSiteUrl(id)}
-                className="group flex h-full flex-col px-6 pb-10 outline-offset-[-8px] focus-visible:outline-current"
+                className="group flex h-full flex-col rounded-card px-5 pt-5 pb-9 outline-offset-[-8px] focus-visible:outline-current"
               >
-                <div className="u-shape relative mx-auto aspect-[4/5] w-full max-w-72 overflow-hidden">
+                <div className="u-arch photo-zoom relative mx-auto aspect-[4/5] w-full max-w-72 overflow-clip">
                   <Image
                     src={photos[id]}
                     alt=""
@@ -80,12 +80,12 @@ export default function GroupHomePage() {
 
       <section id="needs" className="mx-auto max-w-6xl px-4 pt-20">
         <h2 className={sectionTitle}>{t("group.needs.title")}</h2>
-        <ul className="mt-10 grid gap-3">
+        <ul className="rise-list mt-10 grid gap-3">
           {needs.map(({ site, section }) => (
             <li key={site}>
               <a
                 href={new URL(`#${section}`, getSiteUrl(site)).href}
-                className="group grid grid-cols-[3rem_1fr] items-center gap-x-5 bg-white p-4 md:grid-cols-[3.5rem_1fr_auto] md:p-5"
+                className="group grid grid-cols-[3rem_1fr] items-center lift gap-x-5 rounded-card bg-white p-4 md:grid-cols-[3.5rem_1fr_auto] md:p-5"
               >
                 <Image src={`/logos/${sites[site].logo}/icone-1024.png`} alt="" width={56} height={56} className="max-md:row-span-2" />
                 <span className="text-xl font-bold underline-offset-4 group-hover:underline md:text-2xl">
@@ -113,15 +113,15 @@ export default function GroupHomePage() {
         />
       </section>
 
-      <section id="about" className="mt-20 bg-ink text-white">
+      <section id="about" className="panel mt-20 bg-ink text-white">
         <div className="grid lg:grid-cols-2">
-          <div className="relative min-h-72 lg:order-2">
+          <div className="photo-zoom panel relative m-3 min-h-72 overflow-clip md:m-4 lg:order-2">
             <Image
               src="/images/farm/sunrise-rows.webp"
               alt={t("group.about.photoAlt")}
               fill
               sizes="(min-width: 1024px) 50vw, 100vw"
-              className="object-cover"
+              className="photo-drift object-cover"
             />
           </div>
           <div className="px-4 py-16 lg:ml-auto lg:w-full lg:max-w-[36rem] lg:py-24 lg:pr-14">
@@ -137,10 +137,10 @@ export default function GroupHomePage() {
 
       <section id="questions" className="mx-auto max-w-6xl px-4 pt-20">
         <h2 className={sectionTitle}>{t("group.questions.title")}</h2>
-        <div className="mt-10 grid gap-3">
+        <div className="rise-list mt-10 grid gap-3">
           {questions.map((key) => (
-            <details key={key} name="group-questions" className="group bg-white">
-              <summary className="flex min-h-16 cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-xl font-bold [&::-webkit-details-marker]:hidden">
+            <details key={key} name="group-questions" className="group rounded-card bg-white">
+              <summary className="flex min-h-16 cursor-pointer list-none items-center rounded-card justify-between gap-4 px-5 py-4 text-xl font-bold [&::-webkit-details-marker]:hidden">
                 {t(`group.questions.items.${key}.question`)}
                 {/* Le « + » tourne et devient une croix quand la réponse est ouverte. */}
                 <span aria-hidden className="text-3xl leading-none transition-transform group-open:rotate-45 motion-reduce:transition-none">

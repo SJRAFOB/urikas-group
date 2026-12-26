@@ -8,7 +8,7 @@ export function Markets() {
   const t = useTranslations("farm.market");
 
   return (
-    <section id="market" className="bg-brand-dark text-white">
+    <section id="market" className="panel bg-brand-dark text-white">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-16 md:py-20 lg:grid-cols-[1fr_1.8fr] lg:gap-14">
         <div>
           <h2 className="text-3xl font-bold tracking-tight text-balance md:text-5xl">{t("title")}</h2>
@@ -20,15 +20,15 @@ export function Markets() {
           </div>
           <p className="mt-10 max-w-[40ch] text-sm">{t("photoNote")}</p>
         </div>
-        <ul className="grid gap-4">
+        <ul className="rise-list grid gap-4">
           {markets.map((market) => (
-            <li key={market.id} className="relative flex min-h-56 items-end overflow-hidden md:min-h-64">
+            <li key={market.id} className="photo-zoom relative flex min-h-56 items-end overflow-clip rounded-card md:min-h-64">
               <Image
                 src={`/images/markets/${market.id}.webp`}
                 alt=""
                 fill
                 sizes="(min-width: 1024px) 690px, 100vw"
-                className="object-cover object-[50%_85%]"
+                className="photo-drift object-cover object-[50%_85%]"
               />
               {/* Voile sombre en bas : le nom reste lisible, l'étal reste visible en haut. */}
               <div aria-hidden className="absolute inset-0 bg-linear-to-t from-black/85 via-black/35 to-transparent" />
@@ -39,7 +39,7 @@ export function Markets() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={t("findOnMapOf", { name: t(`items.${market.id}`) })}
-                  className="inline-flex min-h-12 shrink-0 items-center self-start rounded-md bg-white px-6 font-semibold text-ink hover:bg-ink hover:text-white focus-visible:outline-white sm:self-auto"
+                  className="inline-flex min-h-12 shrink-0 items-center self-start press rounded-full bg-white px-6 font-semibold text-ink hover:bg-ink hover:text-white focus-visible:outline-white sm:self-auto"
                 >
                   {t("findOnMap")}
                 </a>

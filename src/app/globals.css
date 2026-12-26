@@ -7,6 +7,9 @@
   --color-brand: var(--brand);
   --color-brand-dark: var(--brand-dark);
   --color-accent: var(--accent);
+  /* Un cadre avec 0.5rem de marge intérieure (p-2) et sa photo ont des arrondis parallèles. */
+  --radius-card: 1.75rem;
+  --radius-photo: 1.25rem;
 }
 
 @layer base {
@@ -37,10 +40,48 @@
   border-radius: 0 0 999px 999px;
 }
 
+/* Le même U dans un cadre : le haut est arrondi aussi. --u-curve = largeur / 2 / hauteur, pour un bas bien rond. */
+@utility u-arch {
+  border-radius: var(--radius-photo) var(--radius-photo) 50% 50% / var(--radius-photo) var(--radius-photo) var(--u-curve, 40%) var(--u-curve, 40%);
+}
+
+/* Grande bande de couleur sur toute la largeur, coins arrondis. */
+@utility panel {
+  border-radius: clamp(1.75rem, 5vw, 4rem);
+}
+
+@utility panel-top {
+  border-radius: clamp(1.75rem, 5vw, 4rem) clamp(1.75rem, 5vw, 4rem) 0 0;
+}
+
 /* Menu natif : se ferme avec Échap ou un clic à côté, sans JavaScript. */
 @utility menu-panel {
   position: fixed;
   inset: 5.25rem max(1rem, (100vw - 72rem) / 2 + 1rem) auto auto;
+  opacity: 0;
+
+  &:popover-open {
+    opacity: 1;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    transform-origin: top right;
+    scale: 0.94;
+    transition:
+      opacity 180ms ease-out,
+      scale 260ms cubic-bezier(0.22, 1, 0.36, 1),
+      display 260ms allow-discrete,
+      overlay 260ms allow-discrete;
+
+    &:popover-open {
+      scale: 1;
+
+      @starting-style {
+        opacity: 0;
+        scale: 0.94;
+      }
+    }
+  }
 }
 
 /* Grande version du U, pour une photo sur toute la largeur. */
@@ -76,5 +117,191 @@
 @keyframes photo-fade {
   from {
     opacity: 0;
+  }
+}
+
+/* Arrivée des textes en haut de page, l'un après l'autre. */
+@utility enter {
+  @media (prefers-reduced-motion: no-preference) {
+    & > * {
+      animation: enter 800ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+    }
+    & > :nth-child(2) {
+      animation-delay: 120ms;
+    }
+    & > :nth-child(3) {
+      animation-delay: 240ms;
+    }
+    & > :nth-child(4) {
+      animation-delay: 360ms;
+    }
+  }
+}
+
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+}
+
+/*
+ * Les cadres d'une liste montent quand ils entrent dans l'écran, avec un léger décalage entre voisins.
+ * L'animation suit le défilement, sans JavaScript. Un navigateur qui ne la connaît pas montre tout, sans mouvement.
+ * Attention : un parent en overflow-hidden la bloque, utiliser overflow-clip.
+ */
+@utility rise-list {
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      & > * {
+        animation: rise linear both;
+        animation-timeline: view();
+        animation-range: entry 0rem entry 8rem;
+      }
+      & > :nth-child(4n + 2) {
+        animation-range: entry 1rem entry 9rem;
+      }
+      & > :nth-child(4n + 3) {
+        animation-range: entry 2rem entry 10rem;
+      }
+      & > :nth-child(4n + 4) {
+        animation-range: entry 3rem entry 11rem;
+      }
+    }
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(4rem) scale(0.94);
+  }
+}
+
+/* La photo se resserre lentement pendant qu'elle traverse l'écran. */
+@utility photo-drift {
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      animation: photo-drift linear both;
+      animation-timeline: view();
+    }
+  }
+}
+
+@keyframes photo-drift {
+  from {
+    transform: scale(1.18);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+/* La photo s'approche quand la souris passe sur elle ou sur son lien. */
+@utility photo-zoom {
+  @media (prefers-reduced-motion: no-preference) and (hover: hover) {
+    & img {
+      transition: scale 700ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    &:hover img,
+    a:hover & img {
+      scale: 1.07;
+    }
+  }
+}
+
+/* Un cadre cliquable se soulève sous la souris. */
+@utility lift {
+  @media (prefers-reduced-motion: no-preference) and (hover: hover) {
+    transition:
+      translate 350ms cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 350ms ease-out;
+
+    &:hover {
+      translate: 0 -0.4rem;
+      box-shadow: 0 1.4rem 2rem -1.2rem rgb(43 43 43 / 0.55);
+    }
+  }
+}
+
+/* Un bouton répond au doigt et à la souris. */
+@utility press {
+  transition:
+    background-color 200ms ease-out,
+    color 200ms ease-out;
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition:
+      background-color 200ms ease-out,
+      color 200ms ease-out,
+      scale 250ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+    @media (hover: hover) {
+      &:hover {
+        scale: 1.04;
+      }
+    }
+    &:active {
+      scale: 0.95;
+    }
+  }
+}
+
+/* Les quatre couleurs du groupe se déroulent en haut de la page. */
+@utility unroll {
+  @media (prefers-reduced-motion: no-preference) {
+    transform-origin: left;
+    animation: unroll 1100ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+}
+
+@keyframes unroll {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+/* Bouton WhatsApp : trois ondes après l'arrivée sur la page, puis plus rien. */
+@utility ring-call {
+  @media (prefers-reduced-motion: no-preference) {
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      border-radius: 999px;
+      background: #25d366;
+      opacity: 0;
+      animation: ring-call 1500ms ease-out 2500ms 3;
+    }
+  }
+}
+
+@keyframes ring-call {
+  from {
+    opacity: 0.7;
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.9);
+  }
+}
+
+/* Les réponses s'ouvrent en douceur. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (interpolate-size: allow-keywords) {
+    details {
+      interpolate-size: allow-keywords;
+    }
+    details::details-content {
+      height: 0;
+      overflow: clip;
+      transition:
+        height 350ms cubic-bezier(0.22, 1, 0.36, 1),
+        content-visibility 350ms allow-discrete;
+    }
+    details[open]::details-content {
+      height: auto;
+    }
   }
 }

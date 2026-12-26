@@ -57,9 +57,9 @@ export default function ConstructionHomePage() {
 
   return (
     <>
-      <section className="bg-brand">
+      <section className="rounded-b-[clamp(1.75rem,5vw,4rem)] bg-brand">
         <div className="mx-auto grid max-w-6xl gap-10 px-4 md:grid-cols-[1.1fr_1fr] md:gap-14">
-          <div className="order-2 pb-14 md:order-1 md:self-center md:py-10">
+          <div className="enter order-2 pb-14 md:order-1 md:self-center md:py-10">
             <h1 className="max-w-[12ch] text-4xl font-bold leading-[1.05] tracking-tight text-balance md:text-6xl lg:text-7xl">
               {t("hero.title")}
             </h1>
@@ -67,7 +67,7 @@ export default function ConstructionHomePage() {
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <a
                 href="#quote"
-                className="inline-flex min-h-12 items-center rounded-md bg-accent px-6 font-semibold text-white hover:bg-white hover:text-ink"
+                className="inline-flex min-h-12 items-center press rounded-full bg-accent px-6 font-semibold text-white hover:bg-white hover:text-ink"
               >
                 {t("hero.action")}
               </a>
@@ -75,7 +75,7 @@ export default function ConstructionHomePage() {
             </div>
           </div>
           {/* La photo descend sous la bande jaune sur ordinateur. */}
-          <div className="u-shape relative order-1 mx-auto aspect-[4/5] w-full max-w-64 overflow-hidden border-x-8 border-b-8 border-ink bg-white md:order-2 md:-mb-20 md:max-w-md md:border-x-12 md:border-b-12">
+          <div className="u-shape relative order-1 mx-auto aspect-[4/5] w-full max-w-64 overflow-clip border-x-8 border-b-8 border-ink bg-white md:order-2 md:-mb-20 md:max-w-md md:border-x-12 md:border-b-12">
             <Image
               src="/images/construction/building-site.webp"
               alt={t("hero.photoAlt")}
@@ -94,20 +94,20 @@ export default function ConstructionHomePage() {
         <p className="mt-5">
           <Todo>{t("services.todo")}</Todo>
         </p>
-        <ul className="mt-10 grid gap-x-5 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="rise-list mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {services.map((service) => (
-            <li key={service} className="border-t-8 border-brand">
-              <div className="relative aspect-[4/3]">
+            <li key={service} className="rounded-card bg-white p-2 pb-6">
+              <div className="photo-zoom relative aspect-[4/3] overflow-clip rounded-photo">
                 <Image
                   src={`/images/construction/${service}.webp`}
                   alt=""
                   fill
                   sizes="(min-width: 1024px) 265px, (min-width: 640px) 50vw, 100vw"
-                  className="object-cover"
+                  className="photo-drift object-cover"
                 />
               </div>
-              <h3 className="mt-5 text-xl font-bold">{t(`services.items.${service}.title`)}</h3>
-              <p className="mt-2 max-w-[40ch] leading-relaxed">{t(`services.items.${service}.body`)}</p>
+              <h3 className="mt-5 px-3 text-xl font-bold">{t(`services.items.${service}.title`)}</h3>
+              <p className="mt-2 max-w-[40ch] px-3 leading-relaxed">{t(`services.items.${service}.body`)}</p>
             </li>
           ))}
         </ul>
@@ -128,11 +128,11 @@ export default function ConstructionHomePage() {
         />
       </section>
 
-      <section id="projects" className="mt-20 bg-brand-dark text-white">
+      <section id="projects" className="panel mt-20 bg-brand-dark text-white">
         <div className="mx-auto max-w-6xl px-4 py-16 md:py-20">
           <h2 className={sectionTitle}>{t("projects.title")}</h2>
           <p className="mt-5 max-w-[52ch] text-lg leading-relaxed">{t("projects.body")}</p>
-          <ul className="mt-10 grid gap-5 md:grid-cols-3">
+          <ul className="rise-list mt-10 grid gap-5 md:grid-cols-3">
             {projects.map(({ key, photo, layout }) => (
               <li key={key} className={`flex flex-col ${layout}`}>
                 <ExamplePhoto
@@ -165,8 +165,8 @@ export default function ConstructionHomePage() {
         labels={builder.labels}
       />
 
-      <div className="relative h-72 md:h-[26rem]">
-        <Image src="/images/construction/sketch.webp" alt={t("ask.photoAlt")} fill sizes="100vw" className="object-cover" />
+      <div className="panel relative mt-4 h-72 overflow-clip md:h-[26rem]">
+        <Image src="/images/construction/sketch.webp" alt={t("ask.photoAlt")} fill sizes="100vw" className="photo-drift object-cover" />
       </div>
 
       <div className="mx-auto grid max-w-6xl gap-16 px-4 pt-20 md:grid-cols-2">
