@@ -16,9 +16,6 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    env:
-      NEXT_PUBLIC_BASE_PATH: /urikas-group
-      NEXT_PUBLIC_ROOT_DOMAIN: sjrafob.github.io
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -29,8 +26,11 @@ jobs:
       - run: npm test
       # Ces fichiers ont besoin d'un serveur : retirés de cette copie seulement.
       - run: rm -r src/app/\[locale\]/*/\[...rest\] "src/app/[locale]/admin" src/proxy.ts
-      - run: npm run build
-      - run: node scripts/finish-demo.mjs
+      # Adresses de la démonstration : après les tests, qui vérifient le vrai site.
+      - run: npm run build && node scripts/finish-demo.mjs
+        env:
+          NEXT_PUBLIC_BASE_PATH: /urikas-group
+          NEXT_PUBLIC_ROOT_DOMAIN: sjrafob.github.io
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out
