@@ -32,6 +32,9 @@ Licence : [Unsplash License](https://unsplash.com/license), usage commercial aut
 | `products/plantains.webp` | Jason Leung | https://unsplash.com/photos/5T3P1p2ZCcE |
 | `products/cucumbers.webp` | Harshal S. Hirve | https://unsplash.com/photos/2GiRcLP_jkI |
 | `products/watermelons.webp` | Inbal Cohen | https://unsplash.com/photos/2TYrR2IB72s |
+| `markets/bodija.webp` | Tunde Buremo | https://unsplash.com/photos/cnVn4Gg4b00 |
+| `markets/ogere.webp` | Omotayo Tajudeen | https://unsplash.com/photos/ME416b6sp2I |
+| `markets/ojaOba.webp` | sheyi owolabi | https://unsplash.com/photos/tLZU4kcF058 |
 | `real-estate/house.webp` | Ferdinand Asakome | https://unsplash.com/photos/7W6O8y7U30s |
 | `construction/building-site.webp` | Divaris Shirichena | https://unsplash.com/photos/rpyO1YBI6bU |
 | `ice-haven/ice-block.webp` | REGINE THOLEN | https://unsplash.com/photos/XXtIJuB2XGE |

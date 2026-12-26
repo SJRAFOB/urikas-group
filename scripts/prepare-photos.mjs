@@ -37,6 +37,10 @@ const stockPhotos = [
   { name: "products/plantains", id: "5T3P1p2ZCcE", author: "Jason Leung", photo: "1774125364917-5980fa2fba54", crop: [0.1, 0.42, 0.58, 0.58] },
   { name: "products/cucumbers", id: "2GiRcLP_jkI", author: "Harshal S. Hirve", photo: "1449300079323-02e209d9d3a6" },
   { name: "products/watermelons", id: "2TYrR2IB72s", author: "Inbal Cohen", photo: "1563015181-85d2e7c46e20" },
+  // Marchés : recadrés sur les étals, sans visage reconnaissable.
+  { name: "markets/bodija", id: "cnVn4Gg4b00", author: "Tunde Buremo", photo: "1734255026082-82fdc81991f0", crop: [0, 0.62, 1, 0.38] },
+  { name: "markets/ogere", id: "ME416b6sp2I", author: "Omotayo Tajudeen", photo: "1585540083814-ea6ee8af9e4f", crop: [0, 0.46, 1, 0.54] },
+  { name: "markets/ojaOba", id: "tLZU4kcF058", author: "sheyi owolabi", photo: "1565958923272-e96dbb1e8414" },
   { name: "real-estate/house", id: "7W6O8y7U30s", author: "Ferdinand Asakome", photo: "1643297551340-19d8ad4f20ad" },
   { name: "construction/building-site", id: "rpyO1YBI6bU", author: "Divaris Shirichena", photo: "1787672357652-b1c8c1d17dc8" },
   { name: "ice-haven/ice-block", id: "XXtIJuB2XGE", author: "REGINE THOLEN", photo: "1775126703312-b25d1ece9cbb" },
