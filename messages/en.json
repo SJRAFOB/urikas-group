@@ -651,8 +651,8 @@
       }
     },
     "areas": {
-      "title": "Where our houses are",
-      "body": "We are based in Ibadan.",
+      "title": "We are based in Ibadan",
+      "body": "Tell us which part of the city you like, and we tell you what we have.",
       "todo": "TODO: areas of the city we cover",
       "caption": "Bodija, Ibadan",
       "photoAlt": "Bodija, a district of Ibadan, seen from above"
