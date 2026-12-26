@@ -3,6 +3,7 @@ import { useMessages, useTranslations } from "next-intl";
 import { ContactSection } from "@/components/ContactSection";
 import { MessageBuilder } from "@/components/MessageBuilder";
 import { OrderSteps } from "@/components/OrderSteps";
+import { Questions } from "@/components/Questions";
 import { Todo } from "@/components/Todo";
 import { ListingSection } from "./ListingSection";
 
@@ -19,6 +20,7 @@ const visitSteps = ["choose", "message", "visit"] as const;
 
 export default function RealEstateHomePage() {
   const t = useTranslations("realEstate");
+  const commonQuestions = Object.values(useMessages().realEstate.questions.items);
   const { messageBuilder: builder } = useMessages();
 
   return (
@@ -102,6 +104,8 @@ export default function RealEstateHomePage() {
           </div>
         </div>
       </section>
+
+      <Questions title={t("questions.title")} items={commonQuestions} />
 
       <div className="mx-auto max-w-6xl px-4 pt-20">
         <ContactSection site="real-estate" />

@@ -4,10 +4,11 @@ import { ContactSection } from "@/components/ContactSection";
 import { ExamplePhoto } from "@/components/ExamplePhoto";
 import { MessageBuilder } from "@/components/MessageBuilder";
 import { OrderSteps } from "@/components/OrderSteps";
+import { Questions } from "@/components/Questions";
 import { Todo } from "@/components/Todo";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
-import type { MessageField } from "@/config/message-fields";
-import { quoteQuestions, sizeUnits, type SizeUnitId } from "@/data/quote-questions";
+import { getFields } from "@/data/questions";
+import { quoteQuestions } from "@/data/quote-questions";
 import { BuildStages } from "./BuildStages";
 
 /** Dans l'ordre d'un chantier. TODO: liste à confirmer par les propriétaires. */
@@ -25,32 +26,13 @@ const projects = [
   { key: "upperFloor", photo: "/images/construction/upper-floor.webp", layout: "" },
 ] as const;
 
-type AskTexts = Record<string, { label: string; short: string; options?: Record<string, string>; placeholder?: string }>;
-
-/** Associe chaque question à ses textes. */
-function getQuoteFields(texts: AskTexts, units: Record<SizeUnitId, string>): MessageField[] {
-  return quoteQuestions.map((question) => {
-    const { label, short, options = {}, placeholder = "" } = texts[question.id];
-    const base = { id: question.id, showIf: question.showIf, label, short };
-    switch (question.type) {
-      case "text":
-        return { ...base, type: question.type, placeholder };
-      case "money":
-        return { ...base, type: question.type };
-      case "size":
-        return { ...base, type: question.type, units: question.units.map((id) => ({ id, label: units[id], sides: sizeUnits[id] })) };
-      default:
-        return { ...base, type: question.type, options: question.options.map((id) => ({ id, label: options[id] })) };
-    }
-  });
-}
-
 const quoteSteps = ["describe", "talk", "price"] as const;
 
 const sectionTitle = "text-3xl font-bold tracking-tight text-balance md:text-5xl";
 
 export default function ConstructionHomePage() {
   const t = useTranslations("construction");
+  const commonQuestions = Object.values(useMessages().construction.questions.items);
   const askTexts = useMessages().construction.ask.fields;
   const { messageBuilder: builder } = useMessages();
   const badge = useTranslations("examplePhoto")("label");
@@ -161,13 +143,15 @@ export default function ConstructionHomePage() {
         title={t("ask.title")}
         body={t("ask.body")}
         intro={t("ask.intro")}
-        fields={getQuoteFields(askTexts, builder.units)}
+        fields={getFields(quoteQuestions, askTexts, builder.units)}
         labels={builder.labels}
       />
 
       <div className="panel relative mt-4 h-72 overflow-clip md:h-[26rem]">
         <Image src="/images/construction/sketch.webp" alt={t("ask.photoAlt")} fill sizes="100vw" className="photo-drift object-cover" />
       </div>
+
+      <Questions title={t("questions.title")} items={commonQuestions} />
 
       <div className="mx-auto grid max-w-6xl gap-16 px-4 pt-20 md:grid-cols-2">
         <ContactSection site="construction" />

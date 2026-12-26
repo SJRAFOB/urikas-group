@@ -1,25 +1,17 @@
 import type { ShowIf } from "@/config/message-fields";
-
-export type QuoteQuestion = {
-  /** Clé de texte : construction.ask.fields.<id>. */
-  id: string;
-  showIf?: readonly ShowIf[];
-} & ({ type: "one" | "many"; options: readonly string[] } | { type: "text" | "money" } | { type: "size"; units: readonly SizeUnitId[] });
-
-/** Unités des tailles. Les textes sont dans messageBuilder.units. */
-export const sizeUnits = { feet: 2, metres: 2, plots: 1 } as const;
-export type SizeUnitId = keyof typeof sizeUnits;
+import type { Question } from "./questions";
 
 const work = (...is: string[]): ShowIf => ({ field: "work", is });
 const anyWork: ShowIf = { field: "work" };
 
 /**
- * Demande de prix de Construction. La première réponse choisit le parcours,
+ * Demande de prix de Construction. Textes : construction.ask.fields.<id>.
+ * La première réponse choisit le parcours,
  * puis certaines réponses ouvrent une question plus précise.
  * Une question vient toujours après celles dont elle dépend.
  * TODO: à relire avec les propriétaires, selon les travaux qu'ils font vraiment.
  */
-export const quoteQuestions: readonly QuoteQuestion[] = [
+export const quoteQuestions: readonly Question[] = [
   { id: "work", type: "one", options: ["house", "extension", "repairs", "other"] },
 
   // Nouvelle maison

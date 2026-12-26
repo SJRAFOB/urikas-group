@@ -1,8 +1,9 @@
 import Image from "next/image";
-import { useTranslations } from "next-intl";
+import { useMessages, useTranslations } from "next-intl";
 import { ContactSection } from "@/components/ContactSection";
 import { OrderSteps } from "@/components/OrderSteps";
 import { PhotoBand } from "@/components/PhotoBand";
+import { Questions } from "@/components/Questions";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { FarmLocations } from "./FarmLocations";
 import { Markets } from "./Markets";
@@ -22,6 +23,7 @@ const sectionTitle = "text-3xl font-bold tracking-tight text-balance md:text-5xl
 
 export default function FarmHomePage() {
   const t = useTranslations("farm");
+  const commonQuestions = Object.values(useMessages().farm.questions.items);
 
   return (
     <>
@@ -103,6 +105,8 @@ export default function FarmHomePage() {
       </section>
 
       <Markets />
+
+      <Questions title={t("questions.title")} items={commonQuestions} />
 
       <div className="mx-auto max-w-6xl px-4 pt-20">
         <ContactSection site="farm" />

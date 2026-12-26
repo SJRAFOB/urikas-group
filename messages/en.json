@@ -2,27 +2,33 @@
   "sites": {
     "group": {
       "name": "Urikas Group",
-      "summary": "A family group in Ibadan, Nigeria, working in farming, ice, real estate and construction."
+      "summary": "A family group in Ibadan, Nigeria, working in farming, ice, real estate and construction.",
+      "description": "Urikas Group is a family group in Ibadan, Nigeria: fresh farm produce, ice blocks, houses to rent or buy, and building work."
     },
     "farm": {
       "name": "Urikas Farm",
-      "summary": "Peppers, tomatoes, plantains, cucumbers, watermelons, corn and poultry, from a family farm based in Ibadan."
+      "summary": "Peppers, tomatoes, plantains, cucumbers, watermelons, corn and poultry, from a family farm based in Ibadan.",
+      "description": "Buy peppers, tomatoes, plantains, cucumbers, watermelons and corn from a family farm based in Ibadan. Order on WhatsApp."
     },
     "ice-haven": {
       "name": "Urikas Ice-Haven",
-      "summary": "Ice blocks, made and sold for homes and businesses."
+      "summary": "Ice blocks, made and sold for homes and businesses.",
+      "description": "Ice blocks for homes, parties and businesses, delivered with our own van in the morning or in the afternoon. Order on WhatsApp."
     },
     "real-estate": {
       "name": "Urikas Real Estate",
-      "summary": "Houses to rent and to buy."
+      "summary": "Houses to rent and to buy.",
+      "description": "Find a house to rent or to buy in Ibadan. Tell us what you need on WhatsApp, and visit the house before you decide."
     },
     "construction": {
       "name": "Urikas Construction Company",
-      "summary": "Building work for clients."
+      "summary": "Building work for clients.",
+      "description": "Building work in Ibadan, from a new house to an extension or repairs. Describe your project and ask for a price on WhatsApp."
     },
     "admin": {
       "name": "Urikas Admin",
-      "summary": "Manage products, orders and listings. Sign-in is not available yet."
+      "summary": "Manage products, orders and listings. Sign-in is not available yet.",
+      "description": "Manage products, orders and listings. Sign-in is not available yet."
     }
   },
   "navigation": {
@@ -229,6 +235,31 @@
           "photoAlt": "A wide green field at the second farm, at sunset"
         }
       }
+    },
+    "questions": {
+      "title": "Common questions",
+      "items": {
+        "available": {
+          "question": "What can I buy today?",
+          "answer": "What we sell changes with the season. Write to us on WhatsApp, and we tell you what is ready."
+        },
+        "delivery": {
+          "question": "Do you deliver?",
+          "answer": "Yes, in Ibadan and Lagos. You can also come and collect your order."
+        },
+        "markets": {
+          "question": "Can I find your produce at a market?",
+          "answer": "Yes. Traders sell it at Bodija Market, Ogere Market and Oja Oba Market in Ibadan."
+        },
+        "large": {
+          "question": "Can I place a large order?",
+          "answer": "Yes. We work with restaurants, and with traders who buy to resell. Tell us what you need and how often, and we send you our price."
+        },
+        "pay": {
+          "question": "How do I pay?",
+          "answer": "We tell you how to pay on WhatsApp, when we confirm your order."
+        }
+      }
     }
   },
   "contact": {
@@ -408,7 +439,98 @@
       "body": "Send us a message before you come, so your ice is ready.",
       "todo": "TODO: address and opening hours"
     },
-    "illustrationNote": "The photos on this page are illustrations. Our own photos will replace them."
+    "illustrationNote": "The photos on this page are illustrations. Our own photos will replace them.",
+    "questions": {
+      "title": "Common questions",
+      "items": {
+        "time": {
+          "question": "When do you deliver?",
+          "answer": "In the morning or in the afternoon. You choose, and we confirm the time with you on WhatsApp."
+        },
+        "amount": {
+          "question": "How many blocks do I need?",
+          "answer": "Tell us what you want to keep cold and for how long. We help you choose."
+        },
+        "collect": {
+          "question": "Can I come and collect my ice?",
+          "answer": "Yes. Send us a message before you come, so your ice is ready."
+        },
+        "regular": {
+          "question": "Can my business order regularly?",
+          "answer": "Yes, ask us. Tell us how many blocks you need and how often. We tell you what we can deliver, and at what price."
+        },
+        "pay": {
+          "question": "How do I pay?",
+          "answer": "We tell you how to pay on WhatsApp, when we confirm your order."
+        }
+      }
+    },
+    "ask": {
+      "title": "Prepare your ice request",
+      "body": "Answer what you can. Your WhatsApp message writes itself.",
+      "intro": "Hello Urikas Ice-Haven, I would like to order ice blocks.",
+      "fields": {
+        "use": {
+          "label": "What is the ice for?",
+          "short": "For",
+          "options": {
+            "home": "My home",
+            "party": "A party",
+            "business": "My business"
+          }
+        },
+        "often": {
+          "label": "How often do you need it?",
+          "short": "How often",
+          "options": {
+            "once": "Only once",
+            "week": "Every week",
+            "day": "Every day"
+          }
+        },
+        "blocks": {
+          "label": "How many blocks? If you don't know, leave it empty and we help you.",
+          "short": "Blocks"
+        },
+        "keepCold": {
+          "label": "What do you want to keep cold?",
+          "short": "To keep cold",
+          "options": {
+            "drinks": "Drinks",
+            "food": "Food",
+            "fish": "Fish or meat",
+            "other": "Something else"
+          }
+        },
+        "day": {
+          "label": "Which day do you need it?",
+          "short": "Day",
+          "placeholder": "For example, Saturday"
+        },
+        "time": {
+          "label": "Which part of the day?",
+          "short": "Time",
+          "options": {
+            "morning": "Morning",
+            "afternoon": "Afternoon",
+            "any": "Any time"
+          }
+        },
+        "receive": {
+          "label": "How do you want to get your ice?",
+          "short": "How",
+          "options": {
+            "delivery": "Deliver it to me",
+            "collect": "I will collect it"
+          }
+        },
+        "place": {
+          "label": "Where should we deliver?",
+          "short": "Place",
+          "placeholder": "City, area and street"
+        }
+      }
+    }
   },
   "examplePhoto": {
     "label": "Example photo"
@@ -535,7 +657,28 @@
       "caption": "Bodija, Ibadan",
       "photoAlt": "Bodija, a district of Ibadan, seen from above"
     },
-    "illustrationNote": "The house and room photos on this page are examples. They do not show our own houses, and the rooms are not from the same house. Our own photos will replace them."
+    "illustrationNote": "The house and room photos on this page are examples. They do not show our own houses, and the rooms are not from the same house. Our own photos will replace them.",
+    "questions": {
+      "title": "Common questions",
+      "items": {
+        "visit": {
+          "question": "Can I visit before I decide?",
+          "answer": "Yes. Send us a message on WhatsApp, and we agree on a day."
+        },
+        "available": {
+          "question": "Is the house still available?",
+          "answer": "Ask us on WhatsApp before you travel. We tell you if it is still free."
+        },
+        "ask": {
+          "question": "What should I ask before a visit?",
+          "answer": "Ask about water, electricity, road access, parking and the house papers. You can add these questions to your message on this page."
+        },
+        "none": {
+          "question": "What if no house suits me?",
+          "answer": "Tell us how many bedrooms you need, which area you like and your budget. We answer you on WhatsApp."
+        }
+      }
+    }
   },
   "construction": {
     "nav": {
@@ -826,7 +969,7 @@
     },
     "illustrationNote": "All the photos on this page are examples. They do not show our own building sites. Our own photos will replace them.",
     "stages": {
-      "title": "Build it yourself, one step at a time",
+      "title": "See a house take shape",
       "body": "Move the slider to see what each stage looks like. The photos show different buildings.",
       "slider": "Building stage",
       "items": {
@@ -851,6 +994,27 @@
           "alt": "A grey house with a green metal roof"
         }
       }
+    },
+    "questions": {
+      "title": "Common questions",
+      "items": {
+        "price": {
+          "question": "How do I get a price?",
+          "answer": "Answer the questions on this page. They prepare a WhatsApp message for you to send, and we answer with what we need to know."
+        },
+        "plan": {
+          "question": "Do I need a plan first?",
+          "answer": "No. If you have a plan, a sketch or photos, send them on WhatsApp. If not, describe your project."
+        },
+        "repairs": {
+          "question": "Can I ask for repairs only?",
+          "answer": "Yes. Choose “Repairs” in the questions, then tell us what needs work."
+        },
+        "decide": {
+          "question": "Do I have to accept the price?",
+          "answer": "No. We send you a price, and you decide if you want to go ahead."
+        }
+      }
     }
   },
   "messageBuilder": {
@@ -866,7 +1030,8 @@
     "units": {
       "feet": "feet",
       "metres": "metres",
-      "plots": "plot(s)"
+      "plots": "plot(s)",
+      "blocks": "block(s)"
     }
   }
 }

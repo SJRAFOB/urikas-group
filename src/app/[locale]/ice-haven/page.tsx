@@ -1,10 +1,14 @@
 import Image from "next/image";
-import { useTranslations } from "next-intl";
+import { useMessages, useTranslations } from "next-intl";
 import { ContactSection } from "@/components/ContactSection";
+import { MessageBuilder } from "@/components/MessageBuilder";
 import { OrderSteps } from "@/components/OrderSteps";
 import { PhotoBand } from "@/components/PhotoBand";
+import { Questions } from "@/components/Questions";
 import { Todo } from "@/components/Todo";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { iceQuestions } from "@/data/ice-questions";
+import { getFields } from "@/data/questions";
 
 const orderSteps = ["amount", "time", "message"] as const;
 
@@ -21,6 +25,9 @@ const sectionTitle = "text-3xl font-bold tracking-tight text-balance md:text-5xl
 
 export default function IceHavenHomePage() {
   const t = useTranslations("iceHaven");
+  const askTexts = useMessages().iceHaven.ask.fields;
+  const { messageBuilder: builder } = useMessages();
+  const commonQuestions = Object.values(useMessages().iceHaven.questions.items);
 
   return (
     <>
@@ -103,6 +110,15 @@ export default function IceHavenHomePage() {
         }))}
       />
 
+      <MessageBuilder
+        id="ask"
+        title={t("ask.title")}
+        body={t("ask.body")}
+        intro={t("ask.intro")}
+        fields={getFields(iceQuestions, askTexts, builder.units)}
+        labels={builder.labels}
+      />
+
       <PhotoBand
         id="businesses"
         title={t("businesses.title")}
@@ -110,6 +126,8 @@ export default function IceHavenHomePage() {
         message={t("businesses.message")}
         photo={{ src: "/images/ice-haven/bottles-on-ice.webp", alt: t("businesses.photoAlt") }}
       />
+
+      <Questions title={t("questions.title")} items={commonQuestions} />
 
       <div className="mx-auto grid max-w-6xl gap-16 px-4 pt-20 md:grid-cols-2">
         <ContactSection site="ice-haven" />
