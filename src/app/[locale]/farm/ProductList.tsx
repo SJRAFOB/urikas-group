@@ -3,10 +3,10 @@ import { useLocale, useTranslations } from "next-intl";
 import { Todo } from "@/components/Todo";
 import { farmProducts, formatNaira, type FarmProduct } from "@/data/farm-products";
 
-/** Les produits pendent d'une même ligne, dans la forme en U des logos. */
+/** Chaque fiche a la couleur de son produit et une photo en forme de U. */
 export function ProductList() {
   return (
-    <ul className="mt-10 grid gap-8 lg:grid-cols-5 lg:gap-6 lg:border-t-4 lg:border-brand">
+    <ul className="mt-10 grid gap-4 lg:grid-cols-5">
       {farmProducts.map((product) => (
         <Product key={product.id} product={product} />
       ))}
@@ -14,14 +14,14 @@ export function ProductList() {
   );
 }
 
-function Product({ product: { id, price, unit, status } }: { product: FarmProduct }) {
+function Product({ product: { id, price, unit, status, color } }: { product: FarmProduct }) {
   const t = useTranslations("farm.products");
   const todo = useTranslations("todo");
   const locale = useLocale();
 
   return (
-    <li className="flex items-center gap-5 lg:block">
-      <div className="u-shape relative aspect-[4/5] w-28 shrink-0 overflow-hidden sm:w-36 lg:w-full">
+    <li className="flex gap-4 px-4 pb-5 lg:block" style={{ background: color }}>
+      <div className="u-shape relative aspect-[4/5] w-28 shrink-0 self-start overflow-hidden sm:w-36 lg:w-full">
         <Image
           src={`/images/products/${id}.webp`}
           alt={t(`items.${id}.photoAlt`)}
@@ -30,7 +30,7 @@ function Product({ product: { id, price, unit, status } }: { product: FarmProduc
           className={`object-cover ${status === "out_of_stock" ? "grayscale" : ""}`}
         />
       </div>
-      <div className="lg:mt-5">
+      <div className="pt-4 lg:pt-5">
         <h3 className="text-xl font-bold">{t(`items.${id}.name`)}</h3>
         <p className="mt-1 leading-snug">{t(`items.${id}.description`)}</p>
         <p className="mt-3 text-lg font-semibold">
@@ -42,7 +42,7 @@ function Product({ product: { id, price, unit, status } }: { product: FarmProduc
             </Todo>
           )}
         </p>
-        <p className={`mt-2 font-medium ${status === "available" ? "text-brand-dark" : ""}`}>
+        <p className={`mt-2 font-semibold ${status === "available" ? "text-brand-dark" : ""}`}>
           {t(`status.${status}`)}
         </p>
       </div>

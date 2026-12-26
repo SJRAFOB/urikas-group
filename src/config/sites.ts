@@ -29,13 +29,40 @@ type SiteConfig = {
   brandDark: string;
   /** Couleur des boutons d'action, avec texte blanc. */
   accent: string;
+  /** Fond et texte de la case de la société, au-dessus du pied de page. */
+  tile: string;
+  onTile: string;
 };
 
 export const sites: Record<SiteId, SiteConfig> = {
-  group: { subdomain: "", logo: "group", brand: "#2B2B2B", brandDark: "#2B2B2B", accent: "#2B2B2B" },
-  farm: { subdomain: "farm", logo: "farm", brand: "#1F6F3F", brandDark: "#1F6F3F", accent: "#C22A1C" },
-  "ice-haven": { subdomain: "icehaven", logo: "ice-haven", brand: "#3BA7D9", brandDark: "#14597A", accent: "#14597A" },
-  "real-estate": { subdomain: "realestate", logo: "real-estate", brand: "#C4622D", brandDark: "#9C4518", accent: "#9C4518" },
-  construction: { subdomain: "construction", logo: "construction", brand: "#E8A317", brandDark: "#2B2B2B", accent: "#2B2B2B" },
-  admin: { subdomain: "admin", logo: "group", brand: "#2B2B2B", brandDark: "#2B2B2B", accent: "#2B2B2B" },
+  group: {
+    subdomain: "", logo: "group",
+    brand: "#2B2B2B", brandDark: "#2B2B2B", accent: "#2B2B2B",
+    tile: "#2B2B2B", onTile: "#FFFFFF",
+  },
+  farm: {
+    subdomain: "farm", logo: "farm",
+    brand: "#1F6F3F", brandDark: "#1F6F3F", accent: "#C22A1C",
+    tile: "#1F6F3F", onTile: "#FFFFFF",
+  },
+  "ice-haven": {
+    subdomain: "icehaven", logo: "ice-haven",
+    brand: "#3BA7D9", brandDark: "#14597A", accent: "#14597A",
+    tile: "#3BA7D9", onTile: "#2B2B2B",
+  },
+  "real-estate": {
+    subdomain: "realestate", logo: "real-estate",
+    brand: "#C4622D", brandDark: "#9C4518", accent: "#9C4518",
+    tile: "#C4622D", onTile: "#FFFFFF",
+  },
+  construction: {
+    subdomain: "construction", logo: "construction",
+    brand: "#E8A317", brandDark: "#2B2B2B", accent: "#2B2B2B",
+    tile: "#E8A317", onTile: "#2B2B2B",
+  },
+  admin: {
+    subdomain: "admin", logo: "group",
+    brand: "#2B2B2B", brandDark: "#2B2B2B", accent: "#2B2B2B",
+    tile: "#2B2B2B", onTile: "#FFFFFF",
+  },
 };

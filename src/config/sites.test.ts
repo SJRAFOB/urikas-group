@@ -19,5 +19,7 @@ describe("couleurs des sites", () => {
   it.each(Object.entries(sites))("%s : le texte blanc reste lisible", (_id, site) => {
     expect(contrast(site.brandDark, "#FFFFFF")).toBeGreaterThanOrEqual(4.5);
     expect(contrast(site.accent, "#FFFFFF")).toBeGreaterThanOrEqual(4.5);
+    // Les cases portent un grand texte gras : le minimum est de 3.
+    expect(contrast(site.tile, site.onTile)).toBeGreaterThanOrEqual(3);
   });
 });

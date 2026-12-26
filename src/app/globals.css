@@ -11,7 +11,8 @@
 
 @layer base {
   html {
-    scroll-padding-top: 1.5rem;
+    /* Hauteur de l'en-tête, qui reste visible en haut. */
+    scroll-padding-top: 6rem;
   }
 
   @media (prefers-reduced-motion: no-preference) {
@@ -38,8 +39,8 @@
 
 /* Menu natif : se ferme avec Échap ou un clic à côté, sans JavaScript. */
 @utility menu-panel {
-  position: absolute;
-  inset: 4.75rem max(1rem, (100vw - 72rem) / 2 + 1rem) auto auto;
+  position: fixed;
+  inset: 5.25rem max(1rem, (100vw - 72rem) / 2 + 1rem) auto auto;
 }
 
 /* Grande version du U, pour une photo sur toute la largeur. */

@@ -1,11 +1,13 @@
 /**
- * Prépare toutes les photos du site : npm run photos
+ * Prépare les photos du site : npm run photos
+ * Seules les images manquantes sont créées. Pour en refaire une, la supprimer avant.
  * - photos de la ferme : originaux dans ../media (jamais modifiés, hors du dépôt) ;
  * - photos libres de droits : téléchargées depuis Unsplash.
  * Chaque image est réduite, convertie en WebP et vidée de ses métadonnées
  * (dont la position GPS : sharp les supprime par défaut).
  * Le fichier IMAGES-CREDITS.md est régénéré à chaque fois.
  */
+import { existsSync } from "node:fs";
 import { mkdir, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
@@ -20,6 +22,10 @@ const farmPhotos = [
   { name: "farm/plantain-grove", file: "PXL_20261226_062914259.RAW-01.COVER.jpg" },
   { name: "farm/irrigation-pipe", file: "PXL_20261226_063801196.RAW-01.COVER.jpg" },
   { name: "farm/water-tanks", file: "PXL_20261226_064226882.RAW-01.COVER.jpg" },
+  { name: "farm/sunrise-rows", file: "PXL_20261226_063106979.RAW-01.COVER.jpg" },
+  { name: "poultry/chickens", file: "PXL_20261122_164503225.RAW-01.jpg", crop: [0.1, 0.2, 0.3, 0.34] },
+  { name: "poultry/turkeys", file: "PXL_20261122_164950111.RAW-01.jpg", crop: [0, 0.2, 0.53, 0.66] },
+  { name: "poultry/ducks", file: "PXL_20261122_164452338.RAW-01.jpg", crop: [0.05, 0.28, 0.85, 0.52] },
   { name: "products/corn", file: "PXL_20261226_064318418.RAW-01.COVER.jpg", crop: [0.17, 0.43, 0.48, 0.37] },
 ];
 
@@ -31,12 +37,18 @@ const stockPhotos = [
   { name: "ice-haven/ice-block", id: "XXtIJuB2XGE", author: "REGINE THOLEN", photo: "1775126703312-b25d1ece9cbb" },
 ];
 
+const outputOf = ({ name }) => path.join(destination, `${name}.webp`);
+const isMissing = (photo) => !existsSync(outputOf(photo));
+
 async function save(input, { name, crop }, size) {
-  const output = path.join(destination, `${name}.webp`);
+  const output = outputOf({ name });
   await mkdir(path.dirname(output), { recursive: true });
 
   // Redresser d'abord : le recadrage se fait sur l'image à l'endroit.
-  const { data, info } = await sharp(input).rotate().toBuffer({ resolveWithObject: true });
+  const { data, info } = await sharp(input)
+    .rotate()
+    .resize({ width: 3000, height: 3000, fit: "inside", withoutEnlargement: true })
+    .toBuffer({ resolveWithObject: true });
   let image = sharp(data);
   if (crop) {
     const [left, top, width, height] = crop;
@@ -54,12 +66,12 @@ async function save(input, { name, crop }, size) {
   console.log(`${name}.webp : ${Math.round((await stat(output)).size / 1024)} Ko`);
 }
 
-for (const photo of farmPhotos) {
+for (const photo of farmPhotos.filter(isMissing)) {
   await save(path.join(farmSource, photo.file), photo, photo.name.startsWith("farm/") ? 2000 : 1200);
 }
 
 // Petites images : elles peuvent se préparer en même temps.
-await Promise.all(stockPhotos.map(async (photo) => {
+await Promise.all(stockPhotos.filter(isMissing).map(async (photo) => {
   const response = await fetch(`https://images.unsplash.com/photo-${photo.photo}?w=2400&fm=jpg&q=85`);
   if (!response.ok) throw new Error(`${photo.name} : téléchargement refusé (${response.status})`);
   await save(Buffer.from(await response.arrayBuffer()), photo, 1200);
