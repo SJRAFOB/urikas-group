@@ -5,6 +5,7 @@ import { OrderSteps } from "@/components/OrderSteps";
 import { PhotoBand } from "@/components/PhotoBand";
 import { Todo } from "@/components/Todo";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { FarmLocations } from "./FarmLocations";
 import { Poultry } from "./Poultry";
 import { ProductList } from "./ProductList";
 
@@ -98,6 +99,7 @@ export default function FarmHomePage() {
               </li>
             ))}
           </ul>
+          <FarmLocations />
         </div>
       </section>
 

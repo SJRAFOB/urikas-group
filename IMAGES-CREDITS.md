@@ -12,6 +12,7 @@ Prises sur place pour Urikas Farm.
 - `farm/irrigation-pipe.webp`
 - `farm/water-tanks.webp`
 - `farm/sunrise-rows.webp`
+- `farm/second-farm.webp`
 - `poultry/chickens.webp`
 - `poultry/turkeys.webp`
 - `poultry/ducks.webp`

@@ -23,6 +23,7 @@ const farmPhotos = [
   { name: "farm/irrigation-pipe", file: "PXL_20261226_063801196.RAW-01.COVER.jpg" },
   { name: "farm/water-tanks", file: "PXL_20261226_064226882.RAW-01.COVER.jpg" },
   { name: "farm/sunrise-rows", file: "PXL_20261226_063106979.RAW-01.COVER.jpg" },
+  { name: "farm/second-farm", file: "PXL_20261122_171933484.RAW-01.jpg" },
   { name: "poultry/chickens", file: "PXL_20261122_164503225.RAW-01.jpg", crop: [0.1, 0.2, 0.3, 0.34] },
   { name: "poultry/turkeys", file: "PXL_20261122_164950111.RAW-01.jpg", crop: [0, 0.2, 0.53, 0.66] },
   { name: "poultry/ducks", file: "PXL_20261122_164452338.RAW-01.jpg", crop: [0.05, 0.28, 0.85, 0.52] },

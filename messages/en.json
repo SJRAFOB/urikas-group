@@ -184,6 +184,23 @@
           "body": "We deliver in Ibadan and Lagos, or you come and collect your order."
         }
       }
+    },
+    "locations": {
+      "title": "Where we grow",
+      "openMap": "Open in Google Maps",
+      "openMapOf": "Open {name} in Google Maps",
+      "items": {
+        "main": {
+          "name": "Our main farm",
+          "body": "Our vegetables, plantains and poultry are here.",
+          "photoAlt": "Young plants in long rows at the main farm"
+        },
+        "second": {
+          "name": "Our second farm",
+          "body": "Open fields with corn and other crops, less than 2 km from the main farm.",
+          "photoAlt": "A wide green field at the second farm, at sunset"
+        }
+      }
     }
   },
   "contact": {
