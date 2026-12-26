@@ -5,7 +5,7 @@ export function OrderSteps({ id = "how-to-order", title, steps }: { id?: string;
   return (
     <section id={id} className="mx-auto max-w-6xl px-4 py-20">
       <h2 className="text-3xl font-bold tracking-tight text-balance md:text-5xl">{title}</h2>
-      <ol className="mt-10 grid gap-10 md:grid-cols-3">
+      <ol className="rise-list mt-10 grid gap-10 md:grid-cols-3">
         {steps.map((step, index) => (
           <li key={step.title}>
             <span aria-hidden className="u-shape flex h-16 w-14 items-center justify-center bg-accent pb-1 text-2xl font-bold text-white">

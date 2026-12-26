@@ -18,13 +18,13 @@ export function SiteFooter({ site }: { site: SiteId }) {
     <footer className="mt-24">
       {/* Une case par site, dans sa couleur. L'accueil du groupe remplace la société affichée. */}
       <nav aria-label={t("navigation.businesses")}>
-        <ul className="grid grid-cols-2 lg:grid-cols-4">
+        <ul className="rise-list grid grid-cols-2 gap-3 px-3 sm:gap-4 sm:px-4 lg:grid-cols-4">
           {getLinkedSites(site).map((id) => (
-            <li key={id} className="flex flex-col" style={{ background: sites[id].tile, color: sites[id].onTile }}>
+            <li key={id} className="lift flex flex-col overflow-clip rounded-card" style={{ background: sites[id].tile, color: sites[id].onTile }}>
               {id === "group" && <GroupStripe />}
               <a
                 href={getSiteUrl(id)}
-                className="flex min-h-32 flex-1 items-end p-4 text-xl font-bold leading-tight underline-offset-4 outline-offset-[-6px] hover:underline focus-visible:outline-current sm:p-6 lg:min-h-40"
+                className="flex min-h-32 flex-1 items-end p-3 text-[clamp(1rem,5vw,1.25rem)] font-bold leading-tight underline-offset-4 rounded-card outline-offset-[-6px] hover:underline focus-visible:outline-current sm:p-6 lg:min-h-40"
               >
                 {t(`sites.${id}.name`)}
               </a>
@@ -33,7 +33,7 @@ export function SiteFooter({ site }: { site: SiteId }) {
         </ul>
       </nav>
 
-      <div className="bg-brand-dark text-white">
+      <div className="panel-top mt-4 bg-brand-dark text-white">
         {/* Espace en bas : le bouton flottant ne cache ni le texte ni la signature. */}
         <div className="mx-auto max-w-6xl px-4 pt-12 pb-26">
           <div className="grid gap-10 md:grid-cols-[1.6fr_1fr]">

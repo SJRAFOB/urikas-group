@@ -17,7 +17,7 @@ export function WhatsAppFloatingButton({ site }: { site: SiteId }) {
       aria-label={t("whatsapp.action")}
       title={t("whatsapp.action")}
       // Le bord blanc garde le bouton visible sur les fonds verts.
-      className="fixed right-4 bottom-4 z-10 flex size-15 items-center justify-center rounded-full border-3 border-white bg-[#25D366] text-ink shadow-lg transition-colors hover:bg-ink hover:text-white sm:right-6 sm:bottom-6"
+      className="fixed right-4 bottom-4 z-10 flex size-15 items-center justify-center rounded-full border-3 border-white bg-[#25D366] text-ink press ring-call shadow-lg hover:bg-ink hover:text-white sm:right-6 sm:bottom-6"
     >
       <WhatsAppIcon className="size-8" />
     </a>

@@ -15,7 +15,7 @@ export function PhotoStrip({ photos, labels }: { photos: StripPhoto[]; labels: {
     list.current?.scrollBy({ left: direction * list.current.clientWidth * 0.7, behavior: calm ? "auto" : "smooth" });
   }
 
-  const button = "inline-flex min-h-12 cursor-pointer items-center rounded-md bg-ink px-6 font-semibold text-white hover:bg-white hover:text-ink";
+  const button = "inline-flex min-h-12 cursor-pointer items-center press rounded-full bg-ink px-6 font-semibold text-white hover:bg-white hover:text-ink";
 
   return (
     <div className="mt-10">
@@ -26,11 +26,11 @@ export function PhotoStrip({ photos, labels }: { photos: StripPhoto[]; labels: {
         className="flex snap-x snap-proximity gap-4 overflow-x-auto scroll-px-4 px-4 pb-4 md:scroll-px-[max(1rem,calc((100vw-72rem)/2+1rem))] md:px-[max(1rem,calc((100vw-72rem)/2+1rem))]"
       >
         {photos.map(({ src, alt, caption }) => (
-          <li key={src} className="w-[78vw] max-w-md shrink-0 snap-start bg-white">
-            <div className="relative aspect-[4/3]">
+          <li key={src} className="w-[78vw] max-w-md shrink-0 snap-start rounded-card bg-white p-2">
+            <div className="photo-zoom relative aspect-[4/3] overflow-clip rounded-photo">
               <Image src={src} alt={alt} fill sizes="(min-width: 640px) 448px, 78vw" className="object-cover" />
             </div>
-            <p className="px-5 py-4 text-lg font-medium">{caption}</p>
+            <p className="px-3 py-4 text-lg font-medium">{caption}</p>
           </li>
         ))}
       </ul>

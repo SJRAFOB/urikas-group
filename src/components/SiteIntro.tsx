@@ -18,7 +18,7 @@ export function SiteIntro({ site }: { site: SiteId }) {
         <p className="mt-5 max-w-[38ch] text-lg leading-relaxed md:text-xl">{t(`${site}.summary`)}</p>
       </div>
 
-      <div className="u-shape relative order-1 mx-auto aspect-[4/5] w-full max-w-64 overflow-hidden border-x-8 border-b-8 border-brand bg-white md:order-2 md:max-w-md md:border-x-12 md:border-b-12">
+      <div className="u-shape relative order-1 mx-auto aspect-[4/5] w-full max-w-64 overflow-clip border-x-8 border-b-8 border-brand bg-white md:order-2 md:max-w-md md:border-x-12 md:border-b-12">
         <Image
           src={`/logos/${sites[site].logo}/icone-1024.png`}
           alt=""

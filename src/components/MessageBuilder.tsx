@@ -44,7 +44,7 @@ export function MessageBuilder({ id, title, body, intro, fields, labels }: Messa
   }
 
   return (
-    <section id={id} className="bg-brand-dark text-white">
+    <section id={id} className="panel bg-brand-dark text-white">
       <div className="mx-auto grid max-w-6xl gap-12 px-4 py-16 md:py-20 lg:grid-cols-[1.4fr_1fr] lg:gap-16">
         <div>
           <h2 className="text-3xl font-bold tracking-tight text-balance md:text-5xl">{title}</h2>
@@ -61,7 +61,7 @@ export function MessageBuilder({ id, title, body, intro, fields, labels }: Messa
                     placeholder={field.placeholder}
                     value={answers[field.id]?.[0] ?? ""}
                     onChange={(event) => set(field.id, [event.target.value])}
-                    className="mt-3 block min-h-12 w-full rounded-md bg-white px-4 text-ink placeholder:text-ink/65 focus-visible:outline-white"
+                    className="mt-3 block min-h-12 w-full rounded-2xl bg-white px-4 text-ink placeholder:text-ink/65 focus-visible:outline-white"
                   />
                 </label>
               ) : (
@@ -94,7 +94,7 @@ export function MessageBuilder({ id, title, body, intro, fields, labels }: Messa
 
         <div className="lg:sticky lg:top-28 lg:self-start">
           <h3 className="text-lg font-semibold">{labels.preview}</h3>
-          <p className="mt-3 rounded-lg rounded-tr-none bg-[#D9FDD3] p-5 leading-relaxed wrap-anywhere whitespace-pre-line text-ink">
+          <p className="mt-3 rounded-3xl rounded-tr-md bg-[#D9FDD3] p-5 leading-relaxed wrap-anywhere whitespace-pre-line text-ink">
             {message}
           </p>
           {url && (
@@ -102,7 +102,7 @@ export function MessageBuilder({ id, title, body, intro, fields, labels }: Messa
               href={url}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-5 inline-flex min-h-12 items-center gap-3 rounded-md bg-[#25D366] px-6 font-semibold text-ink hover:bg-white focus-visible:outline-white"
+              className="mt-5 inline-flex min-h-12 items-center gap-3 press rounded-full bg-[#25D366] px-6 font-semibold text-ink hover:bg-white focus-visible:outline-white"
             >
               <WhatsAppIcon className="size-6" />
               {labels.send}
@@ -130,7 +130,7 @@ function Choices({ type, name, options, chosen, onChoose }: ChoicesProps) {
       {options.map((option) => (
         <label
           key={option.id}
-          className="inline-flex min-h-12 cursor-pointer items-center rounded-md px-5 font-medium outline-2 -outline-offset-2 outline-white has-checked:bg-white has-checked:text-ink has-focus-visible:outline-4 has-focus-visible:outline-offset-3"
+          className="inline-flex min-h-12 cursor-pointer items-center press rounded-full px-5 font-medium outline-2 -outline-offset-2 outline-white has-checked:bg-white has-checked:text-ink has-focus-visible:outline-4 has-focus-visible:outline-offset-3"
         >
           <input
             type={type}
@@ -229,7 +229,7 @@ function NumberBox({ label, before, after, inputMode, value, onChange, onBlur }:
   return (
     <label className="mt-4 block w-full max-w-md min-w-0">
       <span className="font-medium">{label}</span>
-      <span className="mt-2 flex min-h-12 items-center gap-2 rounded-md bg-white px-4 text-ink has-focus-visible:outline-3 has-focus-visible:outline-offset-3 has-focus-visible:outline-white">
+      <span className="mt-2 flex min-h-12 items-center gap-2 rounded-2xl bg-white px-4 text-ink has-focus-visible:outline-3 has-focus-visible:outline-offset-3 has-focus-visible:outline-white">
         {before && <span className="font-semibold">{before}</span>}
         <input
           type="text"

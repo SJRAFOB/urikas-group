@@ -16,7 +16,9 @@ export function SiteHeader({ site, sections = [] }: { site: SiteId; sections?: S
 
   return (
     <header className="sticky top-0 z-20 bg-white">
-      <GroupStripe />
+      <div className="unroll">
+        <GroupStripe />
+      </div>
       {/* Ordinateur : deux colonnes égales sur les côtés, donc le menu reste au milieu. */}
       <div className="mx-auto flex min-h-19 max-w-6xl items-center justify-between gap-4 px-4 py-2 lg:grid lg:grid-cols-[1fr_auto_1fr]">
         <a href={getHomePath(site)} aria-label={t("navigation.home", { site: name })} className="flex shrink items-center gap-3">
@@ -59,7 +61,7 @@ export function SiteHeader({ site, sections = [] }: { site: SiteId; sections?: S
           <button
             type="button"
             popoverTarget="business-menu"
-            className="min-h-11 rounded-md bg-brand-dark px-3 text-sm whitespace-nowrap xl:px-4 font-semibold text-white hover:bg-ink"
+            className="min-h-11 press rounded-full bg-brand-dark px-3 text-sm whitespace-nowrap xl:px-4 font-semibold text-white hover:bg-ink"
           >
             <span className="lg:hidden">{t("navigation.menu")}</span>
             <span className="hidden lg:inline">{t("navigation.businesses")}</span>
@@ -67,7 +69,7 @@ export function SiteHeader({ site, sections = [] }: { site: SiteId; sections?: S
           <div
             id="business-menu"
             popover="auto"
-            className="menu-panel max-h-[calc(100dvh-6rem)] w-72 max-w-[calc(100vw-2rem)] overflow-y-auto rounded-md border-2 border-ink bg-white p-4 text-ink"
+            className="menu-panel max-h-[calc(100dvh-6rem)] w-72 max-w-[calc(100vw-2rem)] overflow-y-auto rounded-card border-2 border-ink bg-white p-4 text-ink"
           >
             <div className="lg:hidden">
               {sections.length > 0 && (

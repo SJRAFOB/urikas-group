@@ -10,8 +10,8 @@ export function BuildStages({ stages, label, badge }: { stages: Stage[]; label: 
   const [current, setCurrent] = useState(0);
 
   return (
-    <div className="mt-10 grid lg:grid-cols-[1.7fr_1fr]">
-      <div className="relative aspect-[4/3] overflow-hidden bg-ink/10">
+    <div className="mt-10 grid rounded-card bg-white p-2 lg:grid-cols-[1.7fr_1fr]">
+      <div className="relative aspect-[4/3] overflow-clip rounded-photo bg-ink/10">
         {/* Les photos sont superposées : seule celle de l'étape choisie est visible. */}
         {stages.map(({ photo, alt }, index) => (
           <Image
@@ -24,10 +24,10 @@ export function BuildStages({ stages, label, badge }: { stages: Stage[]; label: 
             className={`object-cover transition-opacity duration-500 motion-reduce:transition-none ${index <= current ? "opacity-100" : "opacity-0"}`}
           />
         ))}
-        <span className="absolute top-0 left-0 bg-yellow-200 px-3 py-1.5 text-sm font-semibold text-ink">{badge}</span>
+        <span className="absolute top-3 left-3 rounded-full bg-yellow-200 px-3 py-1.5 text-sm font-semibold text-ink">{badge}</span>
       </div>
 
-      <div className="flex flex-col justify-center bg-white p-5 md:p-8">
+      <div className="flex flex-col justify-center p-4 md:p-8">
         <input
           type="range"
           min={0}

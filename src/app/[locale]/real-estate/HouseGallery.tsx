@@ -11,7 +11,7 @@ export function HouseGallery({ photos, badge }: { photos: Photo[]; badge: string
 
   return (
     <div>
-      <div className="relative aspect-[4/3] overflow-hidden bg-ink/10">
+      <div className="photo-zoom relative aspect-[4/3] overflow-clip rounded-photo bg-ink/10">
         <Image
           // La clé relance le fondu à chaque changement de photo.
           key={photos[selected].src}
@@ -21,18 +21,18 @@ export function HouseGallery({ photos, badge }: { photos: Photo[]; badge: string
           sizes="(min-width: 1024px) 370px, (min-width: 640px) 50vw, 100vw"
           className="photo-fade object-cover"
         />
-        <span className="absolute top-0 left-0 bg-yellow-200 px-3 py-1.5 text-sm font-semibold text-ink">{badge}</span>
+        <span className="absolute top-3 left-3 rounded-full bg-yellow-200 px-3 py-1.5 text-sm font-semibold text-ink">{badge}</span>
       </div>
-      <div className="mt-1 grid grid-cols-4 gap-1">
+      <div className="mt-2 grid grid-cols-4 gap-1">
         {photos.map((photo, index) => (
           <button
             key={photo.src}
             type="button"
             aria-pressed={index === selected}
             onClick={() => setSelected(index)}
-            className="group cursor-pointer pb-1 text-sm font-medium aria-pressed:bg-accent aria-pressed:text-white"
+            className="group cursor-pointer rounded-xl p-1 text-sm transition-colors font-medium aria-pressed:bg-accent aria-pressed:text-white"
           >
-            <span className="relative block aspect-[4/3]">
+            <span className="relative block aspect-[4/3] overflow-clip rounded-lg">
               <Image src={photo.src} alt="" fill sizes="100px" className="object-cover" />
             </span>
             <span className="mt-1 block group-hover:underline">{photo.label}</span>

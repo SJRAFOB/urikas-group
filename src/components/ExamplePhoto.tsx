@@ -8,9 +8,9 @@ export function ExamplePhoto({ src, alt, sizes, className = "" }: ExamplePhotoPr
   const t = useTranslations("examplePhoto");
 
   return (
-    <div className={`relative overflow-hidden ${className}`}>
-      <Image src={src} alt={alt} fill sizes={sizes} className="object-cover" />
-      <span className="absolute top-0 left-0 bg-yellow-200 px-3 py-1.5 text-sm font-semibold text-ink">{t("label")}</span>
+    <div className={`photo-zoom relative overflow-clip rounded-card ${className}`}>
+      <Image src={src} alt={alt} fill sizes={sizes} className="photo-drift object-cover" />
+      <span className="absolute top-3 left-3 rounded-full bg-yellow-200 px-3 py-1.5 text-sm font-semibold text-ink">{t("label")}</span>
     </div>
   );
 }

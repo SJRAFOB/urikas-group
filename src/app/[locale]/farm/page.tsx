@@ -25,7 +25,7 @@ export default function FarmHomePage() {
 
   return (
     <>
-      <section className="u-shape-wide relative flex min-h-[34rem] items-center overflow-hidden bg-brand-dark text-white md:min-h-[42rem]">
+      <section className="u-shape-wide relative flex min-h-[34rem] items-center overflow-clip bg-brand-dark text-white md:min-h-[42rem]">
         <Image
           src="/images/farm/pepper-field-sunset.webp"
           alt={t("hero.photoAlt")}
@@ -36,7 +36,7 @@ export default function FarmHomePage() {
         />
         {/* Voile vert de la ferme : texte lisible à gauche, photo visible à droite. */}
         <div aria-hidden className="absolute inset-0 bg-[#0C3219]/70 md:bg-transparent md:bg-linear-to-r md:from-[#0C3219]/95 md:via-[#0C3219]/65 md:to-transparent" />
-        <div className="relative mx-auto w-full max-w-6xl px-4 pt-12 pb-24">
+        <div className="enter relative mx-auto w-full max-w-6xl px-4 pt-12 pb-24">
           <h1 className="max-w-[16ch] text-4xl font-bold leading-[1.05] tracking-tight text-balance md:text-6xl lg:text-7xl">
             {t("hero.title")}
           </h1>
@@ -44,7 +44,7 @@ export default function FarmHomePage() {
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <a
               href="#products"
-              className="inline-flex min-h-12 items-center rounded-md bg-accent px-6 font-semibold hover:bg-white hover:text-ink"
+              className="inline-flex min-h-12 items-center press rounded-full bg-accent px-6 font-semibold hover:bg-white hover:text-ink"
             >
               {t("hero.shop")}
             </a>
@@ -82,16 +82,16 @@ export default function FarmHomePage() {
         <div className="mx-auto max-w-6xl px-4 py-20">
           <h2 className={`${sectionTitle} text-brand-dark`}>{t("ourFarm.title")}</h2>
           <p className="mt-5 max-w-[52ch] text-lg leading-relaxed">{t("ourFarm.body")}</p>
-          <ul className="mt-10 grid gap-x-6 gap-y-10 md:grid-cols-3">
+          <ul className="rise-list mt-10 grid gap-x-6 gap-y-10 md:grid-cols-3">
             {farmPhotos.map(({ key, src, layout }) => (
               <li key={key} className={layout}>
-                <div className="relative h-72 overflow-hidden md:h-96">
+                <div className="photo-zoom relative h-72 overflow-clip rounded-card md:h-96">
                   <Image
                     src={src}
                     alt={t(`ourFarm.photos.${key}.alt`)}
                     fill
                     sizes={layout ? "(min-width: 768px) 760px, 100vw" : "(min-width: 768px) 370px, 100vw"}
-                    className="object-cover"
+                    className="photo-drift object-cover"
                   />
                 </div>
                 <p className="mt-3 font-medium">{t(`ourFarm.photos.${key}.caption`)}</p>
