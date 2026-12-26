@@ -30,7 +30,7 @@ export function HouseGallery({ photos, badge }: { photos: Photo[]; badge: string
             type="button"
             aria-pressed={index === selected}
             onClick={() => setSelected(index)}
-            className="group cursor-pointer rounded-xl p-1 text-sm transition-colors font-medium aria-pressed:bg-accent aria-pressed:text-white"
+            className="group cursor-pointer rounded-xl p-1 text-[clamp(0.7rem,3.6vw,0.875rem)] transition-colors font-medium aria-pressed:bg-accent aria-pressed:text-white"
           >
             <span className="relative block aspect-[4/3] overflow-clip rounded-lg">
               <Image src={photo.src} alt="" fill sizes="100px" className="object-cover" />

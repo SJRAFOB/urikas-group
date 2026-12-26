@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { locales } from "@/i18n/locales";
 import { getAssetPath, getHomePath, getInternalPath, getSiteFromHost, getSiteUrl } from "./routing";
 
 describe("getSiteFromHost", () => {
@@ -39,22 +40,36 @@ describe("getInternalPath", () => {
 
 describe("getSiteUrl", () => {
   it("utilise http en local et https ailleurs", () => {
-    expect(getSiteUrl("farm", "localhost:3000")).toBe("http://farm.localhost:3000");
-    expect(getSiteUrl("ice-haven", "example.com")).toBe("https://icehaven.example.com");
-    expect(getSiteUrl("group", "example.com")).toBe("https://example.com");
+    expect(getSiteUrl("farm", "en", "localhost:3000")).toBe("http://farm.localhost:3000");
+    expect(getSiteUrl("ice-haven", "en", "example.com")).toBe("https://icehaven.example.com");
+    expect(getSiteUrl("group", "en", "example.com")).toBe("https://example.com");
+  });
+});
+
+describe("langues", () => {
+  it("met la langue dans l'adresse, sauf l'anglais", () => {
+    expect(getSiteUrl("farm", "yo", "example.com")).toBe("https://farm.example.com/yo");
+    expect(getHomePath("farm", "yo", "")).toBe("/yo");
+    expect(getSiteUrl("farm", "yo", "exemple.github.io", "/demo")).toBe("https://exemple.github.io/demo/yo/farm/");
+    expect(getHomePath("group", "fr", "/demo")).toBe("/demo/fr/");
+  });
+
+  it.each(locales)("%s : le lien mène à la page dans cette langue", (locale) => {
+    const url = new URL(getSiteUrl("ice-haven", locale, "example.com"));
+    expect(getInternalPath(url.host, url.pathname)).toBe(`/${locale}/ice-haven`);
   });
 });
 
 describe("démonstration GitHub Pages", () => {
   it("range chaque société dans son dossier", () => {
-    expect(getSiteUrl("farm", "exemple.github.io", "/demo")).toBe("https://exemple.github.io/demo/farm/");
-    expect(getSiteUrl("group", "exemple.github.io", "/demo")).toBe("https://exemple.github.io/demo/");
-    expect(getHomePath("ice-haven", "/demo")).toBe("/demo/icehaven/");
+    expect(getSiteUrl("farm", "en", "exemple.github.io", "/demo")).toBe("https://exemple.github.io/demo/farm/");
+    expect(getSiteUrl("group", "en", "exemple.github.io", "/demo")).toBe("https://exemple.github.io/demo/");
+    expect(getHomePath("ice-haven", "en", "/demo")).toBe("/demo/icehaven/");
     expect(getAssetPath("/share/farm.jpg", "/demo")).toBe("/demo/share/farm.jpg");
   });
 
   it("ne change rien sur le vrai site", () => {
-    expect(getHomePath("farm", "")).toBe("/");
+    expect(getHomePath("farm", "en", "")).toBe("/");
     expect(getAssetPath("/share/farm.jpg", "")).toBe("/share/farm.jpg");
   });
 });

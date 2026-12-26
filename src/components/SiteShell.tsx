@@ -1,5 +1,5 @@
 import type { CSSProperties, ReactNode } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { getBusinessData } from "@/config/business-data";
 import { getAssetPath } from "@/config/routing";
 import { sites, type SiteId } from "@/config/sites";
@@ -20,6 +20,7 @@ export function SiteShell({
 }) {
   const t = useTranslations("navigation");
   const texts = useTranslations("sites");
+  const locale = useLocale();
   const { brand, brandDark, accent, background, logo } = sites[site];
   const style = {
     "--brand": brand,
@@ -29,7 +30,7 @@ export function SiteShell({
     // Motif tiré du logo, répété sur toute la page.
     backgroundImage: `url(${getAssetPath(`/images/patterns/${logo}.svg`)})`,
   } as CSSProperties;
-  const businessData = site !== "admin" && getBusinessData(site, texts(`${site}.name`), texts(`${site}.description`));
+  const businessData = site !== "admin" && getBusinessData(site, texts(`${site}.name`), texts(`${site}.description`), locale);
 
   return (
     <div style={style} className="flex min-h-dvh flex-col">

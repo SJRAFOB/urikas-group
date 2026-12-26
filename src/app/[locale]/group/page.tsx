@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { useMessages, useTranslations } from "next-intl";
+import { useLocale, useMessages, useTranslations } from "next-intl";
 import { ContactSection } from "@/components/ContactSection";
 import { PhotoStrip } from "@/components/PhotoStrip";
 import { Questions } from "@/components/Questions";
@@ -39,6 +39,7 @@ const sectionTitle = "text-3xl font-bold tracking-tight text-balance md:text-5xl
 /** Accueil du groupe : les quatre bandes du logo deviennent les quatre sociétés. */
 export default function GroupHomePage() {
   const t = useTranslations();
+  const locale = useLocale();
   const commonQuestions = Object.values(useMessages().group.questions.items);
 
   return (
@@ -53,7 +54,7 @@ export default function GroupHomePage() {
           {businessIds.map((id, index) => (
             <li key={id} className="lift rounded-card" style={{ background: sites[id].tile, color: sites[id].onTile }}>
               <a
-                href={getSiteUrl(id)}
+                href={getSiteUrl(id, locale)}
                 className="group flex h-full flex-col rounded-card px-5 pt-5 pb-9 outline-offset-[-8px] focus-visible:outline-current"
               >
                 <div className="u-arch photo-zoom relative mx-auto aspect-[4/5] w-full max-w-72 overflow-clip">
@@ -84,7 +85,7 @@ export default function GroupHomePage() {
           {needs.map(({ site, section }) => (
             <li key={site}>
               <a
-                href={new URL(`#${section}`, getSiteUrl(site)).href}
+                href={new URL(`#${section}`, getSiteUrl(site, locale)).href}
                 className="group grid grid-cols-[3rem_1fr] items-center lift gap-x-5 rounded-card bg-white p-4 md:grid-cols-[3.5rem_1fr_auto] md:p-5"
               >
                 <Image src={`/logos/${sites[site].logo}/icone-1024.png`} alt="" width={56} height={56} className="max-md:row-span-2" />

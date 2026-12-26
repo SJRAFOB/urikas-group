@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { getWhatsAppUrl, whatsappNumber } from "@/config/contact";
 import { getSiteUrl } from "@/config/routing";
 import { getLinkedSites, sites, type SiteId } from "@/config/sites";
@@ -11,6 +11,7 @@ const PORTFOLIO_URL = "https://sjrafob.github.io";
 /** Pied de page identique sur tous les sites : seule la couleur de fond change. */
 export function SiteFooter({ site }: { site: SiteId }) {
   const t = useTranslations();
+  const locale = useLocale();
   const name = t(`sites.${site}.name`);
   const whatsappUrl = getWhatsAppUrl(whatsappNumber, t("contact.message", { site: name }));
 
@@ -23,7 +24,7 @@ export function SiteFooter({ site }: { site: SiteId }) {
             <li key={id} className="lift flex flex-col overflow-clip rounded-card" style={{ background: sites[id].tile, color: sites[id].onTile }}>
               {id === "group" && <GroupStripe />}
               <a
-                href={getSiteUrl(id)}
+                href={getSiteUrl(id, locale)}
                 className="flex min-h-32 flex-1 items-end p-3 text-[clamp(1rem,5vw,1.25rem)] font-bold leading-tight underline-offset-4 rounded-card outline-offset-[-6px] hover:underline focus-visible:outline-current sm:p-6 lg:min-h-40"
               >
                 {t(`sites.${id}.name`)}
@@ -68,7 +69,7 @@ export function SiteFooter({ site }: { site: SiteId }) {
           </div>
 
           <div className="mt-12 flex flex-wrap justify-between gap-x-8 gap-y-3 border-t border-white/40 pt-6 text-sm">
-            <a href={getSiteUrl("group")} className="underline-offset-4 hover:underline focus-visible:outline-white">
+            <a href={getSiteUrl("group", locale)} className="underline-offset-4 hover:underline focus-visible:outline-white">
               {t("footer.copyright")}
             </a>
             <p>
