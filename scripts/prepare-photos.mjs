@@ -35,6 +35,8 @@ const stockPhotos = [
   { name: "products/bell-peppers", id: "jiHLX4W6Klc", author: "Arthur Tseng", photo: "1769515370665-b6776f12b190" },
   { name: "products/tomatoes", id: "DZumHRD1f1s", author: "Martins Cardoso", photo: "1767978529638-ff1faefa00c5" },
   { name: "products/plantains", id: "5T3P1p2ZCcE", author: "Jason Leung", photo: "1774125364917-5980fa2fba54", crop: [0.1, 0.42, 0.58, 0.58] },
+  { name: "products/cucumbers", id: "2GiRcLP_jkI", author: "Harshal S. Hirve", photo: "1449300079323-02e209d9d3a6" },
+  { name: "products/watermelons", id: "2TYrR2IB72s", author: "Inbal Cohen", photo: "1563015181-85d2e7c46e20" },
   { name: "real-estate/house", id: "7W6O8y7U30s", author: "Ferdinand Asakome", photo: "1643297551340-19d8ad4f20ad" },
   { name: "construction/building-site", id: "rpyO1YBI6bU", author: "Divaris Shirichena", photo: "1787672357652-b1c8c1d17dc8" },
   { name: "ice-haven/ice-block", id: "XXtIJuB2XGE", author: "REGINE THOLEN", photo: "1775126703312-b25d1ece9cbb" },

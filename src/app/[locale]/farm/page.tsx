@@ -3,9 +3,9 @@ import { useTranslations } from "next-intl";
 import { ContactSection } from "@/components/ContactSection";
 import { OrderSteps } from "@/components/OrderSteps";
 import { PhotoBand } from "@/components/PhotoBand";
-import { Todo } from "@/components/Todo";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { FarmLocations } from "./FarmLocations";
+import { Markets } from "./Markets";
 import { Poultry } from "./Poultry";
 import { ProductList } from "./ProductList";
 
@@ -22,7 +22,6 @@ const sectionTitle = "text-3xl font-bold tracking-tight text-balance md:text-5xl
 
 export default function FarmHomePage() {
   const t = useTranslations("farm");
-  const todo = useTranslations("todo");
 
   return (
     <>
@@ -103,17 +102,10 @@ export default function FarmHomePage() {
         </div>
       </section>
 
-      <div className="mx-auto grid max-w-6xl gap-16 px-4 pt-20 md:grid-cols-2">
-        <ContactSection site="farm" />
+      <Markets />
 
-        <section id="market">
-          <h2 className={sectionTitle}>{t("market.title")}</h2>
-          <p className="mt-5 text-lg leading-relaxed">{t("market.body")}</p>
-          <p className="mt-6 flex flex-col items-start gap-3">
-            <Todo>{todo("marketDays")}</Todo>
-            <Todo>{todo("marketPlace")}</Todo>
-          </p>
-        </section>
+      <div className="mx-auto max-w-6xl px-4 pt-20">
+        <ContactSection site="farm" />
       </div>
     </>
   );

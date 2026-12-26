@@ -6,7 +6,7 @@
     },
     "farm": {
       "name": "Urikas Farm",
-      "summary": "Peppers, plantains, other crops and poultry, from a family farm based in Ibadan."
+      "summary": "Peppers, tomatoes, plantains, cucumbers, watermelons, corn and poultry, from a family farm based in Ibadan."
     },
     "ice-haven": {
       "name": "Urikas Ice-Haven",
@@ -48,8 +48,7 @@
     "price": "TODO: price",
     "unit": "TODO: unit",
     "whatsapp": "TODO: WhatsApp number",
-    "marketDays": "TODO: market days and hours",
-    "marketPlace": "TODO: market name and area",
+    "marketDays": "TODO: days and hours at each market",
     "availability": "TODO: availability"
   },
   "whatsapp": {
@@ -62,12 +61,12 @@
       "how-to-order": "Order",
       "restaurants": "Restaurants",
       "our-farm": "Our farm",
-      "market": "Market",
+      "market": "Markets",
       "contact": "Contact"
     },
     "hero": {
       "title": "Fresh peppers and plantains, straight from the farm",
-      "body": "Urikas Farm is a family farm based in Ibadan. We grow vegetables, corn and plantains, and we raise poultry.",
+      "body": "Urikas Farm is a family farm based in Ibadan. We grow peppers, tomatoes, plantains, cucumbers, watermelons and corn, and we raise poultry.",
       "shop": "See our products",
       "photoAlt": "Rows of young pepper plants with plantain trees behind them, under a low sun",
       "message": "Hello Urikas Farm, I would like to order."
@@ -113,9 +112,25 @@
           "name": "Plantains",
           "description": "To fry, boil or roast.",
           "photoAlt": "Green plantains"
+        },
+        "cucumbers": {
+          "name": "Cucumbers",
+          "description": "Crisp, for salads and snacks.",
+          "photoAlt": "Fresh green cucumbers"
+        },
+        "watermelons": {
+          "name": "Watermelons",
+          "description": "Sweet and juicy, to share.",
+          "photoAlt": "Watermelons cut in half, with red flesh"
         }
       },
-      "body": "What we sell changes with the season. Write to us to know what is available."
+      "body": "What we sell changes with the season. Write to us to know what is available.",
+      "ask": {
+        "title": "What is ready this week?",
+        "body": "Ask us before you order. We tell you what we have.",
+        "action": "Ask on WhatsApp",
+        "message": "Hello Urikas Farm, what is available this week?"
+      }
     },
     "restaurants": {
       "title": "Cooking for a restaurant?",
@@ -147,7 +162,14 @@
     },
     "market": {
       "title": "Find us at the market",
-      "body": "You can also meet us and buy in person."
+      "body": "Our produce is sold at three markets. Come and buy in person.",
+      "findOnMap": "Find on the map",
+      "findOnMapOf": "Find {name} on Google Maps",
+      "items": {
+        "bodija": "Bodija Market",
+        "ogere": "Ogere Market",
+        "ojaOba": "Oja Oba Market, Ibadan"
+      }
     },
     "poultry": {
       "title": "We raise poultry too",
@@ -279,6 +301,10 @@
         "order": {
           "question": "How do I order?",
           "answer": "Send us a message on WhatsApp. Tell us what you need, how much, and where you are. We answer with the price and what is available."
+        },
+        "markets": {
+          "question": "Where can I buy your farm products?",
+          "answer": "At Bodija Market, Ogere Market and Oja Oba Market in Ibadan. You can also order on WhatsApp."
         },
         "visit": {
           "question": "Can I see a house before I decide?",
