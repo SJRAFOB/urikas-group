@@ -96,7 +96,7 @@ export default function FarmHomePage() {
         </div>
       </section>
 
-      <section id="our-farm" className="bg-[#E4F0D6]">
+      <section id="our-farm">
         <div className="mx-auto max-w-6xl px-4 py-20">
           <h2 className={`${sectionTitle} text-brand-dark`}>{t("ourFarm.title")}</h2>
           <p className="mt-5 max-w-[52ch] text-lg leading-relaxed">{t("ourFarm.body")}</p>

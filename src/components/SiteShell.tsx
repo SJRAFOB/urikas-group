@@ -16,11 +16,18 @@ export function SiteShell({
   children: ReactNode;
 }) {
   const t = useTranslations("navigation");
-  const { brand, brandDark, accent } = sites[site];
-  const colors = { "--brand": brand, "--brand-dark": brandDark, "--accent": accent } as CSSProperties;
+  const { brand, brandDark, accent, background, logo } = sites[site];
+  const style = {
+    "--brand": brand,
+    "--brand-dark": brandDark,
+    "--accent": accent,
+    backgroundColor: background,
+    // Motif tiré du logo, répété sur toute la page.
+    backgroundImage: `url(/images/patterns/${logo}.svg)`,
+  } as CSSProperties;
 
   return (
-    <div style={colors} className="flex min-h-dvh flex-col">
+    <div style={style} className="flex min-h-dvh flex-col">
       <a
         href="#content"
         className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-10 focus:bg-white focus:p-3"

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="280" viewBox="0 0 360 280">
+  <!-- Cubes et flocons du logo Urikas Ice-Haven -->
+  <g fill="none" stroke="#C8E7F5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(60,56) rotate(0)"><path d="M0,-32 L28,-16 V16 L0,32 L-28,16 V-16 Z M-28,-16 L0,0 L28,-16 M0,0 V32"/></g>
+    <g transform="translate(200,86) rotate(18)"><path d="M0,-32 L28,-16 V16 L0,32 L-28,16 V-16 Z M-28,-16 L0,0 L28,-16 M0,0 V32"/></g>
+    <g transform="translate(52,206) rotate(-16)"><path d="M0,-32 L28,-16 V16 L0,32 L-28,16 V-16 Z M-28,-16 L0,0 L28,-16 M0,0 V32"/></g>
+    <g transform="translate(290,214) rotate(8)"><path d="M0,-32 L28,-16 V16 L0,32 L-28,16 V-16 Z M-28,-16 L0,0 L28,-16 M0,0 V32"/></g>
+    <g transform="translate(166,214)"><path transform="rotate(0)" d="M0,0 V-38 M0,-24 L-10,-34 M0,-24 L10,-34"/><path transform="rotate(45)" d="M0,0 V-38 M0,-24 L-10,-34 M0,-24 L10,-34"/><path transform="rotate(90)" d="M0,0 V-38 M0,-24 L-10,-34 M0,-24 L10,-34"/><path transform="rotate(135)" d="M0,0 V-38 M0,-24 L-10,-34 M0,-24 L10,-34"/><path transform="rotate(180)" d="M0,0 V-38 M0,-24 L-10,-34 M0,-24 L10,-34"/><path transform="rotate(225)" d="M0,0 V-38 M0,-24 L-10,-34 M0,-24 L10,-34"/><path transform="rotate(270)" d="M0,0 V-38 M0,-24 L-10,-34 M0,-24 L10,-34"/><path transform="rotate(315)" d="M0,0 V-38 M0,-24 L-10,-34 M0,-24 L10,-34"/></g>
+    <g transform="translate(312,60)"><path transform="rotate(0)" d="M0,0 V-38 M0,-24 L-10,-34 M0,-24 L10,-34"/><path transform="rotate(45)" d="M0,0 V-38 M0,-24 L-10,-34 M0,-24 L10,-34"/><path transform="rotate(90)" d="M0,0 V-38 M0,-24 L-10,-34 M0,-24 L10,-34"/><path transform="rotate(135)" d="M0,0 V-38 M0,-24 L-10,-34 M0,-24 L10,-34"/><path transform="rotate(180)" d="M0,0 V-38 M0,-24 L-10,-34 M0,-24 L10,-34"/><path transform="rotate(225)" d="M0,0 V-38 M0,-24 L-10,-34 M0,-24 L10,-34"/><path transform="rotate(270)" d="M0,0 V-38 M0,-24 L-10,-34 M0,-24 L10,-34"/><path transform="rotate(315)" d="M0,0 V-38 M0,-24 L-10,-34 M0,-24 L10,-34"/></g>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="180" viewBox="0 0 160 180">
+  <!-- U emboîtés du logo Urikas Group -->
+  <defs><g id="u"><path d="M-80,-90 V0 A80,80 0 0 0 80,0 V-90 Z" fill="#F3F5F6"/><g fill="none" stroke-width="15"><path d="M-72,-90 V0 A72,72 0 0 0 72,0 V-90" stroke="#DDEBE2"/><path d="M-57,-90 V0 A57,57 0 0 0 57,0 V-90" stroke="#DAECF6"/><path d="M-42,-90 V0 A42,42 0 0 0 42,0 V-90" stroke="#F4E1D8"/><path d="M-27,-90 V0 A27,27 0 0 0 27,0 V-90" stroke="#E2E4E5"/></g></g></defs>
+  <use href="#u" x="-80" y="270"/>
+  <use href="#u" x="80" y="270"/>
+  <use href="#u" x="240" y="270"/>
+  <use href="#u" x="0" y="180"/>
+  <use href="#u" x="160" y="180"/>
+  <use href="#u" x="-80" y="90"/>
+  <use href="#u" x="80" y="90"/>
+  <use href="#u" x="240" y="90"/>
+  <use href="#u" x="0" y="0"/>
+  <use href="#u" x="160" y="0"/>
+  <use href="#u" x="-80" y="-90"/>
+  <use href="#u" x="80" y="-90"/>
+  <use href="#u" x="240" y="-90"/>
+  <use href="#u" x="0" y="-180"/>
+  <use href="#u" x="160" y="-180"/>
+</svg>

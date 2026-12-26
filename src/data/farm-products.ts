@@ -22,7 +22,7 @@ export const farmProducts: FarmProduct[] = [
   { id: "bell-peppers", price: null, unit: null, status: null, color: "#FFE79A" },
   { id: "tomatoes", price: null, unit: null, status: null, color: "#FBC4B8" },
   { id: "corn", price: null, unit: null, status: null, color: "#FAD98B" },
-  { id: "plantains", price: null, unit: null, status: null, color: "#CFE3B4" },
+  { id: "plantains", price: null, unit: null, status: null, color: "#AFD27F" },
 ];
 
 /** Élevage : présenté sur le site, sans prix ni panier pour l'instant. */
