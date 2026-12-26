@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { getMarketUrl, markets } from "@/data/markets";
 
 /** Marchés où des revendeurs vendent les produits : le nom en grand, sur une photo de marché. */
@@ -12,7 +13,12 @@ export function Markets() {
         <div>
           <h2 className="text-3xl font-bold tracking-tight text-balance md:text-5xl">{t("title")}</h2>
           <p className="mt-5 max-w-[40ch] text-lg leading-relaxed">{t("body")}</p>
-          <p className="mt-6 max-w-[40ch] text-sm">{t("photoNote")}</p>
+          <h3 className="mt-10 text-xl font-bold md:text-2xl">{t("resell.title")}</h3>
+          <p className="mt-2 max-w-[40ch] leading-relaxed">{t("resell.body")}</p>
+          <div className="mt-5">
+            <WhatsAppButton message={t("resell.message")} label={t("resell.action")} />
+          </div>
+          <p className="mt-10 max-w-[40ch] text-sm">{t("photoNote")}</p>
         </div>
         <ul className="grid gap-4">
           {markets.map((market) => (

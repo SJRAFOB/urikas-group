@@ -169,7 +169,13 @@
         "ogere": "Ogere Market",
         "ojaOba": "Oja Oba Market, Ibadan"
       },
-      "photoNote": "The Ogere and Oja Oba photos are illustrations."
+      "photoNote": "The Ogere and Oja Oba photos are illustrations.",
+      "resell": {
+        "title": "Do you sell at a market?",
+        "body": "Buy from our farm to resell. Tell us what you need, and we send you our price.",
+        "action": "Buy to resell",
+        "message": "Hello Urikas Farm, I would like to buy your produce to resell. My market: ... Products: ... Quantity: ..."
+      }
     },
     "poultry": {
       "title": "We raise poultry too",
