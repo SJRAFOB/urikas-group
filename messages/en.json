@@ -213,6 +213,7 @@
     "illustrationNote": "The ice, house and building site photos are illustrations. They do not show our own work.",
     "nav": {
       "needs": "What you need",
+      "photos": "Photos",
       "about": "About us",
       "contact": "Contact"
     },
@@ -231,6 +232,67 @@
       "contact": "You can reach all four businesses on the same WhatsApp number.",
       "todo": "TODO: how the group started, and when",
       "photoAlt": "Long planted rows at Urikas Farm, with the sun low on the horizon"
+    },
+    "photos": {
+      "title": "See our farms",
+      "body": "These photos were taken on our own farms.",
+      "previous": "Back",
+      "next": "More photos",
+      "items": {
+        "rows": {
+          "caption": "Planted rows, ready for the day",
+          "alt": "Long planted rows between plantain trees"
+        },
+        "chickens": {
+          "caption": "Chickens, raised outdoors",
+          "alt": "Chickens on the ground at the farm"
+        },
+        "sunset": {
+          "caption": "The pepper field at sunset",
+          "alt": "A wide pepper field with the sun setting behind it"
+        },
+        "tanks": {
+          "caption": "Water tanks for the crops",
+          "alt": "Water tanks standing above the farm"
+        },
+        "turkeys": {
+          "caption": "Turkeys",
+          "alt": "Turkeys walking at the farm"
+        },
+        "pipe": {
+          "caption": "Pipes that bring water to the plantains",
+          "alt": "An irrigation pipe between young plantain trees"
+        },
+        "ducks": {
+          "caption": "Ducks",
+          "alt": "Ducks on the ground at the farm"
+        },
+        "secondFarm": {
+          "caption": "Our second farm",
+          "alt": "A planted field at the second farm, with palm trees behind"
+        }
+      }
+    },
+    "questions": {
+      "title": "Common questions",
+      "items": {
+        "order": {
+          "question": "How do I order?",
+          "answer": "Send us a message on WhatsApp. Tell us what you need, how much, and where you are. We answer with the price and what is available."
+        },
+        "visit": {
+          "question": "Can I see a house before I decide?",
+          "answer": "Yes. Choose a house on the Urikas Real Estate page and book a visit on WhatsApp."
+        },
+        "price": {
+          "question": "How do I get a price for building work?",
+          "answer": "Open the Urikas Construction Company page and answer a few questions. It prepares a WhatsApp message for you to send."
+        },
+        "where": {
+          "question": "Where are you?",
+          "answer": "We are in Ibadan, Nigeria. The Urikas Farm page shows our two farms on a map."
+        }
+      }
     }
   },
   "iceHaven": {
@@ -368,6 +430,23 @@
         "street": "A paved street between white houses",
         "courtyardHouse": "A large house around a paved courtyard with palm trees",
         "whiteHouse": "A white house with a lawn and palm trees"
+      },
+      "rooms": {
+        "outside": {
+          "label": "Outside"
+        },
+        "living": {
+          "label": "Living",
+          "alt": "Example of a living room"
+        },
+        "kitchen": {
+          "label": "Kitchen",
+          "alt": "Example of a kitchen"
+        },
+        "bedroom": {
+          "label": "Bedroom",
+          "alt": "Example of a bedroom"
+        }
       }
     },
     "visit": {
@@ -388,17 +467,43 @@
       }
     },
     "search": {
-      "title": "Did not find the right house?",
-      "body": "Tell us the area, the number of bedrooms and your budget. We will tell you if we have something for you.",
-      "message": "Hello Urikas Real Estate, I am looking for a house. Area: ... Bedrooms: ... Budget: ...",
-      "photoAlt": "An empty white room with a large window"
+      "title": "Tell us what you need",
+      "body": "Answer what you can. Your WhatsApp message writes itself.",
+      "intro": "Hello Urikas Real Estate, I am looking for a house.",
+      "offer": {
+        "label": "Rent or buy",
+        "rent": "To rent",
+        "buy": "To buy"
+      },
+      "bedrooms": {
+        "label": "Bedrooms",
+        "more": "4 or more"
+      },
+      "area": {
+        "label": "Area",
+        "placeholder": "Which part of Ibadan?"
+      },
+      "budget": {
+        "label": "Budget",
+        "placeholder": "Your maximum, in naira"
+      },
+      "questions": {
+        "label": "I want to know about",
+        "water": "Water",
+        "power": "Electricity",
+        "road": "Road access",
+        "parking": "Parking",
+        "papers": "House papers"
+      }
     },
     "areas": {
       "title": "Where our houses are",
       "body": "We are based in Ibadan.",
-      "todo": "TODO: areas of the city we cover"
+      "todo": "TODO: areas of the city we cover",
+      "caption": "Bodija, Ibadan",
+      "photoAlt": "Bodija, a district of Ibadan, seen from above"
     },
-    "illustrationNote": "All the photos on this page are examples. They do not show our own houses. Our own photos will replace them."
+    "illustrationNote": "The house and room photos on this page are examples. They do not show our own houses, and the rooms are not from the same house. Our own photos will replace them."
   },
   "construction": {
     "nav": {
@@ -444,7 +549,9 @@
       "photoAlt": {
         "brickHouse": "A finished brick building with a metal roof",
         "twoFloors": "A two-storey brick house under construction",
-        "smallBuilding": "A small brick building before plastering"
+        "smallBuilding": "A small brick building before plastering",
+        "modernHouse": "A large modern house with palm trees and a lawn",
+        "upperFloor": "Builders working on the upper floor of a building"
       }
     },
     "quote": {
@@ -465,9 +572,36 @@
       }
     },
     "ask": {
-      "title": "Have a plan already? Even a sketch helps",
-      "body": "Send us a photo of it on WhatsApp, with the place and the size of the land.",
-      "message": "Hello Urikas Construction Company, I would like a price. Project: ... Place: ... Size of the land: ...",
+      "title": "Prepare your request",
+      "body": "Answer what you can. Your WhatsApp message writes itself, and you can add photos in WhatsApp.",
+      "intro": "Hello Urikas Construction Company, I would like a price.",
+      "work": {
+        "label": "Project",
+        "house": "New house",
+        "extension": "Extension",
+        "repairs": "Repairs",
+        "other": "Something else"
+      },
+      "stage": {
+        "label": "Where I am now",
+        "idea": "Just an idea",
+        "land": "I have the land",
+        "started": "Work has started"
+      },
+      "ready": {
+        "label": "I can send",
+        "plan": "A plan or sketch",
+        "photos": "Photos",
+        "measurements": "Measurements"
+      },
+      "place": {
+        "label": "Place",
+        "placeholder": "City and area"
+      },
+      "size": {
+        "label": "Size of the land",
+        "placeholder": "For example, 15 m by 30 m"
+      },
       "photoAlt": "A hand-drawn garden and house plan on a wooden table"
     },
     "areas": {
@@ -475,6 +609,38 @@
       "body": "We are based in Ibadan.",
       "todo": "TODO: cities and areas we cover, office address"
     },
-    "illustrationNote": "All the photos on this page are examples. They do not show our own building sites. Our own photos will replace them."
+    "illustrationNote": "All the photos on this page are examples. They do not show our own building sites. Our own photos will replace them.",
+    "stages": {
+      "title": "Build it yourself, one step at a time",
+      "body": "Move the slider to see what each stage looks like. The photos show different buildings.",
+      "slider": "Building stage",
+      "items": {
+        "walls": {
+          "title": "Walls",
+          "body": "The walls go up, with concrete beams above the doors and windows.",
+          "alt": "Brick walls with concrete beams on a building site"
+        },
+        "roof": {
+          "title": "Roof",
+          "body": "Wooden trusses give the roof its shape before it is covered.",
+          "alt": "A brick house with the wooden frame of its roof"
+        },
+        "plaster": {
+          "title": "Plaster",
+          "body": "The roof is covered, and the walls receive their plaster.",
+          "alt": "A house with a finished roof and plastered walls, still a building site"
+        },
+        "finished": {
+          "title": "Finished",
+          "body": "Doors, windows and paint. Then the site is cleaned.",
+          "alt": "A grey house with a green metal roof"
+        }
+      }
+    }
+  },
+  "messageBuilder": {
+    "preview": "Your message",
+    "send": "Send on WhatsApp",
+    "privacy": "This website does not save your answers. WhatsApp opens with the message, and you send it yourself."
   }
 }

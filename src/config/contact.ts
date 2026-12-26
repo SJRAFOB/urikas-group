@@ -14,3 +14,12 @@ export function getWhatsAppUrl(number: string | null, message: string): string |
   const digits = number?.replace(/\D/g, "");
   return digits ? `https://wa.me/${digits}?text=${encodeURIComponent(message)}` : null;
 }
+
+/** Message en plusieurs lignes : une phrase, puis une ligne par réponse donnée. Les réponses vides sont ignorées. */
+export function buildMessage(intro: string, answers: { label: string; values: string[] }[]): string {
+  const lines = answers
+    .map(({ label, values }) => ({ label, text: values.map((value) => value.trim()).filter(Boolean).join(", ") }))
+    .filter(({ text }) => text)
+    .map(({ label, text }) => `${label}: ${text}`);
+  return [intro, ...lines].join("\n");
+}

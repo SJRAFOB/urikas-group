@@ -1,8 +1,8 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { ContactSection } from "@/components/ContactSection";
+import { MessageBuilder } from "@/components/MessageBuilder";
 import { OrderSteps } from "@/components/OrderSteps";
-import { PhotoBand } from "@/components/PhotoBand";
 import { Todo } from "@/components/Todo";
 import { ListingSection } from "./ListingSection";
 
@@ -12,10 +12,14 @@ const choices = [
   { key: "buy", href: "#to-buy", photo: "/images/real-estate/house.webp", position: "object-[92%_50%]" },
 ] as const;
 
+/** Ce que le visiteur veut savoir avant de se déplacer. */
+const questions = ["water", "power", "road", "parking", "papers"] as const;
+
 const visitSteps = ["choose", "message", "visit"] as const;
 
 export default function RealEstateHomePage() {
   const t = useTranslations("realEstate");
+  const tMessage = useTranslations("messageBuilder");
 
   return (
     <>
@@ -36,7 +40,7 @@ export default function RealEstateHomePage() {
                     alt=""
                     fill
                     sizes="(min-width: 768px) 270px, 50vw"
-                    className={`object-cover ${position}`}
+                    className={`photo-reveal object-cover ${position}`}
                     priority
                   />
                 </span>
@@ -58,23 +62,42 @@ export default function RealEstateHomePage() {
         steps={visitSteps.map((step) => ({ title: t(`visit.steps.${step}.title`), body: t(`visit.steps.${step}.body`) }))}
       />
 
-      <PhotoBand
+      <MessageBuilder
         id="search"
         title={t("search.title")}
         body={t("search.body")}
-        message={t("search.message")}
-        photo={{ src: "/images/real-estate/empty-room.webp", alt: t("search.photoAlt") }}
+        intro={t("search.intro")}
+        fields={[
+          { id: "offer", type: "one", label: t("search.offer.label"), options: [t("search.offer.rent"), t("search.offer.buy")] },
+          { id: "bedrooms", type: "one", label: t("search.bedrooms.label"), options: ["1", "2", "3", t("search.bedrooms.more")] },
+          { id: "area", type: "text", label: t("search.area.label"), placeholder: t("search.area.placeholder") },
+          { id: "budget", type: "text", label: t("search.budget.label"), placeholder: t("search.budget.placeholder") },
+          { id: "questions", type: "many", label: t("search.questions.label"), options: questions.map((key) => t(`search.questions.${key}`)) },
+        ]}
+        labels={{ preview: tMessage("preview"), send: tMessage("send"), privacy: tMessage("privacy") }}
       />
 
-      <div className="mx-auto grid max-w-6xl gap-16 px-4 pt-20 md:grid-cols-2">
+      <section id="areas">
+        <figure className="relative">
+          <div className="relative h-72 md:h-[28rem]">
+            <Image src="/images/real-estate/ibadan.webp" alt={t("areas.photoAlt")} fill sizes="100vw" className="object-cover" />
+          </div>
+          <figcaption className="absolute top-0 left-0 bg-white px-4 py-2 font-medium">{t("areas.caption")}</figcaption>
+        </figure>
+        {/* Le texte remonte sur la photo pour lier les deux. */}
+        <div className="relative mx-auto -mt-16 max-w-6xl px-4">
+          <div className="max-w-xl bg-white p-6 md:p-10">
+            <h2 className="text-3xl font-bold tracking-tight md:text-5xl">{t("areas.title")}</h2>
+            <p className="mt-5 text-lg leading-relaxed">{t("areas.body")}</p>
+            <p className="mt-6">
+              <Todo>{t("areas.todo")}</Todo>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div className="mx-auto max-w-6xl px-4 pt-20">
         <ContactSection site="real-estate" />
-        <section>
-          <h2 className="text-3xl font-bold tracking-tight md:text-5xl">{t("areas.title")}</h2>
-          <p className="mt-5 text-lg leading-relaxed">{t("areas.body")}</p>
-          <p className="mt-6">
-            <Todo>{t("areas.todo")}</Todo>
-          </p>
-        </section>
       </div>
 
       <p className="mx-auto mt-16 max-w-6xl px-4 text-sm">{t("illustrationNote")}</p>

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { ContactSection } from "@/components/ContactSection";
+import { PhotoStrip } from "@/components/PhotoStrip";
 import { Todo } from "@/components/Todo";
 import { getSiteUrl } from "@/config/routing";
 import { businessIds, sites, type BusinessId } from "@/config/sites";
@@ -20,6 +21,20 @@ const needs = [
   { site: "construction", section: "quote" },
 ] as const satisfies { site: BusinessId; section: string }[];
 
+/** Vraies photos, prises dans les fermes du groupe. */
+const farmPhotos = [
+  { key: "rows", src: "/images/farm/field-rows-day.webp" },
+  { key: "chickens", src: "/images/poultry/chickens.webp" },
+  { key: "sunset", src: "/images/farm/pepper-field-sunset.webp" },
+  { key: "tanks", src: "/images/farm/water-tanks.webp" },
+  { key: "turkeys", src: "/images/poultry/turkeys.webp" },
+  { key: "pipe", src: "/images/farm/irrigation-pipe.webp" },
+  { key: "ducks", src: "/images/poultry/ducks.webp" },
+  { key: "secondFarm", src: "/images/farm/second-farm.webp" },
+] as const;
+
+const questions = ["order", "visit", "price", "where"] as const;
+
 const sectionTitle = "text-3xl font-bold tracking-tight text-balance md:text-5xl";
 
 /** Accueil du groupe : les quatre bandes du logo deviennent les quatre sociétés. */
@@ -35,7 +50,7 @@ export default function GroupHomePage() {
 
       <section aria-label={t("group.businesses")}>
         <ul className="grid sm:grid-cols-2 lg:grid-cols-4">
-          {businessIds.map((id) => (
+          {businessIds.map((id, index) => (
             <li key={id} style={{ background: sites[id].tile, color: sites[id].onTile }}>
               <a
                 href={getSiteUrl(id)}
@@ -47,7 +62,8 @@ export default function GroupHomePage() {
                     alt=""
                     fill
                     sizes="(min-width: 1024px) 290px, 288px"
-                    className="object-cover"
+                    className="photo-reveal object-cover"
+                    style={{ animationDelay: `${index * 140}ms` }}
                     priority={id === "farm"}
                   />
                 </div>
@@ -82,6 +98,21 @@ export default function GroupHomePage() {
         </ul>
       </section>
 
+      <section id="photos" className="pt-20">
+        <div className="mx-auto max-w-6xl px-4">
+          <h2 className={sectionTitle}>{t("group.photos.title")}</h2>
+          <p className="mt-5 max-w-[52ch] text-lg leading-relaxed">{t("group.photos.body")}</p>
+        </div>
+        <PhotoStrip
+          photos={farmPhotos.map(({ key, src }) => ({
+            src,
+            alt: t(`group.photos.items.${key}.alt`),
+            caption: t(`group.photos.items.${key}.caption`),
+          }))}
+          labels={{ list: t("group.photos.title"), previous: t("group.photos.previous"), next: t("group.photos.next") }}
+        />
+      </section>
+
       <section id="about" className="mt-20 bg-ink text-white">
         <div className="grid lg:grid-cols-2">
           <div className="relative min-h-72 lg:order-2">
@@ -101,6 +132,24 @@ export default function GroupHomePage() {
               <Todo>{t("group.about.todo")}</Todo>
             </p>
           </div>
+        </div>
+      </section>
+
+      <section id="questions" className="mx-auto max-w-6xl px-4 pt-20">
+        <h2 className={sectionTitle}>{t("group.questions.title")}</h2>
+        <div className="mt-10 grid gap-3">
+          {questions.map((key) => (
+            <details key={key} name="group-questions" className="group bg-white">
+              <summary className="flex min-h-16 cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-xl font-bold [&::-webkit-details-marker]:hidden">
+                {t(`group.questions.items.${key}.question`)}
+                {/* Le « + » tourne et devient une croix quand la réponse est ouverte. */}
+                <span aria-hidden className="text-3xl leading-none transition-transform group-open:rotate-45 motion-reduce:transition-none">
+                  +
+                </span>
+              </summary>
+              <p className="max-w-[64ch] px-5 pb-6 text-lg leading-relaxed">{t(`group.questions.items.${key}.answer`)}</p>
+            </details>
+          ))}
         </div>
       </section>
 

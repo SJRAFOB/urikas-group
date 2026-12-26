@@ -3,7 +3,7 @@ import { SiteShell } from "@/components/SiteShell";
 import { getSiteMetadata } from "@/config/metadata";
 import { getHomePath } from "@/config/routing";
 
-const sectionIds = ["needs", "about", "contact"] as const;
+const sectionIds = ["needs", "photos", "about", "contact"] as const;
 
 export const generateMetadata = () => getSiteMetadata("group");
 

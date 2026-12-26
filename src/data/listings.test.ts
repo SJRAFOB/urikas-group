@@ -1,11 +1,13 @@
 import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import messages from "../../messages/en.json";
-import { getAvailableListings, listings, type Listing } from "./listings";
+import { getAvailableListings, getRoomPhoto, listings, rooms, type Listing } from "./listings";
 
 describe("annonces", () => {
-  it.each(listings)("$id : photo et description présentes", ({ id, photo }) => {
-    expect(existsSync(`public${photo}`)).toBe(true);
+  it.each(listings)("$id : photos et description présentes", ({ id, photo }) => {
+    for (const src of [photo, ...rooms.map((room) => getRoomPhoto({ id }, room))]) {
+      expect(existsSync(`public${src}`), src).toBe(true);
+    }
     expect(messages.realEstate.listings.photoAlt[id]).toBeTruthy();
   });
 

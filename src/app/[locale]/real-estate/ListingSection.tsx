@@ -1,8 +1,8 @@
 import { useTranslations } from "next-intl";
-import { ExamplePhoto } from "@/components/ExamplePhoto";
 import { Todo } from "@/components/Todo";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
-import { getAvailableListings, type ListingOffer } from "@/data/listings";
+import { getAvailableListings, getRoomPhoto, rooms, type ListingOffer } from "@/data/listings";
+import { HouseGallery } from "./HouseGallery";
 
 /** Informations à demander aux propriétaires. */
 const facts = ["area", "bedrooms", "price"] as const;
@@ -10,6 +10,7 @@ const facts = ["area", "bedrooms", "price"] as const;
 /** Maisons à louer ou à vendre : titre à gauche, annonces à droite. */
 export function ListingSection({ id, offer, className = "" }: { id: string; offer: ListingOffer; className?: string }) {
   const t = useTranslations("realEstate.listings");
+  const badge = useTranslations("examplePhoto")("label");
   const houses = getAvailableListings(offer);
 
   return (
@@ -25,11 +26,16 @@ export function ListingSection({ id, offer, className = "" }: { id: string; offe
           <ul className="grid gap-6 sm:grid-cols-2">
             {houses.map((house) => (
               <li key={house.id} className="flex flex-col bg-white text-ink">
-                <ExamplePhoto
-                  src={house.photo}
-                  alt={t(`photoAlt.${house.id}`)}
-                  sizes="(min-width: 1024px) 370px, (min-width: 640px) 50vw, 100vw"
-                  className="aspect-[4/3]"
+                <HouseGallery
+                  badge={badge}
+                  photos={[
+                    { src: house.photo, label: t("rooms.outside.label"), alt: t(`photoAlt.${house.id}`) },
+                    ...rooms.map((room) => ({
+                      src: getRoomPhoto(house, room),
+                      label: t(`rooms.${room}.label`),
+                      alt: t(`rooms.${room}.alt`),
+                    })),
+                  ]}
                 />
                 <div className="flex grow flex-col p-5 md:p-6">
                   <h3 className="text-xl font-bold">{t(`${offer}.example`)}</h3>
