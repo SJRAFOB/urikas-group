@@ -6,7 +6,7 @@
     },
     "farm": {
       "name": "Urikas Farm",
-      "summary": "Peppers, plantains and other crops, grown in Ibadan."
+      "summary": "Peppers, plantains and other crops, from a family farm based in Ibadan."
     },
     "ice-haven": {
       "name": "Urikas Ice-Haven",
@@ -29,16 +29,111 @@
     "skipToContent": "Skip to content",
     "home": "{site}, home page",
     "businesses": "Our businesses",
-    "otherBusinesses": "Our other businesses"
+    "otherBusinesses": "Our other businesses",
+    "menu": "Menu",
+    "sections": "On this page"
   },
   "footer": {
     "partOfGroup": "Part of Urikas Group",
     "credit": "Website by <link>SJRAFOB</link>"
   },
-  "farmPhotoAlt": "Rows of young pepper plants with plantain trees behind them, under a low sun",
   "notFound": {
     "title": "This page does not exist",
     "body": "The address may be wrong, or the page may have moved.",
     "action": "Go to the home page"
+  },
+  "iceBlockAlt": "A large block of ice",
+  "todo": {
+    "price": "TODO: price",
+    "unit": "TODO: unit",
+    "whatsapp": "TODO: WhatsApp number",
+    "marketDays": "TODO: market days and hours",
+    "marketPlace": "TODO: market name and area"
+  },
+  "whatsapp": {
+    "action": "Message us on WhatsApp"
+  },
+  "farm": {
+    "nav": {
+      "products": "Products",
+      "restaurants": "Restaurants",
+      "our-farm": "Our farm",
+      "market": "Market",
+      "contact": "Contact"
+    },
+    "hero": {
+      "title": "Fresh peppers and plantains, straight from the farm",
+      "body": "Urikas Farm is a family farm based in Ibadan. We sell to homes, restaurants and markets.",
+      "shop": "See our products",
+      "photoAlt": "Rows of young pepper plants with plantain trees behind them, under a low sun",
+      "message": "Hello Urikas Farm, I would like to order."
+    },
+    "products": {
+      "title": "Our products",
+      "illustrationNote": "Some product photos are illustrations. Our own photos will replace them.",
+      "price": "{price} per {unit}",
+      "units": {
+        "kg": "kg",
+        "basket": "basket",
+        "bag": "bag",
+        "bunch": "bunch",
+        "piece": "piece"
+      },
+      "status": {
+        "available": "Available",
+        "coming_soon": "Coming soon",
+        "out_of_stock": "Out of stock"
+      },
+      "items": {
+        "peppers": {
+          "name": "Peppers",
+          "description": "Hot peppers for stews, soups and sauces.",
+          "photoAlt": "Red, orange and yellow hot peppers"
+        },
+        "bell-peppers": {
+          "name": "Bell peppers",
+          "description": "Mild and sweet, for stews and salads.",
+          "photoAlt": "Red and yellow bell peppers"
+        },
+        "tomatoes": {
+          "name": "Tomatoes",
+          "description": "For stews, sauces and salads.",
+          "photoAlt": "Ripe red tomatoes"
+        },
+        "corn": {
+          "name": "Corn",
+          "description": "Dried on the cob.",
+          "photoAlt": "Dried corn cobs from the farm, spread out on the floor"
+        },
+        "plantains": {
+          "name": "Plantains",
+          "description": "To fry, boil or roast.",
+          "photoAlt": "Green plantains"
+        }
+      }
+    },
+    "restaurants": {
+      "title": "Cooking for a restaurant?",
+      "body": "Tell us what you need and how often. We can prepare larger orders and deliver regularly. Prices for restaurants are on request.",
+      "message": "Hello Urikas Farm, I run a restaurant and would like a price for a regular order."
+    },
+    "ourFarm": {
+      "title": "Our farm",
+      "body": "We grow on 3 to 4 hectares, spread over several plots. One of them is in Ibadan.",
+      "plantains": "Plantain trees grow between the rows.",
+      "irrigation": "Drip irrigation brings water to each plant.",
+      "water": "Tanks keep water ready for the dry days.",
+      "plantainsAlt": "Plantain trees above long planted rows",
+      "irrigationAlt": "A black irrigation pipe running between plantain trees",
+      "waterAlt": "Two black water tanks on a metal tower at the farm"
+    },
+    "market": {
+      "title": "Find us at the market",
+      "body": "You can also buy from us in person."
+    },
+    "contact": {
+      "title": "Contact us",
+      "body": "Ask about a product, a price or a delivery."
+    }
   }
 }

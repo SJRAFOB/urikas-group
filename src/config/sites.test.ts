@@ -18,5 +18,6 @@ function contrast(a: string, b: string): number {
 describe("couleurs des sites", () => {
   it.each(Object.entries(sites))("%s : le texte blanc reste lisible", (_id, site) => {
     expect(contrast(site.brandDark, "#FFFFFF")).toBeGreaterThanOrEqual(4.5);
+    expect(contrast(site.accent, "#FFFFFF")).toBeGreaterThanOrEqual(4.5);
   });
 });

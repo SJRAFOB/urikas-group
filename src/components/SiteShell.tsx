@@ -2,12 +2,22 @@ import type { CSSProperties, ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { sites, type SiteId } from "@/config/sites";
 import { SiteFooter } from "./SiteFooter";
-import { SiteHeader } from "./SiteHeader";
+import { SiteHeader, type SectionLink } from "./SiteHeader";
 
 /** Cadre commun à tous les sites. Fixe aussi les couleurs de la société. */
-export function SiteShell({ site, children }: { site: SiteId; children: ReactNode }) {
+export function SiteShell({
+  site,
+  sections,
+  children,
+}: {
+  site: SiteId;
+  /** Liens vers les parties de la page, affichés dans l'en-tête. */
+  sections?: SectionLink[];
+  children: ReactNode;
+}) {
   const t = useTranslations("navigation");
-  const colors = { "--brand": sites[site].brand, "--brand-dark": sites[site].brandDark } as CSSProperties;
+  const { brand, brandDark, accent } = sites[site];
+  const colors = { "--brand": brand, "--brand-dark": brandDark, "--accent": accent } as CSSProperties;
 
   return (
     <div style={colors} className="flex min-h-dvh flex-col">
@@ -17,7 +27,7 @@ export function SiteShell({ site, children }: { site: SiteId; children: ReactNod
       >
         {t("skipToContent")}
       </a>
-      <SiteHeader site={site} />
+      <SiteHeader site={site} sections={sections} />
       <main id="content" className="flex-1">
         {children}
       </main>

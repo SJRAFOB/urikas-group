@@ -1,36 +1,90 @@
 /**
- * Prépare les photos de la ferme pour le site : npm run photos
- * - redresse et réduit chaque photo, puis la convertit en WebP ;
- * - supprime toutes les métadonnées, dont la position GPS (sharp le fait par défaut).
- * Les originaux, hors du dépôt, ne sont jamais modifiés.
+ * Prépare toutes les photos du site : npm run photos
+ * - photos de la ferme : originaux dans ../media (jamais modifiés, hors du dépôt) ;
+ * - photos libres de droits : téléchargées depuis Unsplash.
+ * Chaque image est réduite, convertie en WebP et vidée de ses métadonnées
+ * (dont la position GPS : sharp les supprime par défaut).
+ * Le fichier IMAGES-CREDITS.md est régénéré à chaque fois.
  */
-import { mkdir, stat } from "node:fs/promises";
+import { mkdir, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 
-const source = path.resolve(process.argv[2] ?? "../media/Urikas Farm");
-const destination = path.resolve("public/images/farm");
+const farmSource = path.resolve(process.argv[2] ?? "../media/Urikas Farm");
+const destination = path.resolve("public/images");
 
-/** nom sur le site : photo d'origine */
-const photos = {
-  "pepper-field-sunset": "PXL_20261122_163733952.PANO.jpg",
-  "pepper-rows": "PXL_20261122_163610662.RAW-01.jpg",
-  "field-rows-day": "PXL_20261226_063745742.RAW-01.COVER.jpg",
-  "plantain-grove": "PXL_20261226_062914259.RAW-01.COVER.jpg",
-  "irrigation-pipe": "PXL_20261226_063801196.RAW-01.COVER.jpg",
-  "water-tanks": "PXL_20261226_064226882.RAW-01.COVER.jpg",
-  "dried-corn": "PXL_20261226_064318418.RAW-01.COVER.jpg",
-};
+/** crop : zone gardée, en fractions de l'image [gauche, haut, largeur, hauteur]. */
+const farmPhotos = [
+  { name: "farm/pepper-field-sunset", file: "PXL_20261122_163733952.PANO.jpg" },
+  { name: "farm/field-rows-day", file: "PXL_20261226_063745742.RAW-01.COVER.jpg" },
+  { name: "farm/plantain-grove", file: "PXL_20261226_062914259.RAW-01.COVER.jpg" },
+  { name: "farm/irrigation-pipe", file: "PXL_20261226_063801196.RAW-01.COVER.jpg" },
+  { name: "farm/water-tanks", file: "PXL_20261226_064226882.RAW-01.COVER.jpg" },
+  { name: "products/corn", file: "PXL_20261226_064318418.RAW-01.COVER.jpg", crop: [0.17, 0.43, 0.48, 0.37] },
+];
 
-await mkdir(destination, { recursive: true });
+const stockPhotos = [
+  { name: "products/peppers", id: "WJ5mej6mWi4", author: "Timothy L Brock", photo: "1567539549213-cc1697632146" },
+  { name: "products/bell-peppers", id: "jiHLX4W6Klc", author: "Arthur Tseng", photo: "1769515370665-b6776f12b190" },
+  { name: "products/tomatoes", id: "DZumHRD1f1s", author: "Martins Cardoso", photo: "1767978529638-ff1faefa00c5" },
+  { name: "products/plantains", id: "5T3P1p2ZCcE", author: "Jason Leung", photo: "1774125364917-5980fa2fba54", crop: [0.1, 0.42, 0.58, 0.58] },
+  { name: "ice-haven/ice-block", id: "XXtIJuB2XGE", author: "REGINE THOLEN", photo: "1775126703312-b25d1ece9cbb" },
+];
 
-// Une photo à la fois : les originaux sont très grands (jusqu'à 50 mégapixels).
-for (const [name, file] of Object.entries(photos)) {
+async function save(input, { name, crop }, size) {
   const output = path.join(destination, `${name}.webp`);
-  await sharp(path.join(source, file))
-    .rotate()
-    .resize({ width: 2000, height: 2000, fit: "inside", withoutEnlargement: true })
+  await mkdir(path.dirname(output), { recursive: true });
+
+  // Redresser d'abord : le recadrage se fait sur l'image à l'endroit.
+  const { data, info } = await sharp(input).rotate().toBuffer({ resolveWithObject: true });
+  let image = sharp(data);
+  if (crop) {
+    const [left, top, width, height] = crop;
+    image = image.extract({
+      left: Math.round(left * info.width),
+      top: Math.round(top * info.height),
+      width: Math.floor(width * info.width),
+      height: Math.floor(height * info.height),
+    });
+  }
+  await image
+    .resize({ width: size, height: size, fit: "inside", withoutEnlargement: true })
     .webp({ quality: 76 })
     .toFile(output);
   console.log(`${name}.webp : ${Math.round((await stat(output)).size / 1024)} Ko`);
 }
+
+for (const photo of farmPhotos) {
+  await save(path.join(farmSource, photo.file), photo, photo.name.startsWith("farm/") ? 2000 : 1200);
+}
+
+// Petites images : elles peuvent se préparer en même temps.
+await Promise.all(stockPhotos.map(async (photo) => {
+  const response = await fetch(`https://images.unsplash.com/photo-${photo.photo}?w=2400&fm=jpg&q=85`);
+  if (!response.ok) throw new Error(`${photo.name} : téléchargement refusé (${response.status})`);
+  await save(Buffer.from(await response.arrayBuffer()), photo, 1200);
+}));
+
+const link = (id) => `https://unsplash.com/photos/${id}`;
+await writeFile(
+  "IMAGES-CREDITS.md",
+  `# Crédits des images
+
+Fichier créé par \`npm run photos\`. Ne pas le modifier à la main.
+
+## Photos de la ferme
+
+Prises sur place pour Urikas Farm.
+
+${farmPhotos.map(({ name }) => `- \`${name}.webp\``).join("\n")}
+
+## Photos libres de droits
+
+Images d'illustration, à remplacer par de vraies photos des produits dès que possible.
+Licence : [Unsplash License](https://unsplash.com/license), usage commercial autorisé, crédit facultatif.
+
+| Image | Auteur | Source |
+|---|---|---|
+${stockPhotos.map(({ name, author, id }) => `| \`${name}.webp\` | ${author} | ${link(id)} |`).join("\n")}
+`,
+);
