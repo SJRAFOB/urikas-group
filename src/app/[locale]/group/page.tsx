@@ -1,7 +1,8 @@
 import Image from "next/image";
-import { useTranslations } from "next-intl";
+import { useMessages, useTranslations } from "next-intl";
 import { ContactSection } from "@/components/ContactSection";
 import { PhotoStrip } from "@/components/PhotoStrip";
+import { Questions } from "@/components/Questions";
 import { Todo } from "@/components/Todo";
 import { getSiteUrl } from "@/config/routing";
 import { businessIds, sites, type BusinessId } from "@/config/sites";
@@ -33,13 +34,12 @@ const farmPhotos = [
   { key: "secondFarm", src: "/images/farm/second-farm.webp" },
 ] as const;
 
-const questions = ["order", "markets", "visit", "price", "where"] as const;
-
 const sectionTitle = "text-3xl font-bold tracking-tight text-balance md:text-5xl";
 
 /** Accueil du groupe : les quatre bandes du logo deviennent les quatre sociétés. */
 export default function GroupHomePage() {
   const t = useTranslations();
+  const commonQuestions = Object.values(useMessages().group.questions.items);
 
   return (
     <>
@@ -135,23 +135,7 @@ export default function GroupHomePage() {
         </div>
       </section>
 
-      <section id="questions" className="mx-auto max-w-6xl px-4 pt-20">
-        <h2 className={sectionTitle}>{t("group.questions.title")}</h2>
-        <div className="rise-list mt-10 grid gap-3">
-          {questions.map((key) => (
-            <details key={key} name="group-questions" className="group rounded-card bg-white">
-              <summary className="flex min-h-16 cursor-pointer list-none items-center rounded-card justify-between gap-4 px-5 py-4 text-xl font-bold [&::-webkit-details-marker]:hidden">
-                {t(`group.questions.items.${key}.question`)}
-                {/* Le « + » tourne et devient une croix quand la réponse est ouverte. */}
-                <span aria-hidden className="text-3xl leading-none transition-transform group-open:rotate-45 motion-reduce:transition-none">
-                  +
-                </span>
-              </summary>
-              <p className="max-w-[64ch] px-5 pb-6 text-lg leading-relaxed">{t(`group.questions.items.${key}.answer`)}</p>
-            </details>
-          ))}
-        </div>
-      </section>
+      <Questions title={t("group.questions.title")} items={commonQuestions} />
 
       <div className="mx-auto max-w-6xl px-4 pt-20">
         <ContactSection site="group" />

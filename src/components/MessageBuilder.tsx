@@ -192,7 +192,7 @@ function Measure({ name, field, given, onChange, labels }: MeasureProps) {
 
   return (
     <>
-      <Choices type="radio" name={name} options={field.units} chosen={[unit.id]} onChoose={chooseUnit} />
+      {field.units.length > 1 && <Choices type="radio" name={name} options={field.units} chosen={[unit.id]} onChoose={chooseUnit} />}
       <div className="flex max-w-md gap-3">
         <NumberBox
           label={unit.sides === 2 ? labels.length : labels.number}

@@ -7,7 +7,7 @@ import { sites, type SiteId } from "./sites";
 export async function getSiteMetadata(site: SiteId): Promise<Metadata> {
   const t = await getTranslations("sites");
   const name = t(`${site}.name`);
-  const description = t(`${site}.summary`);
+  const description = t(`${site}.description`);
   const logos = getAssetPath(`/logos/${sites[site].logo}`);
   const url = getSiteUrl(site);
 

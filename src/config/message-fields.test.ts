@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
 import messages from "../../messages/en.json";
+import { iceQuestions } from "@/data/ice-questions";
+import { getFields, type QuestionTexts } from "@/data/questions";
 import { quoteQuestions } from "@/data/quote-questions";
 import { cleanAmount, cleanNumber, getMessageAnswers, getVisibleFields, type Answers, type MessageField } from "./message-fields";
 
@@ -39,26 +41,43 @@ describe("parcours de la demande de prix", () => {
   });
 });
 
-describe("questions", () => {
-  const texts: Record<string, { label: string; short: string; options?: Record<string, string>; placeholder?: string }> =
-    messages.construction.ask.fields;
-
+describe.each([
+  { form: "Construction", questions: quoteQuestions, texts: messages.construction.ask.fields as QuestionTexts },
+  { form: "Ice-Haven", questions: iceQuestions, texts: messages.iceHaven.ask.fields as QuestionTexts },
+])("questions de $form", ({ questions, texts }) => {
   it("n'a ni doublon ni texte en trop", () => {
-    expect(Object.keys(texts).sort()).toEqual(quoteQuestions.map(({ id }) => id).sort());
+    expect(Object.keys(texts).sort()).toEqual(questions.map(({ id }) => id).sort());
   });
 
-  it.each(quoteQuestions)("$id : textes complets et conditions valides", (question) => {
+  it.each(questions)("$id : textes complets et conditions valides", (question) => {
     const text = texts[question.id];
     expect(text.label && text.short).toBeTruthy();
     if (question.type === "text") expect(text.placeholder).toBeTruthy();
     else if ("options" in question) expect(Object.keys(text.options ?? {}).sort()).toEqual([...question.options].sort());
 
-    const earlier = quoteQuestions.slice(0, quoteQuestions.indexOf(question));
+    const earlier = questions.slice(0, questions.indexOf(question));
     for (const { field, is } of question.showIf ?? []) {
       const parent = earlier.find(({ id }) => id === field);
       expect(parent, `${field} doit venir avant`).toBeDefined();
       if (is && parent && "options" in parent) expect(parent.options).toEqual(expect.arrayContaining([...is]));
     }
+  });
+});
+
+describe("demande de glace", () => {
+  const fields = getFields(iceQuestions, messages.iceHaven.ask.fields as QuestionTexts, messages.messageBuilder.units);
+
+  it("demande le rythme aux entreprises, et l'adresse pour une livraison", () => {
+    const ids = (answers: Answers) => getVisibleFields(iceQuestions, answers).map(({ id }) => id);
+    expect(ids({ use: ["home"], receive: ["collect"] })).toEqual(["use", "keepCold", "blocks", "day", "time", "receive"]);
+    expect(ids({ use: ["business"], receive: ["delivery"] })).toEqual([
+      "use", "often", "keepCold", "blocks", "day", "time", "receive", "place",
+    ]);
+  });
+
+  it("écrit la quantité avec son unité", () => {
+    const written = getMessageAnswers(fields, { blocks: ["blocks", "4"], time: ["morning"] }).filter(({ values }) => values.length);
+    expect(written).toEqual([{ label: "Blocks", values: ["4 block(s)"] }, { label: "Time", values: ["Morning"] }]);
   });
 });
 

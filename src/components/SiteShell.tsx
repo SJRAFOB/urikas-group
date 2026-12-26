@@ -1,5 +1,6 @@
 import type { CSSProperties, ReactNode } from "react";
 import { useTranslations } from "next-intl";
+import { getBusinessData } from "@/config/business-data";
 import { getAssetPath } from "@/config/routing";
 import { sites, type SiteId } from "@/config/sites";
 import { SiteFooter } from "./SiteFooter";
@@ -18,6 +19,7 @@ export function SiteShell({
   children: ReactNode;
 }) {
   const t = useTranslations("navigation");
+  const texts = useTranslations("sites");
   const { brand, brandDark, accent, background, logo } = sites[site];
   const style = {
     "--brand": brand,
@@ -27,9 +29,17 @@ export function SiteShell({
     // Motif tiré du logo, répété sur toute la page.
     backgroundImage: `url(${getAssetPath(`/images/patterns/${logo}.svg`)})`,
   } as CSSProperties;
+  const businessData = site !== "admin" && getBusinessData(site, texts(`${site}.name`), texts(`${site}.description`));
 
   return (
     <div style={style} className="flex min-h-dvh flex-col">
+      {businessData && (
+        // « < » est échappé : un texte ne peut pas fermer la balise script.
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(businessData).replace(/</g, "\\u003c") }}
+        />
+      )}
       <a
         href="#content"
         className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-30 focus:rounded-full focus:bg-white focus:p-3"
