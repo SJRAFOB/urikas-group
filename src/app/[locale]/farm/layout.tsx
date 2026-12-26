@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
 import { SiteShell } from "@/components/SiteShell";
 import { getSiteMetadata } from "@/config/metadata";
+import { getHomePath } from "@/config/routing";
 
 const sectionIds = ["products", "poultry", "how-to-order", "restaurants", "our-farm", "market", "contact"] as const;
 
@@ -10,7 +11,7 @@ export default function FarmLayout({ children }: { children: React.ReactNode }) 
   const t = useTranslations("farm.nav");
 
   return (
-    <SiteShell site="farm" sections={sectionIds.map((id) => ({ href: `/#${id}`, label: t(id) }))}>
+    <SiteShell site="farm" sections={sectionIds.map((id) => ({ href: `${getHomePath("farm")}#${id}`, label: t(id) }))}>
       {children}
     </SiteShell>
   );

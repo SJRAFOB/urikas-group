@@ -1,12 +1,10 @@
 import Image from "next/image";
-import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { getWhatsAppUrl, whatsappNumber } from "@/config/contact";
+import { getHomePath } from "@/config/routing";
 import { sites, type SiteId } from "@/config/sites";
 import { BusinessLinks } from "./BusinessLinks";
 import { GroupStripe } from "./GroupStripe";
 import { SectionMenu } from "./SectionMenu";
-import { WhatsAppIcon } from "./WhatsAppIcon";
 
 export type SectionLink = { href: string; label: string };
 
@@ -15,13 +13,13 @@ export function SiteHeader({ site, sections = [] }: { site: SiteId; sections?: S
   const t = useTranslations();
   const name = t(`sites.${site}.name`);
   const logos = `/logos/${sites[site].logo}`;
-  const whatsappUrl = getWhatsAppUrl(whatsappNumber, t("contact.message", { site: name }));
 
   return (
     <header className="sticky top-0 z-20 bg-white">
       <GroupStripe />
-      <div className="mx-auto flex min-h-19 max-w-6xl items-center justify-between gap-4 px-4 py-2">
-        <Link href="/" aria-label={t("navigation.home", { site: name })} className="flex shrink items-center gap-3">
+      {/* Ordinateur : deux colonnes égales sur les côtés, donc le menu reste au milieu. */}
+      <div className="mx-auto flex min-h-19 max-w-6xl items-center justify-between gap-4 px-4 py-2 lg:grid lg:grid-cols-[1fr_auto_1fr]">
+        <a href={getHomePath(site)} aria-label={t("navigation.home", { site: name })} className="flex shrink items-center gap-3">
           {/* Téléphone : icône et nom en texte. Ordinateur : logo horizontal. */}
           <Image
             src={`${logos}/icone-1024.png`}
@@ -41,36 +39,23 @@ export function SiteHeader({ site, sections = [] }: { site: SiteId; sections?: S
               className="hidden h-13 w-auto md:block"
             />
           )}
-        </Link>
+        </a>
 
-        <div className="flex shrink-0 items-center gap-2 xl:gap-3">
-          {sections.length > 0 && (
-            <nav aria-label={t("navigation.sections")} className="mr-2 hidden lg:block">
-              <ul className="flex gap-4 text-sm font-medium xl:gap-5 xl:text-[0.95rem]">
-                {sections.map(({ href, label }) => (
-                  <li key={href}>
-                    <a href={href} className="underline-offset-8 hover:underline">
-                      {label}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </nav>
-          )}
+        {sections.length > 0 && (
+          <nav aria-label={t("navigation.sections")} className="hidden lg:col-start-2 lg:block">
+            <ul className="flex gap-4 text-sm font-medium xl:gap-6">
+              {sections.map(({ href, label }) => (
+                <li key={href}>
+                  <a href={href} className="underline-offset-8 hover:underline">
+                    {label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
 
-          {whatsappUrl && (
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-md border-2 border-ink text-sm font-semibold hover:bg-ink hover:text-white sm:px-3"
-            >
-              <WhatsAppIcon />
-              {/* Téléphone : icône seule, le texte reste lu par les lecteurs d'écran. */}
-              <span className="sr-only sm:not-sr-only">{t("navigation.whatsapp")}</span>
-            </a>
-          )}
-
+        <div className="shrink-0 lg:col-start-3 lg:justify-self-end">
           <button
             type="button"
             popoverTarget="business-menu"

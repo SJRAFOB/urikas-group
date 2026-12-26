@@ -11,6 +11,15 @@ const securityHeaders = [
   { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
 ];
 
+/** Démonstration GitHub Pages : fichiers fixes, sans serveur. Voir scripts/finish-demo.mjs. */
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH;
+const demoConfig: NextConfig = {
+  output: "export",
+  trailingSlash: true,
+  basePath,
+  images: { loader: "custom", loaderFile: "./src/config/demo-image-loader.ts" },
+};
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   turbopack: {
@@ -21,9 +30,13 @@ const nextConfig: NextConfig = {
       },
     },
   },
-  async headers() {
-    return [{ source: "/:path*", headers: securityHeaders }];
-  },
+  ...(basePath
+    ? demoConfig
+    : {
+        async headers() {
+          return [{ source: "/:path*", headers: securityHeaders }];
+        },
+      }),
 };
 
 export default createNextIntlPlugin()(nextConfig);

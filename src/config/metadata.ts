@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
-import { getSiteUrl } from "./routing";
+import { getAssetPath, getSiteUrl, isDemo } from "./routing";
 import { sites, type SiteId } from "./sites";
 
 /** Titre, description et icônes propres à chaque site. */
@@ -8,10 +8,11 @@ export async function getSiteMetadata(site: SiteId): Promise<Metadata> {
   const t = await getTranslations("sites");
   const name = t(`${site}.name`);
   const description = t(`${site}.summary`);
-  const logos = `/logos/${sites[site].logo}`;
+  const logos = getAssetPath(`/logos/${sites[site].logo}`);
+  const url = getSiteUrl(site);
 
   return {
-    metadataBase: new URL(getSiteUrl(site)),
+    metadataBase: new URL(url).origin,
     title: { default: name, template: `%s | ${name}` },
     description,
     // Aperçu affiché quand le lien est partagé sur WhatsApp ou Facebook.
@@ -20,8 +21,8 @@ export async function getSiteMetadata(site: SiteId): Promise<Metadata> {
       siteName: name,
       title: name,
       description,
-      url: "/",
-      images: [{ url: `/share/${sites[site].logo}.jpg`, width: 1200, height: 630, alt: name }],
+      url,
+      images: [{ url: new URL(getAssetPath(`/share/${sites[site].logo}.jpg`), url).href, width: 1200, height: 630, alt: name }],
     },
     twitter: { card: "summary_large_image" },
     icons: {
@@ -31,7 +32,7 @@ export async function getSiteMetadata(site: SiteId): Promise<Metadata> {
       ],
       apple: `${logos}/apple-touch-icon-180.png`,
     },
-    // L'espace d'administration ne doit pas apparaître dans Google.
-    robots: site === "admin" ? { index: false, follow: false } : undefined,
+    // Ni l'administration ni la démonstration ne doivent apparaître dans Google.
+    robots: site === "admin" || isDemo ? { index: false, follow: false } : undefined,
   };
 }
