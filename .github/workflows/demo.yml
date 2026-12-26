@@ -28,7 +28,7 @@ jobs:
       - run: npm ci
       - run: npm test
       # Ces fichiers ont besoin d'un serveur : retirés de cette copie seulement.
-      - run: rm -r src/proxy.ts "src/app/[locale]/admin" src/app/\[locale\]/*/\[...rest\]
+      - run: rm -r src/app/\[locale\]/*/\[...rest\] "src/app/[locale]/admin" src/proxy.ts
       - run: npm run build
       - run: node scripts/finish-demo.mjs
       - uses: actions/upload-pages-artifact@v3
