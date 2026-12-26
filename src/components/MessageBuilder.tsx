@@ -2,12 +2,8 @@
 
 import { useState } from "react";
 import { buildMessage, getWhatsAppUrl, whatsappNumber } from "@/config/contact";
+import { getMessageAnswers, getVisibleFields, type Answers, type MessageField } from "@/config/message-fields";
 import { WhatsAppIcon } from "./WhatsAppIcon";
-
-export type MessageField = { id: string; label: string } & (
-  | { type: "one" | "many"; options: string[] }
-  | { type: "text"; placeholder: string }
-);
 
 type MessageBuilderProps = {
   id: string;
@@ -21,14 +17,12 @@ type MessageBuilderProps = {
 
 /**
  * Le visiteur répond à quelques questions, et son message WhatsApp s'écrit sous ses yeux.
+ * Une réponse peut ouvrir des questions plus précises (showIf).
  * Rien n'est envoyé ni gardé par le site : c'est le visiteur qui envoie le message.
  */
 export function MessageBuilder({ id, title, body, intro, fields, labels }: MessageBuilderProps) {
-  const [answers, setAnswers] = useState<Record<string, string[]>>({});
-  const message = buildMessage(
-    intro,
-    fields.map((field) => ({ label: field.label, values: answers[field.id] ?? [] })),
-  );
+  const [answers, setAnswers] = useState<Answers>({});
+  const message = buildMessage(intro, getMessageAnswers(fields, answers));
   const url = getWhatsAppUrl(whatsappNumber, message);
 
   const set = (field: string, values: string[]) => setAnswers((current) => ({ ...current, [field]: values }));
@@ -45,9 +39,9 @@ export function MessageBuilder({ id, title, body, intro, fields, labels }: Messa
           <h2 className="text-3xl font-bold tracking-tight text-balance md:text-5xl">{title}</h2>
           <p className="mt-5 max-w-[48ch] text-lg leading-relaxed">{body}</p>
           <div className="mt-10 grid gap-8">
-            {fields.map((field) =>
+            {getVisibleFields(fields, answers).map((field) =>
               field.type === "text" ? (
-                <label key={field.id} className="block max-w-md">
+                <label key={field.id} className="photo-fade block max-w-md">
                   <span className="text-lg font-semibold">{field.label}</span>
                   <input
                     type="text"
@@ -60,26 +54,26 @@ export function MessageBuilder({ id, title, body, intro, fields, labels }: Messa
                   />
                 </label>
               ) : (
-                <fieldset key={field.id}>
+                <fieldset key={field.id} className="photo-fade">
                   <legend className="text-lg font-semibold">{field.label}</legend>
                   <div className="mt-3 flex flex-wrap gap-2">
                     {field.options.map((option) => (
                       <label
-                        key={option}
+                        key={option.id}
                         className="inline-flex min-h-12 cursor-pointer items-center rounded-md px-5 font-medium outline-2 -outline-offset-2 outline-white has-checked:bg-white has-checked:text-ink has-focus-visible:outline-4 has-focus-visible:outline-offset-3"
                       >
                         <input
                           type={field.type === "one" ? "radio" : "checkbox"}
                           name={`${id}-${field.id}`}
-                          checked={answers[field.id]?.includes(option) ?? false}
+                          checked={answers[field.id]?.includes(option.id) ?? false}
                           onChange={(event) =>
                             field.type === "one"
-                              ? set(field.id, [option])
-                              : toggle(field.id, option, event.target.checked)
+                              ? set(field.id, [option.id])
+                              : toggle(field.id, option.id, event.target.checked)
                           }
                           className="sr-only"
                         />
-                        {option}
+                        {option.label}
                       </label>
                     ))}
                   </div>

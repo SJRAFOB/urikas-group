@@ -68,11 +68,11 @@ export default function RealEstateHomePage() {
         body={t("search.body")}
         intro={t("search.intro")}
         fields={[
-          { id: "offer", type: "one", label: t("search.offer.label"), options: [t("search.offer.rent"), t("search.offer.buy")] },
-          { id: "bedrooms", type: "one", label: t("search.bedrooms.label"), options: ["1", "2", "3", t("search.bedrooms.more")] },
+          { id: "offer", type: "one", label: t("search.offer.label"), options: [{ id: "rent", label: t("search.offer.rent") }, { id: "buy", label: t("search.offer.buy") }] },
+          { id: "bedrooms", type: "one", label: t("search.bedrooms.label"), options: ["1", "2", "3", t("search.bedrooms.more")].map((label) => ({ id: label, label })) },
           { id: "area", type: "text", label: t("search.area.label"), placeholder: t("search.area.placeholder") },
           { id: "budget", type: "text", label: t("search.budget.label"), placeholder: t("search.budget.placeholder") },
-          { id: "questions", type: "many", label: t("search.questions.label"), options: questions.map((key) => t(`search.questions.${key}`)) },
+          { id: "questions", type: "many", label: t("search.questions.label"), options: questions.map((key) => ({ id: key, label: t(`search.questions.${key}`) })) },
         ]}
         labels={{ preview: tMessage("preview"), send: tMessage("send"), privacy: tMessage("privacy") }}
       />

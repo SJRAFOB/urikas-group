@@ -604,37 +604,223 @@
       }
     },
     "ask": {
-      "title": "Prepare your request",
-      "body": "Answer what you can. Your WhatsApp message writes itself, and you can add photos in WhatsApp.",
       "intro": "Hello Urikas Construction Company, I would like a price.",
-      "work": {
-        "label": "Project",
-        "house": "New house",
-        "extension": "Extension",
-        "repairs": "Repairs",
-        "other": "Something else"
-      },
-      "stage": {
-        "label": "Where I am now",
-        "idea": "Just an idea",
-        "land": "I have the land",
-        "started": "Work has started"
-      },
-      "ready": {
-        "label": "I can send",
-        "plan": "A plan or sketch",
-        "photos": "Photos",
-        "measurements": "Measurements"
-      },
-      "place": {
-        "label": "Place",
-        "placeholder": "City and area"
-      },
-      "size": {
-        "label": "Size of the land",
-        "placeholder": "For example, 15 m by 30 m"
-      },
-      "photoAlt": "A hand-drawn garden and house plan on a wooden table"
+      "title": "Prepare your request",
+      "body": "Start with your project. The next questions depend on your answers, and your WhatsApp message writes itself.",
+      "photoAlt": "A hand-drawn garden and house plan on a wooden table",
+      "fields": {
+        "work": {
+          "label": "What is your project?",
+          "short": "Project",
+          "options": {
+            "house": "New house",
+            "extension": "Extension",
+            "repairs": "Repairs",
+            "other": "Something else"
+          }
+        },
+        "stage": {
+          "label": "Where are you now?",
+          "short": "Stage",
+          "options": {
+            "idea": "Just an idea",
+            "land": "I have the land",
+            "started": "Work has started"
+          }
+        },
+        "landSize": {
+          "label": "How big is the land?",
+          "short": "Size of the land",
+          "placeholder": "For example, 15 m by 30 m"
+        },
+        "built": {
+          "label": "What is already built?",
+          "short": "Already built",
+          "options": {
+            "foundation": "Foundation",
+            "walls": "Walls",
+            "slab": "Concrete slab",
+            "roof": "Roof"
+          }
+        },
+        "houseType": {
+          "label": "What kind of house?",
+          "short": "Type of house",
+          "options": {
+            "bungalow": "Bungalow",
+            "duplex": "Duplex",
+            "flats": "Block of flats",
+            "unsure": "I don't know yet"
+          }
+        },
+        "flats": {
+          "label": "How many flats?",
+          "short": "Number of flats",
+          "options": {
+            "two": "2",
+            "three": "3",
+            "four": "4",
+            "more": "More than 4"
+          }
+        },
+        "bedrooms": {
+          "label": "How many bedrooms?",
+          "short": "Bedrooms",
+          "options": {
+            "two": "1 or 2",
+            "three": "3",
+            "four": "4",
+            "more": "5 or more"
+          }
+        },
+        "add": {
+          "label": "What do you want to add?",
+          "short": "To add",
+          "options": {
+            "bedroom": "Bedroom",
+            "kitchen": "Kitchen",
+            "bathroom": "Bathroom",
+            "floor": "Another floor",
+            "shop": "Shop",
+            "garage": "Garage"
+          }
+        },
+        "roomCount": {
+          "label": "How many bedrooms do you want to add?",
+          "short": "Bedrooms to add",
+          "options": {
+            "one": "1",
+            "two": "2",
+            "more": "3 or more"
+          }
+        },
+        "currentFloors": {
+          "label": "How many floors does the building have now?",
+          "short": "Floors now",
+          "options": {
+            "ground": "Ground floor only",
+            "one": "1 upper floor",
+            "more": "2 or more upper floors"
+          }
+        },
+        "currentRoof": {
+          "label": "What is on top of the building now?",
+          "short": "On top now",
+          "options": {
+            "slab": "Concrete slab",
+            "sheets": "Roofing sheets",
+            "unsure": "I don't know"
+          }
+        },
+        "extensionSize": {
+          "label": "How big should the extension be?",
+          "short": "Size of the extension",
+          "placeholder": "For example, 4 m by 5 m"
+        },
+        "repair": {
+          "label": "What needs repair?",
+          "short": "To repair",
+          "options": {
+            "roof": "Roof",
+            "walls": "Walls",
+            "floor": "Floor or tiles",
+            "plumbing": "Plumbing",
+            "electricity": "Electricity",
+            "doors": "Doors or windows",
+            "paint": "Paint"
+          }
+        },
+        "roofProblem": {
+          "label": "What is wrong with the roof?",
+          "short": "Roof",
+          "options": {
+            "leak": "It leaks",
+            "sheets": "Damaged sheets",
+            "wood": "Damaged wood",
+            "replace": "I want a new roof"
+          }
+        },
+        "wallProblem": {
+          "label": "What is wrong with the walls?",
+          "short": "Walls",
+          "options": {
+            "cracks": "Cracks",
+            "damp": "Damp",
+            "plaster": "Plaster falling off",
+            "fallen": "A wall has fallen"
+          }
+        },
+        "plumbingProblem": {
+          "label": "What is wrong with the plumbing?",
+          "short": "Plumbing",
+          "options": {
+            "leak": "A leak",
+            "blocked": "A blocked pipe",
+            "noWater": "No water",
+            "newBathroom": "I want a new bathroom"
+          }
+        },
+        "electricityProblem": {
+          "label": "What is wrong with the electricity?",
+          "short": "Electricity",
+          "options": {
+            "noPower": "No power in some rooms",
+            "sockets": "Sockets or lights",
+            "rewire": "All the wiring needs changing"
+          }
+        },
+        "paintArea": {
+          "label": "Where do you want to paint?",
+          "short": "Paint",
+          "options": {
+            "inside": "Inside",
+            "outside": "Outside"
+          }
+        },
+        "urgency": {
+          "label": "How urgent is it?",
+          "short": "Urgency",
+          "options": {
+            "now": "Very urgent",
+            "month": "This month",
+            "wait": "It can wait"
+          }
+        },
+        "description": {
+          "label": "What do you want to build?",
+          "short": "Description",
+          "placeholder": "For example, a fence, a shop or a warehouse"
+        },
+        "start": {
+          "label": "When do you want to start?",
+          "short": "Start",
+          "options": {
+            "soon": "As soon as possible",
+            "months": "In the next 3 months",
+            "year": "This year or later",
+            "unsure": "I don't know yet"
+          }
+        },
+        "place": {
+          "label": "Where is it?",
+          "short": "Place",
+          "placeholder": "City and area"
+        },
+        "budget": {
+          "label": "Do you have a budget?",
+          "short": "Budget",
+          "placeholder": "Your maximum, in naira"
+        },
+        "ready": {
+          "label": "What can you send us on WhatsApp?",
+          "short": "I can send",
+          "options": {
+            "plan": "A plan or sketch",
+            "photos": "Photos",
+            "measurements": "Measurements"
+          }
+        }
+      }
     },
     "areas": {
       "title": "Where we build",
