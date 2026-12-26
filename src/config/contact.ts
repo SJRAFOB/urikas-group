@@ -1,8 +1,8 @@
 /**
- * TODO: mettre ici le numéro WhatsApp du groupe, avec l'indicatif du pays.
+ * Numéro WhatsApp du groupe, avec l'indicatif du Nigeria (+234).
  * Il sera modifiable dans l'admin à l'étape 3.
  */
-export const whatsappNumber: string | null = null;
+export const whatsappNumber: string | null = "+234 803 949 5028";
 
 /** Lien qui ouvre WhatsApp avec un message prérempli. Renvoie null sans numéro. */
 export function getWhatsAppUrl(number: string | null, message: string): string | null {

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { getWhatsAppUrl } from "./contact";
+import { getWhatsAppUrl, whatsappNumber } from "./contact";
 
 describe("getWhatsAppUrl", () => {
   it("garde seulement les chiffres et encode le message", () => {
@@ -11,5 +11,11 @@ describe("getWhatsAppUrl", () => {
   it("ne crée aucun lien sans numéro", () => {
     expect(getWhatsAppUrl(null, "Hello")).toBeNull();
     expect(getWhatsAppUrl("  ", "Hello")).toBeNull();
+  });
+});
+
+describe("numéro du groupe", () => {
+  it("est un mobile nigérian complet : 234 puis 10 chiffres, sans le 0", () => {
+    expect(whatsappNumber?.replace(/\D/g, "")).toMatch(/^234[789]\d{9}$/);
   });
 });
