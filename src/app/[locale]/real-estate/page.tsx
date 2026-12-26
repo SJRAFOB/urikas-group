@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { useTranslations } from "next-intl";
+import { useMessages, useTranslations } from "next-intl";
 import { ContactSection } from "@/components/ContactSection";
 import { MessageBuilder } from "@/components/MessageBuilder";
 import { OrderSteps } from "@/components/OrderSteps";
@@ -19,7 +19,7 @@ const visitSteps = ["choose", "message", "visit"] as const;
 
 export default function RealEstateHomePage() {
   const t = useTranslations("realEstate");
-  const tMessage = useTranslations("messageBuilder");
+  const { messageBuilder: builder } = useMessages();
 
   return (
     <>
@@ -71,10 +71,17 @@ export default function RealEstateHomePage() {
           { id: "offer", type: "one", label: t("search.offer.label"), options: [{ id: "rent", label: t("search.offer.rent") }, { id: "buy", label: t("search.offer.buy") }] },
           { id: "bedrooms", type: "one", label: t("search.bedrooms.label"), options: ["1", "2", "3", t("search.bedrooms.more")].map((label) => ({ id: label, label })) },
           { id: "area", type: "text", label: t("search.area.label"), placeholder: t("search.area.placeholder") },
-          { id: "budget", type: "text", label: t("search.budget.label"), placeholder: t("search.budget.placeholder") },
+          {
+            id: "rentBudget",
+            type: "money",
+            label: t("search.rentBudget"),
+            periods: [{ id: "year", label: t("search.perYear") }, { id: "month", label: t("search.perMonth") }],
+            showIf: [{ field: "offer", is: ["rent"] }],
+          },
+          { id: "buyBudget", type: "money", label: t("search.buyBudget"), showIf: [{ field: "offer", is: ["buy"] }] },
           { id: "questions", type: "many", label: t("search.questions.label"), options: questions.map((key) => ({ id: key, label: t(`search.questions.${key}`) })) },
         ]}
-        labels={{ preview: tMessage("preview"), send: tMessage("send"), privacy: tMessage("privacy") }}
+        labels={builder.labels}
       />
 
       <section id="areas">

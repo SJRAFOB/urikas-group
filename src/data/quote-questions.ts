@@ -4,7 +4,11 @@ export type QuoteQuestion = {
   /** Clé de texte : construction.ask.fields.<id>. */
   id: string;
   showIf?: readonly ShowIf[];
-} & ({ type: "one" | "many"; options: readonly string[] } | { type: "text" });
+} & ({ type: "one" | "many"; options: readonly string[] } | { type: "text" | "money" } | { type: "size"; units: readonly SizeUnitId[] });
+
+/** Unités des tailles. Les textes sont dans messageBuilder.units. */
+export const sizeUnits = { feet: 2, metres: 2, plots: 1 } as const;
+export type SizeUnitId = keyof typeof sizeUnits;
 
 const work = (...is: string[]): ShowIf => ({ field: "work", is });
 const anyWork: ShowIf = { field: "work" };
@@ -20,7 +24,7 @@ export const quoteQuestions: readonly QuoteQuestion[] = [
 
   // Nouvelle maison
   { id: "stage", type: "one", options: ["idea", "land", "started"], showIf: [work("house")] },
-  { id: "landSize", type: "text", showIf: [work("house"), { field: "stage", is: ["land", "started"] }] },
+  { id: "landSize", type: "size", units: ["feet", "metres", "plots"], showIf: [work("house"), { field: "stage", is: ["land", "started"] }] },
   { id: "built", type: "many", options: ["foundation", "walls", "slab", "roof"], showIf: [work("house"), { field: "stage", is: ["started"] }] },
   { id: "houseType", type: "one", options: ["bungalow", "duplex", "flats", "unsure"], showIf: [work("house")] },
   { id: "flats", type: "one", options: ["two", "three", "four", "more"], showIf: [work("house"), { field: "houseType", is: ["flats"] }] },
@@ -31,7 +35,7 @@ export const quoteQuestions: readonly QuoteQuestion[] = [
   { id: "roomCount", type: "one", options: ["one", "two", "more"], showIf: [work("extension"), { field: "add", is: ["bedroom"] }] },
   { id: "currentFloors", type: "one", options: ["ground", "one", "more"], showIf: [work("extension"), { field: "add", is: ["floor"] }] },
   { id: "currentRoof", type: "one", options: ["slab", "sheets", "unsure"], showIf: [work("extension"), { field: "add", is: ["floor"] }] },
-  { id: "extensionSize", type: "text", showIf: [work("extension")] },
+  { id: "extensionSize", type: "size", units: ["feet", "metres"], showIf: [work("extension")] },
 
   // Réparations
   { id: "repair", type: "many", options: ["roof", "walls", "floor", "plumbing", "electricity", "doors", "paint"], showIf: [work("repairs")] },
@@ -48,6 +52,6 @@ export const quoteQuestions: readonly QuoteQuestion[] = [
   // Pour tous
   { id: "start", type: "one", options: ["soon", "months", "year", "unsure"], showIf: [work("house", "extension", "other")] },
   { id: "place", type: "text", showIf: [anyWork] },
-  { id: "budget", type: "text", showIf: [anyWork] },
+  { id: "budget", type: "money", showIf: [anyWork] },
   { id: "ready", type: "many", options: ["plan", "photos", "measurements"], showIf: [anyWork] },
 ];

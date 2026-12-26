@@ -39,7 +39,7 @@ export function BuildStages({ stages, label, badge }: { stages: Stage[]; label: 
           aria-valuetext={stages[current].title}
           className="h-12 w-full cursor-pointer accent-ink"
         />
-        <ol className="flex justify-between gap-2 lg:flex-col lg:gap-0">
+        <ol className="flex justify-between gap-0.5 sm:gap-2 lg:flex-col lg:gap-0">
           {stages.map(({ title }, index) => (
             <li key={title}>
               <button

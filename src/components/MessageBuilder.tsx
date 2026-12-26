@@ -2,7 +2,16 @@
 
 import { useState } from "react";
 import { buildMessage, getWhatsAppUrl, whatsappNumber } from "@/config/contact";
-import { getMessageAnswers, getVisibleFields, type Answers, type MessageField } from "@/config/message-fields";
+import {
+  cleanAmount,
+  cleanNumber,
+  getChosen,
+  getMessageAnswers,
+  getVisibleFields,
+  type Answers,
+  type FieldOption,
+  type MessageField,
+} from "@/config/message-fields";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 
 type MessageBuilderProps = {
@@ -12,8 +21,10 @@ type MessageBuilderProps = {
   /** Première phrase du message. */
   intro: string;
   fields: MessageField[];
-  labels: { preview: string; send: string; privacy: string };
+  labels: Labels;
 };
+
+type Labels = Record<"preview" | "send" | "privacy" | "length" | "width" | "number" | "amount", string>;
 
 /**
  * Le visiteur répond à quelques questions, et son message WhatsApp s'écrit sous ses yeux.
@@ -56,27 +67,25 @@ export function MessageBuilder({ id, title, body, intro, fields, labels }: Messa
               ) : (
                 <fieldset key={field.id} className="photo-fade">
                   <legend className="text-lg font-semibold">{field.label}</legend>
-                  <div className="mt-3 flex flex-wrap gap-2">
-                    {field.options.map((option) => (
-                      <label
-                        key={option.id}
-                        className="inline-flex min-h-12 cursor-pointer items-center rounded-md px-5 font-medium outline-2 -outline-offset-2 outline-white has-checked:bg-white has-checked:text-ink has-focus-visible:outline-4 has-focus-visible:outline-offset-3"
-                      >
-                        <input
-                          type={field.type === "one" ? "radio" : "checkbox"}
-                          name={`${id}-${field.id}`}
-                          checked={answers[field.id]?.includes(option.id) ?? false}
-                          onChange={(event) =>
-                            field.type === "one"
-                              ? set(field.id, [option.id])
-                              : toggle(field.id, option.id, event.target.checked)
-                          }
-                          className="sr-only"
-                        />
-                        {option.label}
-                      </label>
-                    ))}
-                  </div>
+                  {field.type === "size" || field.type === "money" ? (
+                    <Measure
+                      name={`${id}-${field.id}`}
+                      field={field}
+                      given={answers[field.id] ?? []}
+                      onChange={(values) => set(field.id, values)}
+                      labels={labels}
+                    />
+                  ) : (
+                    <Choices
+                      type={field.type === "one" ? "radio" : "checkbox"}
+                      name={`${id}-${field.id}`}
+                      options={field.options}
+                      chosen={answers[field.id] ?? []}
+                      onChoose={(option, checked) =>
+                        field.type === "one" ? set(field.id, [option]) : toggle(field.id, option, checked)
+                      }
+                    />
+                  )}
                 </fieldset>
               ),
             )}
@@ -103,5 +112,136 @@ export function MessageBuilder({ id, title, body, intro, fields, labels }: Messa
         </div>
       </div>
     </section>
+  );
+}
+
+type ChoicesProps = {
+  type: "radio" | "checkbox";
+  name: string;
+  options: FieldOption[];
+  chosen: string[];
+  onChoose: (option: string, checked: boolean) => void;
+};
+
+/** Réponses à cocher, en forme de boutons. */
+function Choices({ type, name, options, chosen, onChoose }: ChoicesProps) {
+  return (
+    <div className="mt-3 flex flex-wrap gap-2">
+      {options.map((option) => (
+        <label
+          key={option.id}
+          className="inline-flex min-h-12 cursor-pointer items-center rounded-md px-5 font-medium outline-2 -outline-offset-2 outline-white has-checked:bg-white has-checked:text-ink has-focus-visible:outline-4 has-focus-visible:outline-offset-3"
+        >
+          <input
+            type={type}
+            name={name}
+            checked={chosen.includes(option.id)}
+            onChange={(event) => onChoose(option.id, event.target.checked)}
+            className="sr-only"
+          />
+          {option.label}
+        </label>
+      ))}
+    </div>
+  );
+}
+
+type MeasureProps = {
+  name: string;
+  field: Extract<MessageField, { type: "size" | "money" }>;
+  /** [unité, nombre, nombre] */
+  given: string[];
+  onChange: (values: string[]) => void;
+  labels: Labels;
+};
+
+/** Nombre à écrire, avec son unité toujours visible dans la case. */
+function Measure({ name, field, given, onChange, labels }: MeasureProps) {
+  const [, first = "", second = ""] = given;
+
+  if (field.type === "money") {
+    const periods = field.periods ?? [];
+    const period = getChosen(periods, given[0]);
+    return (
+      <>
+        {periods.length > 0 && (
+          <Choices type="radio" name={name} options={periods} chosen={[period?.id ?? ""]} onChoose={(id) => onChange([id, first])} />
+        )}
+        <NumberBox
+          label={labels.amount}
+          before="₦"
+          after={period?.label}
+          inputMode="numeric"
+          value={first}
+          // Pendant la frappe, on garde le texte tel quel pour ne pas déplacer le curseur.
+          onChange={(text) => onChange([period?.id ?? "", text.replace(/[^\d,]/g, "").slice(0, 15)])}
+          onBlur={() => onChange([period?.id ?? "", cleanAmount(first)])}
+        />
+      </>
+    );
+  }
+
+  const unit = getChosen(field.units, given[0]);
+  if (!unit) return null;
+
+  function chooseUnit(id: string) {
+    // « 50 » pieds ne doit pas devenir « 50 » parcelles.
+    const sameSides = getChosen(field.type === "size" ? field.units : [], id)?.sides === unit?.sides;
+    onChange(sameSides ? [id, first, second] : [id]);
+  }
+
+  return (
+    <>
+      <Choices type="radio" name={name} options={field.units} chosen={[unit.id]} onChoose={chooseUnit} />
+      <div className="flex max-w-md gap-3">
+        <NumberBox
+          label={unit.sides === 2 ? labels.length : labels.number}
+          after={unit.label}
+          inputMode="decimal"
+          value={first}
+          onChange={(text) => onChange([unit.id, cleanNumber(text), second])}
+        />
+        {unit.sides === 2 && (
+          <NumberBox
+            label={labels.width}
+            after={unit.label}
+            inputMode="decimal"
+            value={second}
+            onChange={(text) => onChange([unit.id, first, cleanNumber(text)])}
+          />
+        )}
+      </div>
+    </>
+  );
+}
+
+type NumberBoxProps = {
+  label: string;
+  before?: string;
+  after?: string;
+  inputMode: "decimal" | "numeric";
+  value: string;
+  onChange: (text: string) => void;
+  onBlur?: () => void;
+};
+
+function NumberBox({ label, before, after, inputMode, value, onChange, onBlur }: NumberBoxProps) {
+  return (
+    <label className="mt-4 block w-full max-w-md min-w-0">
+      <span className="font-medium">{label}</span>
+      <span className="mt-2 flex min-h-12 items-center gap-2 rounded-md bg-white px-4 text-ink has-focus-visible:outline-3 has-focus-visible:outline-offset-3 has-focus-visible:outline-white">
+        {before && <span className="font-semibold">{before}</span>}
+        <input
+          type="text"
+          inputMode={inputMode}
+          autoComplete="off"
+          value={value}
+          onChange={(event) => onChange(event.target.value)}
+          onBlur={onBlur}
+          className="min-h-12 w-full min-w-0 bg-transparent outline-none"
+        />
+        {after && <span className="shrink-0 font-medium">{after}</span>}
+      </span>
+    </label>
   );
 }
