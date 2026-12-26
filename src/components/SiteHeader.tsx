@@ -20,7 +20,8 @@ export function SiteHeader({ site, sections = [] }: { site: SiteId; sections?: S
   return (
     <header className="sticky top-0 z-20 bg-white">
       <GroupStripe />
-      <div className="mx-auto flex min-h-19 max-w-6xl items-center justify-between gap-4 px-4 py-2">
+      {/* Ordinateur : deux colonnes égales sur les côtés, donc le menu reste au milieu. */}
+      <div className="mx-auto flex min-h-19 max-w-6xl items-center justify-between gap-4 px-4 py-2 lg:grid lg:grid-cols-[1fr_auto_1fr]">
         <Link href="/" aria-label={t("navigation.home", { site: name })} className="flex shrink items-center gap-3">
           {/* Téléphone : icône et nom en texte. Ordinateur : logo horizontal. */}
           <Image
@@ -43,31 +44,31 @@ export function SiteHeader({ site, sections = [] }: { site: SiteId; sections?: S
           )}
         </Link>
 
-        <div className="flex shrink-0 items-center gap-2 xl:gap-3">
-          {sections.length > 0 && (
-            <nav aria-label={t("navigation.sections")} className="mr-2 hidden lg:block">
-              <ul className="flex gap-4 text-sm font-medium xl:gap-5 xl:text-[0.95rem]">
-                {sections.map(({ href, label }) => (
-                  <li key={href}>
-                    <a href={href} className="underline-offset-8 hover:underline">
-                      {label}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </nav>
-          )}
+        {sections.length > 0 && (
+          <nav aria-label={t("navigation.sections")} className="hidden lg:col-start-2 lg:block">
+            <ul className="flex gap-4 text-sm font-medium xl:gap-5">
+              {sections.map(({ href, label }) => (
+                <li key={href}>
+                  <a href={href} className="underline-offset-8 hover:underline">
+                    {label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
 
+        <div className="flex shrink-0 items-center gap-2 lg:col-start-3 lg:justify-self-end">
           {whatsappUrl && (
             <a
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-md border-2 border-ink text-sm font-semibold hover:bg-ink hover:text-white sm:px-3"
+              className="flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-full bg-[#25D366] text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-white sm:px-4 lg:px-0 xl:px-4"
             >
               <WhatsAppIcon />
-              {/* Téléphone : icône seule, le texte reste lu par les lecteurs d'écran. */}
-              <span className="sr-only sm:not-sr-only">{t("navigation.whatsapp")}</span>
+              {/* Téléphone et petit ordinateur : icône seule, le texte reste lu par les lecteurs d'écran. */}
+              <span className="sr-only sm:not-sr-only lg:sr-only xl:not-sr-only">{t("navigation.whatsapp")}</span>
             </a>
           )}
 
