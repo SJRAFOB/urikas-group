@@ -1,6 +1,8 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { ContactSection } from "@/components/ContactSection";
+import { OrderSteps } from "@/components/OrderSteps";
+import { PhotoBand } from "@/components/PhotoBand";
 import { Todo } from "@/components/Todo";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { Poultry } from "./Poultry";
@@ -60,41 +62,21 @@ export default function FarmHomePage() {
 
       <Poultry />
 
-      <section id="how-to-order" className="mx-auto max-w-6xl px-4 py-20">
-        <h2 className={sectionTitle}>{t("howToOrder.title")}</h2>
-        <ol className="mt-10 grid gap-10 md:grid-cols-3">
-          {orderSteps.map((step, index) => (
-            <li key={step}>
-              <span aria-hidden className="u-shape flex h-16 w-14 items-center justify-center bg-accent pb-1 text-2xl font-bold text-white">
-                {index + 1}
-              </span>
-              <h3 className="mt-5 text-xl font-bold">{t(`howToOrder.steps.${step}.title`)}</h3>
-              <p className="mt-2 max-w-[40ch] leading-relaxed">{t(`howToOrder.steps.${step}.body`)}</p>
-            </li>
-          ))}
-        </ol>
-      </section>
+      <OrderSteps
+        title={t("howToOrder.title")}
+        steps={orderSteps.map((step) => ({
+          title: t(`howToOrder.steps.${step}.title`),
+          body: t(`howToOrder.steps.${step}.body`),
+        }))}
+      />
 
-      <section id="restaurants" className="bg-brand-dark text-white">
-        <div className="grid lg:grid-cols-2">
-          <div className="px-4 py-16 lg:ml-auto lg:w-full lg:max-w-[36rem] lg:py-24 lg:pr-14">
-            <h2 className={sectionTitle}>{t("restaurants.title")}</h2>
-            <p className="mt-5 max-w-[48ch] text-lg leading-relaxed">{t("restaurants.body")}</p>
-            <div className="mt-8">
-              <WhatsAppButton message={t("restaurants.message")} />
-            </div>
-          </div>
-          <div className="relative min-h-72">
-            <Image
-              src="/images/farm/field-rows-day.webp"
-              alt={t("restaurants.photoAlt")}
-              fill
-              sizes="(min-width: 1024px) 50vw, 100vw"
-              className="object-cover"
-            />
-          </div>
-        </div>
-      </section>
+      <PhotoBand
+        id="restaurants"
+        title={t("restaurants.title")}
+        body={t("restaurants.body")}
+        message={t("restaurants.message")}
+        photo={{ src: "/images/farm/field-rows-day.webp", alt: t("restaurants.photoAlt") }}
+      />
 
       <section id="our-farm">
         <div className="mx-auto max-w-6xl px-4 py-20">

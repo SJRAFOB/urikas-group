@@ -44,7 +44,6 @@
     "body": "The address may be wrong, or the page may have moved.",
     "action": "Go to the home page"
   },
-  "iceBlockAlt": "A large block of ice",
   "todo": {
     "price": "TODO: price",
     "unit": "TODO: unit",
@@ -195,5 +194,88 @@
   "group": {
     "businesses": "Our businesses",
     "illustrationNote": "The ice, house and building site photos are illustrations. They do not show our own work."
+  },
+  "iceHaven": {
+    "nav": {
+      "ice-blocks": "Ice blocks",
+      "delivery": "Delivery",
+      "how-to-order": "Order",
+      "businesses": "Businesses",
+      "contact": "Contact"
+    },
+    "hero": {
+      "title": "Ice blocks for your home or business",
+      "body": "We make ice blocks and bring them to you with our own van, in the morning or in the afternoon.",
+      "action": "Choose a delivery time",
+      "message": "Hello Urikas Ice-Haven, I would like to order ice blocks.",
+      "photoAlt": "A large block of ice"
+    },
+    "blocks": {
+      "title": "Our ice blocks",
+      "body": "Use them to keep food and drinks cold at home, at a party or in your shop. Tell us what you need to keep cold, and we help you choose how many blocks to take.",
+      "facts": {
+        "size": {
+          "label": "Size and weight",
+          "todo": "TODO: block sizes"
+        },
+        "price": {
+          "label": "Price",
+          "todo": "TODO: price per block"
+        },
+        "availability": {
+          "label": "Availability",
+          "todo": "TODO: availability"
+        }
+      }
+    },
+    "delivery": {
+      "title": "Ice melts, so you choose the time",
+      "body": "Pick the part of the day that suits you. We confirm the time with you on WhatsApp.",
+      "slots": {
+        "morning": {
+          "title": "Morning",
+          "hours": "TODO: morning hours",
+          "action": "Ask for a morning delivery",
+          "message": "Hello Urikas Ice-Haven, I would like ice blocks delivered in the morning."
+        },
+        "afternoon": {
+          "title": "Afternoon",
+          "hours": "TODO: afternoon hours",
+          "action": "Ask for an afternoon delivery",
+          "message": "Hello Urikas Ice-Haven, I would like ice blocks delivered in the afternoon."
+        }
+      },
+      "areas": "Where we deliver:",
+      "areasTodo": "TODO: delivery areas and fees"
+    },
+    "howToOrder": {
+      "title": "How to order",
+      "steps": {
+        "amount": {
+          "title": "Count your blocks",
+          "body": "Decide how many ice blocks you need, and for which day."
+        },
+        "time": {
+          "title": "Pick a time",
+          "body": "Choose morning or afternoon, when someone can receive the ice."
+        },
+        "message": {
+          "title": "Send us a message",
+          "body": "Write to us on WhatsApp with your address. We confirm the price, the time and how to pay."
+        }
+      }
+    },
+    "businesses": {
+      "title": "Need ice for your business?",
+      "body": "Tell us how many blocks you need and how often. We will tell you what we can deliver, and at what price.",
+      "message": "Hello Urikas Ice-Haven, I run a business and would like a price for ice blocks.",
+      "photoAlt": "Water bottles packed in crushed ice at a market stand"
+    },
+    "place": {
+      "title": "Where to find us",
+      "body": "Send us a message before you come, so your ice is ready.",
+      "todo": "TODO: address and opening hours"
+    },
+    "illustrationNote": "The photos on this page are illustrations. Our own photos will replace them."
   }
 }

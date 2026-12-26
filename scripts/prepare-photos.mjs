@@ -37,6 +37,7 @@ const stockPhotos = [
   { name: "real-estate/house", id: "7W6O8y7U30s", author: "Ferdinand Asakome", photo: "1643297551340-19d8ad4f20ad" },
   { name: "construction/building-site", id: "rpyO1YBI6bU", author: "Divaris Shirichena", photo: "1787672357652-b1c8c1d17dc8" },
   { name: "ice-haven/ice-block", id: "XXtIJuB2XGE", author: "REGINE THOLEN", photo: "1775126703312-b25d1ece9cbb" },
+  { name: "ice-haven/bottles-on-ice", id: "Go195Mdy8ws", author: "Barney Goodman", photo: "1787038728229-47363c456318" },
 ];
 
 const outputOf = ({ name }) => path.join(destination, `${name}.webp`);
@@ -111,7 +112,7 @@ ${farmPhotos.map(({ name }) => `- \`${name}.webp\``).join("\n")}
 ## Photos libres de droits
 
 Images d'illustration, à remplacer par de vraies photos dès que possible.
-Elles ne montrent ni les maisons ni les chantiers du groupe.
+Elles ne montrent ni la glace, ni les maisons, ni les chantiers du groupe.
 Licence : [Unsplash License](https://unsplash.com/license), usage commercial autorisé, crédit facultatif.
 
 | Image | Auteur | Source |

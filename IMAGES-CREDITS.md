@@ -20,7 +20,7 @@ Prises sur place pour Urikas Farm.
 ## Photos libres de droits
 
 Images d'illustration, à remplacer par de vraies photos dès que possible.
-Elles ne montrent ni les maisons ni les chantiers du groupe.
+Elles ne montrent ni la glace, ni les maisons, ni les chantiers du groupe.
 Licence : [Unsplash License](https://unsplash.com/license), usage commercial autorisé, crédit facultatif.
 
 | Image | Auteur | Source |
@@ -32,3 +32,4 @@ Licence : [Unsplash License](https://unsplash.com/license), usage commercial aut
 | `real-estate/house.webp` | Ferdinand Asakome | https://unsplash.com/photos/7W6O8y7U30s |
 | `construction/building-site.webp` | Divaris Shirichena | https://unsplash.com/photos/rpyO1YBI6bU |
 | `ice-haven/ice-block.webp` | REGINE THOLEN | https://unsplash.com/photos/XXtIJuB2XGE |
+| `ice-haven/bottles-on-ice.webp` | Barney Goodman | https://unsplash.com/photos/Go195Mdy8ws |
