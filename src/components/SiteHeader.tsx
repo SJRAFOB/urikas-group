@@ -1,12 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { getWhatsAppUrl, whatsappNumber } from "@/config/contact";
 import { sites, type SiteId } from "@/config/sites";
 import { BusinessLinks } from "./BusinessLinks";
 import { GroupStripe } from "./GroupStripe";
 import { SectionMenu } from "./SectionMenu";
-import { WhatsAppIcon } from "./WhatsAppIcon";
 
 export type SectionLink = { href: string; label: string };
 
@@ -15,7 +13,6 @@ export function SiteHeader({ site, sections = [] }: { site: SiteId; sections?: S
   const t = useTranslations();
   const name = t(`sites.${site}.name`);
   const logos = `/logos/${sites[site].logo}`;
-  const whatsappUrl = getWhatsAppUrl(whatsappNumber, t("contact.message", { site: name }));
 
   return (
     <header className="sticky top-0 z-20 bg-white">
@@ -46,7 +43,7 @@ export function SiteHeader({ site, sections = [] }: { site: SiteId; sections?: S
 
         {sections.length > 0 && (
           <nav aria-label={t("navigation.sections")} className="hidden lg:col-start-2 lg:block">
-            <ul className="flex gap-4 text-sm font-medium xl:gap-5">
+            <ul className="flex gap-4 text-sm font-medium xl:gap-6">
               {sections.map(({ href, label }) => (
                 <li key={href}>
                   <a href={href} className="underline-offset-8 hover:underline">
@@ -58,20 +55,7 @@ export function SiteHeader({ site, sections = [] }: { site: SiteId; sections?: S
           </nav>
         )}
 
-        <div className="flex shrink-0 items-center gap-2 lg:col-start-3 lg:justify-self-end">
-          {whatsappUrl && (
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex min-h-11 min-w-11 items-center justify-center gap-2 rounded-full bg-[#25D366] text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-white sm:px-4 lg:px-0 xl:px-4"
-            >
-              <WhatsAppIcon />
-              {/* Téléphone et petit ordinateur : icône seule, le texte reste lu par les lecteurs d'écran. */}
-              <span className="sr-only sm:not-sr-only lg:sr-only xl:not-sr-only">{t("navigation.whatsapp")}</span>
-            </a>
-          )}
-
+        <div className="shrink-0 lg:col-start-3 lg:justify-self-end">
           <button
             type="button"
             popoverTarget="business-menu"

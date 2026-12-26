@@ -3,6 +3,7 @@ import { useTranslations } from "next-intl";
 import { sites, type SiteId } from "@/config/sites";
 import { SiteFooter } from "./SiteFooter";
 import { SiteHeader, type SectionLink } from "./SiteHeader";
+import { WhatsAppFloatingButton } from "./WhatsAppFloatingButton";
 
 /** Cadre commun à tous les sites. Fixe aussi les couleurs de la société. */
 export function SiteShell({
@@ -39,6 +40,8 @@ export function SiteShell({
         {children}
       </main>
       <SiteFooter site={site} />
+      {/* L'admin est réservé à l'équipe : pas de bouton client. */}
+      {site !== "admin" && <WhatsAppFloatingButton site={site} />}
     </div>
   );
 }

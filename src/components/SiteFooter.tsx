@@ -34,7 +34,8 @@ export function SiteFooter({ site }: { site: SiteId }) {
       </nav>
 
       <div className="bg-brand-dark text-white">
-        <div className="mx-auto max-w-6xl px-4 py-12">
+        {/* Espace en bas : le bouton flottant ne cache ni le texte ni la signature. */}
+        <div className="mx-auto max-w-6xl px-4 pt-12 pb-26">
           <div className="grid gap-10 md:grid-cols-[1.6fr_1fr]">
             <div className="flex items-start gap-5">
               {/* Fond blanc : certains logos se voient mal sur une couleur sombre. */}
