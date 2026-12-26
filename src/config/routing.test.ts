@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { getInternalPath, getSiteFromHost, getSiteUrl } from "./routing";
+import { getAssetPath, getHomePath, getInternalPath, getSiteFromHost, getSiteUrl } from "./routing";
 
 describe("getSiteFromHost", () => {
   it.each([
@@ -42,5 +42,19 @@ describe("getSiteUrl", () => {
     expect(getSiteUrl("farm", "localhost:3000")).toBe("http://farm.localhost:3000");
     expect(getSiteUrl("ice-haven", "example.com")).toBe("https://icehaven.example.com");
     expect(getSiteUrl("group", "example.com")).toBe("https://example.com");
+  });
+});
+
+describe("démonstration GitHub Pages", () => {
+  it("range chaque société dans son dossier", () => {
+    expect(getSiteUrl("farm", "exemple.github.io", "/demo")).toBe("https://exemple.github.io/demo/farm/");
+    expect(getSiteUrl("group", "exemple.github.io", "/demo")).toBe("https://exemple.github.io/demo/");
+    expect(getHomePath("ice-haven", "/demo")).toBe("/demo/icehaven/");
+    expect(getAssetPath("/share/farm.jpg", "/demo")).toBe("/demo/share/farm.jpg");
+  });
+
+  it("ne change rien sur le vrai site", () => {
+    expect(getHomePath("farm", "")).toBe("/");
+    expect(getAssetPath("/share/farm.jpg", "")).toBe("/share/farm.jpg");
   });
 });

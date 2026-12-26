@@ -1,6 +1,6 @@
 import Image from "next/image";
-import Link from "next/link";
 import { useTranslations } from "next-intl";
+import { getHomePath } from "@/config/routing";
 import { sites, type SiteId } from "@/config/sites";
 import { BusinessLinks } from "./BusinessLinks";
 import { GroupStripe } from "./GroupStripe";
@@ -19,7 +19,7 @@ export function SiteHeader({ site, sections = [] }: { site: SiteId; sections?: S
       <GroupStripe />
       {/* Ordinateur : deux colonnes égales sur les côtés, donc le menu reste au milieu. */}
       <div className="mx-auto flex min-h-19 max-w-6xl items-center justify-between gap-4 px-4 py-2 lg:grid lg:grid-cols-[1fr_auto_1fr]">
-        <Link href="/" aria-label={t("navigation.home", { site: name })} className="flex shrink items-center gap-3">
+        <a href={getHomePath(site)} aria-label={t("navigation.home", { site: name })} className="flex shrink items-center gap-3">
           {/* Téléphone : icône et nom en texte. Ordinateur : logo horizontal. */}
           <Image
             src={`${logos}/icone-1024.png`}
@@ -39,7 +39,7 @@ export function SiteHeader({ site, sections = [] }: { site: SiteId; sections?: S
               className="hidden h-13 w-auto md:block"
             />
           )}
-        </Link>
+        </a>
 
         {sections.length > 0 && (
           <nav aria-label={t("navigation.sections")} className="hidden lg:col-start-2 lg:block">

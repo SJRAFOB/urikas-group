@@ -1,5 +1,6 @@
 import type { CSSProperties, ReactNode } from "react";
 import { useTranslations } from "next-intl";
+import { getAssetPath } from "@/config/routing";
 import { sites, type SiteId } from "@/config/sites";
 import { SiteFooter } from "./SiteFooter";
 import { SiteHeader, type SectionLink } from "./SiteHeader";
@@ -24,7 +25,7 @@ export function SiteShell({
     "--accent": accent,
     backgroundColor: background,
     // Motif tiré du logo, répété sur toute la page.
-    backgroundImage: `url(/images/patterns/${logo}.svg)`,
+    backgroundImage: `url(${getAssetPath(`/images/patterns/${logo}.svg`)})`,
   } as CSSProperties;
 
   return (

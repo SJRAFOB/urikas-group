@@ -19,6 +19,12 @@ Une seule application Next.js affiche les six sites, selon le sous-domaine.
 - `npm run build` : préparer la version de production
 - `npm run photos` : refaire les photos web, sans position GPS
 
+## Démonstration
+
+Chaque envoi sur `main` met à jour https://sjrafob.github.io/urikas-group/ (GitHub Pages).
+Cette version n'a pas de serveur : une société par dossier, sans administration, et cachée de Google.
+Le vrai site utilisera les sous-domaines et un hébergement avec serveur.
+
 ## Où trouver quoi
 
 - `src/config/sites.ts` : sociétés, couleurs, sous-domaines
