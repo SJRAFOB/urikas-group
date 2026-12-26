@@ -1,8 +1,18 @@
+import { useTranslations } from "next-intl";
 import { SiteShell } from "@/components/SiteShell";
 import { getSiteMetadata } from "@/config/metadata";
+import { getHomePath } from "@/config/routing";
+
+const sectionIds = ["to-rent", "to-buy", "visit", "contact"] as const;
 
 export const generateMetadata = () => getSiteMetadata("real-estate");
 
 export default function RealEstateLayout({ children }: { children: React.ReactNode }) {
-  return <SiteShell site="real-estate">{children}</SiteShell>;
+  const t = useTranslations("realEstate.nav");
+
+  return (
+    <SiteShell site="real-estate" sections={sectionIds.map((id) => ({ href: `${getHomePath("real-estate")}#${id}`, label: t(id) }))}>
+      {children}
+    </SiteShell>
+  );
 }

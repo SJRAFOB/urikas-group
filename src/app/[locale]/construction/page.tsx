@@ -1,5 +1,135 @@
-import { SiteIntro } from "@/components/SiteIntro";
+import Image from "next/image";
+import { useTranslations } from "next-intl";
+import { ContactSection } from "@/components/ContactSection";
+import { ExamplePhoto } from "@/components/ExamplePhoto";
+import { OrderSteps } from "@/components/OrderSteps";
+import { PhotoBand } from "@/components/PhotoBand";
+import { Todo } from "@/components/Todo";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
+
+/** Dans l'ordre d'un chantier. TODO: liste à confirmer par les propriétaires. */
+const services = ["plans", "walls", "roof", "paint"] as const;
+
+/** Exemples de mise en page. TODO: vrais chantiers, avec l'accord des clients. */
+const projects = [
+  { key: "brickHouse", photo: "/images/construction/brick-house.webp", layout: "md:col-span-2 md:row-span-2" },
+  { key: "twoFloors", photo: "/images/construction/two-floors.webp", layout: "" },
+  { key: "smallBuilding", photo: "/images/construction/small-building.webp", layout: "" },
+] as const;
+
+const quoteSteps = ["describe", "talk", "price"] as const;
+
+const sectionTitle = "text-3xl font-bold tracking-tight text-balance md:text-5xl";
 
 export default function ConstructionHomePage() {
-  return <SiteIntro site="construction" />;
+  const t = useTranslations("construction");
+
+  return (
+    <>
+      <section className="bg-brand">
+        <div className="mx-auto grid max-w-6xl gap-10 px-4 md:grid-cols-[1.1fr_1fr] md:gap-14">
+          <div className="order-2 pb-14 md:order-1 md:self-center md:py-10">
+            <h1 className="max-w-[12ch] text-4xl font-bold leading-[1.05] tracking-tight text-balance md:text-6xl lg:text-7xl">
+              {t("hero.title")}
+            </h1>
+            <p className="mt-6 max-w-[40ch] text-lg leading-relaxed md:text-xl">{t("hero.body")}</p>
+            <div className="mt-8 flex flex-wrap items-center gap-4">
+              <a
+                href="#quote"
+                className="inline-flex min-h-12 items-center rounded-md bg-accent px-6 font-semibold text-white hover:bg-white hover:text-ink"
+              >
+                {t("hero.action")}
+              </a>
+              <WhatsAppButton message={t("hero.message")} />
+            </div>
+          </div>
+          {/* La photo descend sous la bande jaune sur ordinateur. */}
+          <div className="u-shape relative order-1 mx-auto aspect-[4/5] w-full max-w-64 overflow-hidden border-x-8 border-b-8 border-ink bg-white md:order-2 md:-mb-20 md:max-w-md md:border-x-12 md:border-b-12">
+            <Image
+              src="/images/construction/building-site.webp"
+              alt={t("hero.photoAlt")}
+              fill
+              sizes="(min-width: 768px) 448px, 256px"
+              className="object-cover"
+              priority
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="services" className="mx-auto max-w-6xl px-4 pt-20 md:pt-32">
+        <h2 className={sectionTitle}>{t("services.title")}</h2>
+        <p className="mt-5 max-w-[52ch] text-lg leading-relaxed">{t("services.body")}</p>
+        <p className="mt-5">
+          <Todo>{t("services.todo")}</Todo>
+        </p>
+        <ul className="mt-10 grid gap-x-5 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
+          {services.map((service) => (
+            <li key={service} className="border-t-8 border-brand">
+              <div className="relative aspect-[4/3]">
+                <Image
+                  src={`/images/construction/${service}.webp`}
+                  alt=""
+                  fill
+                  sizes="(min-width: 1024px) 265px, (min-width: 640px) 50vw, 100vw"
+                  className="object-cover"
+                />
+              </div>
+              <h3 className="mt-5 text-xl font-bold">{t(`services.items.${service}.title`)}</h3>
+              <p className="mt-2 max-w-[40ch] leading-relaxed">{t(`services.items.${service}.body`)}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section id="projects" className="mt-20 bg-brand-dark text-white">
+        <div className="mx-auto max-w-6xl px-4 py-16 md:py-20">
+          <h2 className={sectionTitle}>{t("projects.title")}</h2>
+          <p className="mt-5 max-w-[52ch] text-lg leading-relaxed">{t("projects.body")}</p>
+          <ul className="mt-10 grid gap-5 md:grid-cols-3">
+            {projects.map(({ key, photo, layout }) => (
+              <li key={key} className={`flex flex-col ${layout}`}>
+                <ExamplePhoto
+                  src={photo}
+                  alt={t(`projects.photoAlt.${key}`)}
+                  sizes={layout ? "(min-width: 768px) 730px, 100vw" : "(min-width: 768px) 360px, 100vw"}
+                  className="aspect-[4/3] md:aspect-auto md:min-h-60 md:grow"
+                />
+                <p className="mt-3">
+                  <Todo>{t("projects.todo")}</Todo>
+                </p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <OrderSteps
+        id="quote"
+        title={t("quote.title")}
+        steps={quoteSteps.map((step) => ({ title: t(`quote.steps.${step}.title`), body: t(`quote.steps.${step}.body`) }))}
+      />
+
+      <PhotoBand
+        id="ask"
+        title={t("ask.title")}
+        body={t("ask.body")}
+        message={t("ask.message")}
+        photo={{ src: "/images/construction/sketch.webp", alt: t("ask.photoAlt") }}
+      />
+
+      <div className="mx-auto grid max-w-6xl gap-16 px-4 pt-20 md:grid-cols-2">
+        <ContactSection site="construction" />
+        <section>
+          <h2 className="text-3xl font-bold tracking-tight md:text-5xl">{t("areas.title")}</h2>
+          <p className="mt-5 text-lg leading-relaxed">{t("areas.body")}</p>
+          <p className="mt-6">
+            <Todo>{t("areas.todo")}</Todo>
+          </p>
+        </section>
+      </div>
+
+      <p className="mx-auto mt-16 max-w-6xl px-4 text-sm">{t("illustrationNote")}</p>
+    </>
+  );
 }

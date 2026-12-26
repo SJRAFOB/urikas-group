@@ -1,9 +1,9 @@
 type Step = { title: string; body: string };
 
-/** Partie « comment commander » : étapes numérotées dans la forme du logo. */
-export function OrderSteps({ title, steps }: { title: string; steps: Step[] }) {
+/** Étapes à suivre pour commander, visiter ou demander un prix, numérotées dans la forme du logo. */
+export function OrderSteps({ id = "how-to-order", title, steps }: { id?: string; title: string; steps: Step[] }) {
   return (
-    <section id="how-to-order" className="mx-auto max-w-6xl px-4 py-20">
+    <section id={id} className="mx-auto max-w-6xl px-4 py-20">
       <h2 className="text-3xl font-bold tracking-tight text-balance md:text-5xl">{title}</h2>
       <ol className="mt-10 grid gap-10 md:grid-cols-3">
         {steps.map((step, index) => (
