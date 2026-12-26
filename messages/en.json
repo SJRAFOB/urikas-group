@@ -6,7 +6,7 @@
     },
     "farm": {
       "name": "Urikas Farm",
-      "summary": "Peppers, plantains and other crops, grown in Ibadan."
+      "summary": "Peppers, plantains, other crops and poultry, from a family farm based in Ibadan."
     },
     "ice-haven": {
       "name": "Urikas Ice-Haven",
@@ -28,17 +28,172 @@
   "navigation": {
     "skipToContent": "Skip to content",
     "home": "{site}, home page",
-    "businesses": "Our businesses",
-    "otherBusinesses": "Our other businesses"
+    "menu": "Menu",
+    "sections": "On this page",
+    "businesses": "Our websites",
+    "whatsapp": "WhatsApp"
   },
   "footer": {
-    "partOfGroup": "Part of Urikas Group",
+    "contact": "Contact",
+    "location": "Ibadan, Nigeria",
+    "copyright": "© Urikas Group",
     "credit": "Website by <link>SJRAFOB</link>"
   },
-  "farmPhotoAlt": "Rows of young pepper plants with plantain trees behind them, under a low sun",
   "notFound": {
     "title": "This page does not exist",
     "body": "The address may be wrong, or the page may have moved.",
     "action": "Go to the home page"
+  },
+  "iceBlockAlt": "A large block of ice",
+  "todo": {
+    "price": "TODO: price",
+    "unit": "TODO: unit",
+    "whatsapp": "TODO: WhatsApp number",
+    "marketDays": "TODO: market days and hours",
+    "marketPlace": "TODO: market name and area",
+    "availability": "TODO: availability"
+  },
+  "whatsapp": {
+    "action": "Message us on WhatsApp"
+  },
+  "farm": {
+    "nav": {
+      "products": "Products",
+      "poultry": "Poultry",
+      "how-to-order": "Order",
+      "restaurants": "Restaurants",
+      "our-farm": "Our farm",
+      "market": "Market",
+      "contact": "Contact"
+    },
+    "hero": {
+      "title": "Fresh peppers and plantains, straight from the farm",
+      "body": "Urikas Farm is a family farm based in Ibadan. We grow vegetables, corn and plantains, and we raise poultry.",
+      "shop": "See our products",
+      "photoAlt": "Rows of young pepper plants with plantain trees behind them, under a low sun",
+      "message": "Hello Urikas Farm, I would like to order."
+    },
+    "products": {
+      "title": "Our products",
+      "illustrationNote": "Some product photos are illustrations. Our own photos will replace them.",
+      "price": "{price} per {unit}",
+      "units": {
+        "kg": "kg",
+        "basket": "basket",
+        "bag": "bag",
+        "bunch": "bunch",
+        "piece": "piece"
+      },
+      "status": {
+        "available": "Available",
+        "coming_soon": "Coming soon",
+        "out_of_stock": "Out of stock"
+      },
+      "items": {
+        "peppers": {
+          "name": "Peppers",
+          "description": "Hot peppers for stews, soups and sauces.",
+          "photoAlt": "Red, orange and yellow hot peppers"
+        },
+        "bell-peppers": {
+          "name": "Bell peppers",
+          "description": "Mild and sweet, for stews and salads.",
+          "photoAlt": "Red and yellow bell peppers"
+        },
+        "tomatoes": {
+          "name": "Tomatoes",
+          "description": "For stews, sauces and salads.",
+          "photoAlt": "Ripe red tomatoes"
+        },
+        "corn": {
+          "name": "Corn",
+          "description": "Dried on the cob.",
+          "photoAlt": "Dried corn cobs from the farm, spread out on the floor"
+        },
+        "plantains": {
+          "name": "Plantains",
+          "description": "To fry, boil or roast.",
+          "photoAlt": "Green plantains"
+        }
+      },
+      "body": "What we sell changes with the season. Write to us to know what is available."
+    },
+    "restaurants": {
+      "title": "Cooking for a restaurant?",
+      "body": "Tell us what you need and how often. We can prepare larger orders and deliver regularly. Prices for restaurants are on request.",
+      "message": "Hello Urikas Farm, I run a restaurant and would like a price for a regular order.",
+      "photoAlt": "Young plants growing in long rows in the field"
+    },
+    "ourFarm": {
+      "title": "Our farm",
+      "body": "We grow on 3 to 4 hectares, spread over several plots. One of them is in Ibadan.",
+      "photos": {
+        "rows": {
+          "caption": "Covered rows keep the soil moist and the weeds down.",
+          "alt": "Long covered rows in the field, with the sun low on the horizon"
+        },
+        "plantains": {
+          "caption": "Plantain trees grow between the rows.",
+          "alt": "Plantain trees above long planted rows"
+        },
+        "irrigation": {
+          "caption": "Drip irrigation brings water to the plants.",
+          "alt": "A black irrigation pipe running between plantain trees"
+        },
+        "water": {
+          "caption": "Our own tanks store the water.",
+          "alt": "Two black water tanks on a metal tower at the farm"
+        }
+      }
+    },
+    "market": {
+      "title": "Find us at the market",
+      "body": "You can also meet us and buy in person."
+    },
+    "poultry": {
+      "title": "We raise poultry too",
+      "body": "Chickens, turkeys and ducks live on the farm, next to our crops. Write to us to ask about them.",
+      "message": "Hello Urikas Farm, I have a question about your poultry.",
+      "items": {
+        "chickens": {
+          "name": "Chickens",
+          "photoAlt": "A brown hen and a speckled hen in the grass"
+        },
+        "turkeys": {
+          "name": "Turkeys",
+          "photoAlt": "A black turkey eating grain from the ground"
+        },
+        "ducks": {
+          "name": "Ducks",
+          "photoAlt": "White and black ducks with red faces"
+        }
+      }
+    },
+    "howToOrder": {
+      "title": "How to order",
+      "steps": {
+        "choose": {
+          "title": "Choose your products",
+          "body": "Decide which products you need, and how much of each."
+        },
+        "message": {
+          "title": "Send us a message",
+          "body": "Write to us on WhatsApp. We confirm what is available, the price and how to pay."
+        },
+        "receive": {
+          "title": "Delivery or pickup",
+          "body": "We deliver in Ibadan and Lagos, or you come and collect your order."
+        }
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact us",
+    "body": "Send us a message on WhatsApp. One number for the whole Urikas Group.",
+    "message": "Hello {site}, I have a question."
+  },
+  "group": {
+    "businesses": "Our businesses",
+    "illustrationNote": "The ice, house and building site photos are illustrations. They do not show our own work."
   }
 }

@@ -7,12 +7,23 @@ import { sites, type SiteId } from "./sites";
 export async function getSiteMetadata(site: SiteId): Promise<Metadata> {
   const t = await getTranslations("sites");
   const name = t(`${site}.name`);
+  const description = t(`${site}.summary`);
   const logos = `/logos/${sites[site].logo}`;
 
   return {
     metadataBase: new URL(getSiteUrl(site)),
     title: { default: name, template: `%s | ${name}` },
-    description: t(`${site}.summary`),
+    description,
+    // Aperçu affiché quand le lien est partagé sur WhatsApp ou Facebook.
+    openGraph: {
+      type: "website",
+      siteName: name,
+      title: name,
+      description,
+      url: "/",
+      images: [{ url: `/share/${sites[site].logo}.jpg`, width: 1200, height: 630, alt: name }],
+    },
+    twitter: { card: "summary_large_image" },
     icons: {
       icon: [
         { url: `${logos}/favicon-32.png`, sizes: "32x32" },

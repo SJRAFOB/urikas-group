@@ -1,0 +1,51 @@
+import Image from "next/image";
+import { useLocale, useTranslations } from "next-intl";
+import { Todo } from "@/components/Todo";
+import { farmProducts, formatNaira, type FarmProduct } from "@/data/farm-products";
+
+/** Chaque fiche a la couleur de son produit et une photo en forme de U. */
+export function ProductList() {
+  return (
+    <ul className="mt-10 grid gap-4 lg:grid-cols-5">
+      {farmProducts.map((product) => (
+        <Product key={product.id} product={product} />
+      ))}
+    </ul>
+  );
+}
+
+function Product({ product: { id, price, unit, status, color } }: { product: FarmProduct }) {
+  const t = useTranslations("farm.products");
+  const todo = useTranslations("todo");
+  const locale = useLocale();
+
+  return (
+    <li className="flex gap-4 px-4 pb-5 lg:block" style={{ background: color }}>
+      <div className="u-shape relative aspect-[4/5] w-28 shrink-0 self-start overflow-hidden sm:w-36 lg:w-full">
+        <Image
+          src={`/images/products/${id}.webp`}
+          alt={t(`items.${id}.photoAlt`)}
+          fill
+          sizes="(min-width: 1024px) 210px, 144px"
+          className={`object-cover ${status === "out_of_stock" ? "grayscale" : ""}`}
+        />
+      </div>
+      <div className="pt-4 lg:pt-5">
+        <h3 className="text-xl font-bold">{t(`items.${id}.name`)}</h3>
+        <p className="mt-1 leading-snug">{t(`items.${id}.description`)}</p>
+        <p className="mt-3 text-lg font-semibold">
+          {price !== null && unit ? (
+            t("price", { price: formatNaira(price, locale), unit: t(`units.${unit}`) })
+          ) : (
+            <Todo>
+              {todo("price")} / {unit ? t(`units.${unit}`) : todo("unit")}
+            </Todo>
+          )}
+        </p>
+        <p className={`mt-2 font-semibold ${status === "available" ? "text-brand-dark" : ""}`}>
+          {status ? t(`status.${status}`) : <Todo>{todo("availability")}</Todo>}
+        </p>
+      </div>
+    </li>
+  );
+}

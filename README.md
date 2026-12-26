@@ -29,6 +29,7 @@ Une seule application Next.js affiche les six sites, selon le sous-domaine.
 
 ## Règles
 
+- Les informations inconnues sont marquées `TODO:` dans le code et sur le site.
 - Ne jamais ajouter une photo directement dans `public/` : passer par `npm run photos`.
 - Aucun texte en dur dans les composants.
 - Aucun secret dans Git : utiliser `.env.local`.

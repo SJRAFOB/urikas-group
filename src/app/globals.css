@@ -6,9 +6,21 @@
   /* Définies par SiteShell selon la société affichée. */
   --color-brand: var(--brand);
   --color-brand-dark: var(--brand-dark);
+  --color-accent: var(--accent);
 }
 
 @layer base {
+  html {
+    /* Hauteur de l'en-tête, qui reste visible en haut. */
+    scroll-padding-top: 6rem;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
   body {
     background: white;
     color: var(--color-ink);
@@ -27,6 +39,11 @@
 
 /* Menu natif : se ferme avec Échap ou un clic à côté, sans JavaScript. */
 @utility menu-panel {
-  position: absolute;
-  inset: 4.75rem max(1rem, (100vw - 72rem) / 2 + 1rem) auto auto;
+  position: fixed;
+  inset: 5.25rem max(1rem, (100vw - 72rem) / 2 + 1rem) auto auto;
+}
+
+/* Grande version du U, pour une photo sur toute la largeur. */
+@utility u-shape-wide {
+  border-radius: 0 0 clamp(4rem, 18vw, 18rem) clamp(4rem, 18vw, 18rem);
 }
