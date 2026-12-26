@@ -1,15 +1,26 @@
 import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { Todo } from "@/components/Todo";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { farmProducts, formatNaira, type FarmProduct } from "@/data/farm-products";
 
 /** Chaque fiche a la couleur de son produit et une photo en forme de U. */
 export function ProductList() {
+  const t = useTranslations("farm.products.ask");
+
   return (
-    <ul className="mt-10 grid gap-4 lg:grid-cols-5">
+    <ul className="mt-10 grid gap-4 lg:grid-cols-4">
       {farmProducts.map((product) => (
         <Product key={product.id} product={product} />
       ))}
+      {/* Dernière case de la grille : demander ce qui est prêt. */}
+      <li className="flex flex-col justify-end gap-5 bg-brand-dark p-6 text-white">
+        <h3 className="text-2xl font-bold leading-tight">{t("title")}</h3>
+        <p className="leading-relaxed">{t("body")}</p>
+        <div>
+          <WhatsAppButton message={t("message")} label={t("action")} />
+        </div>
+      </li>
     </ul>
   );
 }
@@ -26,7 +37,7 @@ function Product({ product: { id, price, unit, status, color } }: { product: Far
           src={`/images/products/${id}.webp`}
           alt={t(`items.${id}.photoAlt`)}
           fill
-          sizes="(min-width: 1024px) 210px, 144px"
+          sizes="(min-width: 1024px) 240px, 144px"
           className={`object-cover ${status === "out_of_stock" ? "grayscale" : ""}`}
         />
       </div>

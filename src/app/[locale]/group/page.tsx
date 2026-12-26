@@ -33,7 +33,7 @@ const farmPhotos = [
   { key: "secondFarm", src: "/images/farm/second-farm.webp" },
 ] as const;
 
-const questions = ["order", "visit", "price", "where"] as const;
+const questions = ["order", "markets", "visit", "price", "where"] as const;
 
 const sectionTitle = "text-3xl font-bold tracking-tight text-balance md:text-5xl";
 

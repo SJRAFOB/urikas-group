@@ -5,9 +5,9 @@ import messages from "../../messages/en.json";
 import { farmProducts, formatNaira, poultry } from "./farm-products";
 
 describe("produits de la ferme", () => {
-  it("contient les cinq produits du brief", () => {
+  it("contient les produits donnés par les propriétaires", () => {
     expect(farmProducts.map((product) => product.id)).toEqual([
-      "peppers", "bell-peppers", "tomatoes", "corn", "plantains",
+      "peppers", "tomatoes", "plantains", "cucumbers", "watermelons", "corn", "bell-peppers",
     ]);
   });
 
