@@ -1,34 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sites Urikas Group
 
-## Getting Started
+Une seule application Next.js affiche les six sites, selon le sous-domaine.
 
-First, run the development server:
+| Adresse locale | Site |
+|---|---|
+| http://localhost:3000 | Urikas Group |
+| http://farm.localhost:3000 | Urikas Farm |
+| http://icehaven.localhost:3000 | Urikas Ice-Haven |
+| http://realestate.localhost:3000 | Urikas Real Estate |
+| http://construction.localhost:3000 | Urikas Construction Company |
+| http://admin.localhost:3000 | Administration |
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Commandes
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- `npm run dev` : lancer les sites en local
+- `npm test` : lancer les tests
+- `npm run lint` : vérifier le code
+- `npm run build` : préparer la version de production
+- `npm run photos` : refaire les photos web, sans position GPS
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Où trouver quoi
 
-## Learn More
+- `src/config/sites.ts` : sociétés, couleurs, sous-domaines
+- `src/proxy.ts` : choix du site selon l'adresse
+- `src/app/[locale]/<site>/` : pages de chaque site
+- `src/components/` : en-tête, menu et pied de page communs
+- `messages/en.json` : tous les textes
 
-To learn more about Next.js, take a look at the following resources:
+## Règles
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Ne jamais ajouter une photo directement dans `public/` : passer par `npm run photos`.
+- Aucun texte en dur dans les composants.
+- Aucun secret dans Git : utiliser `.env.local`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Site réalisé par [SJRAFOB](https://sjrafob.github.io).

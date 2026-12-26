@@ -1,0 +1,44 @@
+{
+  "sites": {
+    "group": {
+      "name": "Urikas Group",
+      "summary": "A family group in Ibadan, Nigeria, working in farming, ice, real estate and construction."
+    },
+    "farm": {
+      "name": "Urikas Farm",
+      "summary": "Peppers, plantains and other crops, grown in Ibadan."
+    },
+    "ice-haven": {
+      "name": "Urikas Ice-Haven",
+      "summary": "Ice blocks, made and sold for homes and businesses."
+    },
+    "real-estate": {
+      "name": "Urikas Real Estate",
+      "summary": "Houses to rent and to buy."
+    },
+    "construction": {
+      "name": "Urikas Construction Company",
+      "summary": "Building work for clients."
+    },
+    "admin": {
+      "name": "Urikas Admin",
+      "summary": "Manage products, orders and listings. Sign-in is not available yet."
+    }
+  },
+  "navigation": {
+    "skipToContent": "Skip to content",
+    "home": "{site}, home page",
+    "businesses": "Our businesses",
+    "otherBusinesses": "Our other businesses"
+  },
+  "footer": {
+    "partOfGroup": "Part of Urikas Group",
+    "credit": "Website by <link>SJRAFOB</link>"
+  },
+  "farmPhotoAlt": "Rows of young pepper plants with plantain trees behind them, under a low sun",
+  "notFound": {
+    "title": "This page does not exist",
+    "body": "The address may be wrong, or the page may have moved.",
+    "action": "Go to the home page"
+  }
+}
