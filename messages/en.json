@@ -48,7 +48,6 @@
     "price": "TODO: price",
     "unit": "TODO: unit",
     "whatsapp": "TODO: WhatsApp number",
-    "marketDays": "TODO: days and hours at each market",
     "availability": "TODO: availability"
   },
   "whatsapp": {
@@ -161,15 +160,16 @@
       }
     },
     "market": {
-      "title": "Find us at the market",
-      "body": "Our produce is sold at three markets. Come and buy in person.",
+      "title": "Our produce at the market",
+      "body": "Traders buy from our farm and sell our produce at these three markets.",
       "findOnMap": "Find on the map",
       "findOnMapOf": "Find {name} on Google Maps",
       "items": {
         "bodija": "Bodija Market",
         "ogere": "Ogere Market",
         "ojaOba": "Oja Oba Market, Ibadan"
-      }
+      },
+      "photoNote": "The Ogere and Oja Oba photos are illustrations."
     },
     "poultry": {
       "title": "We raise poultry too",
@@ -304,7 +304,7 @@
         },
         "markets": {
           "question": "Where can I buy your farm products?",
-          "answer": "At Bodija Market, Ogere Market and Oja Oba Market in Ibadan. You can also order on WhatsApp."
+          "answer": "Traders sell our produce at Bodija Market, Ogere Market and Oja Oba Market in Ibadan. You can also order from us on WhatsApp."
         },
         "visit": {
           "question": "Can I see a house before I decide?",

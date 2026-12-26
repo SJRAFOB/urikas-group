@@ -6,8 +6,8 @@ export type Market = {
 };
 
 /**
- * Marchés où les produits de la ferme sont vendus.
- * TODO: jours, heures et emplacement du stand dans chaque marché.
+ * Marchés où des revendeurs vendent les produits de la ferme. La ferme n'y a pas de stand.
+ * Photos : public/images/markets/<id>.webp. Seule celle de Bodija montre avec certitude le bon marché.
  */
 export const markets: Market[] = [
   { id: "bodija", search: "Bodija Market, Ibadan" },
