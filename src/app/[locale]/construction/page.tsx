@@ -7,7 +7,7 @@ import { OrderSteps } from "@/components/OrderSteps";
 import { Todo } from "@/components/Todo";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import type { MessageField } from "@/config/message-fields";
-import { quoteQuestions } from "@/data/quote-questions";
+import { quoteQuestions, sizeUnits, type SizeUnitId } from "@/data/quote-questions";
 import { BuildStages } from "./BuildStages";
 
 /** Dans l'ordre d'un chantier. TODO: liste à confirmer par les propriétaires. */
@@ -28,13 +28,20 @@ const projects = [
 type AskTexts = Record<string, { label: string; short: string; options?: Record<string, string>; placeholder?: string }>;
 
 /** Associe chaque question à ses textes. */
-function getQuoteFields(texts: AskTexts): MessageField[] {
+function getQuoteFields(texts: AskTexts, units: Record<SizeUnitId, string>): MessageField[] {
   return quoteQuestions.map((question) => {
     const { label, short, options = {}, placeholder = "" } = texts[question.id];
     const base = { id: question.id, showIf: question.showIf, label, short };
-    return question.type === "text"
-      ? { ...base, type: question.type, placeholder }
-      : { ...base, type: question.type, options: question.options.map((id) => ({ id, label: options[id] })) };
+    switch (question.type) {
+      case "text":
+        return { ...base, type: question.type, placeholder };
+      case "money":
+        return { ...base, type: question.type };
+      case "size":
+        return { ...base, type: question.type, units: question.units.map((id) => ({ id, label: units[id], sides: sizeUnits[id] })) };
+      default:
+        return { ...base, type: question.type, options: question.options.map((id) => ({ id, label: options[id] })) };
+    }
   });
 }
 
@@ -45,7 +52,7 @@ const sectionTitle = "text-3xl font-bold tracking-tight text-balance md:text-5xl
 export default function ConstructionHomePage() {
   const t = useTranslations("construction");
   const askTexts = useMessages().construction.ask.fields;
-  const tMessage = useTranslations("messageBuilder");
+  const { messageBuilder: builder } = useMessages();
   const badge = useTranslations("examplePhoto")("label");
 
   return (
@@ -154,8 +161,8 @@ export default function ConstructionHomePage() {
         title={t("ask.title")}
         body={t("ask.body")}
         intro={t("ask.intro")}
-        fields={getQuoteFields(askTexts)}
-        labels={{ preview: tMessage("preview"), send: tMessage("send"), privacy: tMessage("privacy") }}
+        fields={getQuoteFields(askTexts, builder.units)}
+        labels={builder.labels}
       />
 
       <div className="relative h-72 md:h-[26rem]">

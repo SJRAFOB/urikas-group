@@ -174,7 +174,7 @@
         "title": "Do you sell at a market?",
         "body": "Buy from our farm to resell. Tell us what you need, and we send you our price.",
         "action": "Buy to resell",
-        "message": "Hello Urikas Farm, I would like to buy your produce to resell. My market: ... Products: ... Quantity: ..."
+        "message": "Hello Urikas Farm, I would like to buy your produce to resell. My market: ... Products: ... Quantity (kg, baskets or bags): ..."
       }
     },
     "poultry": {
@@ -515,10 +515,10 @@
         "label": "Area",
         "placeholder": "Which part of Ibadan?"
       },
-      "budget": {
-        "label": "Budget",
-        "placeholder": "Your maximum, in naira"
-      },
+      "rentBudget": "Budget for the rent",
+      "buyBudget": "Budget to buy",
+      "perYear": "per year",
+      "perMonth": "per month",
       "questions": {
         "label": "I want to know about",
         "water": "Water",
@@ -630,8 +630,7 @@
         },
         "landSize": {
           "label": "How big is the land?",
-          "short": "Size of the land",
-          "placeholder": "For example, 15 m by 30 m"
+          "short": "Size of the land"
         },
         "built": {
           "label": "What is already built?",
@@ -714,8 +713,7 @@
         },
         "extensionSize": {
           "label": "How big should the extension be?",
-          "short": "Size of the extension",
-          "placeholder": "For example, 4 m by 5 m"
+          "short": "Size of the extension"
         },
         "repair": {
           "label": "What needs repair?",
@@ -808,8 +806,7 @@
         },
         "budget": {
           "label": "Do you have a budget?",
-          "short": "Budget",
-          "placeholder": "Your maximum, in naira"
+          "short": "Budget"
         },
         "ready": {
           "label": "What can you send us on WhatsApp?",
@@ -857,8 +854,19 @@
     }
   },
   "messageBuilder": {
-    "preview": "Your message",
-    "send": "Send on WhatsApp",
-    "privacy": "This website does not save your answers. WhatsApp opens with the message, and you send it yourself."
+    "labels": {
+      "preview": "Your message",
+      "send": "Send on WhatsApp",
+      "privacy": "This website does not save your answers. WhatsApp opens with the message, and you send it yourself.",
+      "length": "Length",
+      "width": "Width",
+      "number": "Number",
+      "amount": "Maximum amount"
+    },
+    "units": {
+      "feet": "feet",
+      "metres": "metres",
+      "plots": "plot(s)"
+    }
   }
 }
