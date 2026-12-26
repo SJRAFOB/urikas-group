@@ -210,7 +210,28 @@
   },
   "group": {
     "businesses": "Our businesses",
-    "illustrationNote": "The ice, house and building site photos are illustrations. They do not show our own work."
+    "illustrationNote": "The ice, house and building site photos are illustrations. They do not show our own work.",
+    "nav": {
+      "needs": "What you need",
+      "about": "About us",
+      "contact": "Contact"
+    },
+    "needs": {
+      "title": "What do you need today?",
+      "items": {
+        "farm": "Buy fresh food from the farm",
+        "ice-haven": "Get ice blocks delivered",
+        "real-estate": "Find a house to rent or buy",
+        "construction": "Ask a price for building work"
+      }
+    },
+    "about": {
+      "title": "One family, four businesses",
+      "body": "Urikas Group is a family group in Ibadan. We grow food, make ice, rent and sell houses, and build for our clients.",
+      "contact": "You can reach all four businesses on the same WhatsApp number.",
+      "todo": "TODO: how the group started, and when",
+      "photoAlt": "Long planted rows at Urikas Farm, with the sun low on the horizon"
+    }
   },
   "iceHaven": {
     "nav": {
@@ -294,5 +315,166 @@
       "todo": "TODO: address and opening hours"
     },
     "illustrationNote": "The photos on this page are illustrations. Our own photos will replace them."
+  },
+  "examplePhoto": {
+    "label": "Example photo"
+  },
+  "realEstate": {
+    "nav": {
+      "to-rent": "To rent",
+      "to-buy": "To buy",
+      "visit": "Visit",
+      "contact": "Contact"
+    },
+    "hero": {
+      "title": "Find a house to rent or to buy",
+      "body": "Tell us what you are looking for in Ibadan, and visit the house before you decide.",
+      "choices": {
+        "rent": "Rent",
+        "buy": "Buy"
+      }
+    },
+    "listings": {
+      "rent": {
+        "title": "Houses to rent",
+        "body": "Compare the area, the number of bedrooms and the price of each house.",
+        "example": "Example house to rent",
+        "message": "Hello Urikas Real Estate, I am looking for a house to rent. What can I visit?"
+      },
+      "sale": {
+        "title": "Houses to buy",
+        "body": "A house leaves this page as soon as it is sold.",
+        "example": "Example house for sale",
+        "message": "Hello Urikas Real Estate, I am looking for a house to buy. What can I visit?"
+      },
+      "visit": "Book a visit",
+      "empty": "No house is available right now. Send us a message to know what is coming.",
+      "facts": {
+        "area": {
+          "label": "Area",
+          "todo": "TODO: area"
+        },
+        "bedrooms": {
+          "label": "Bedrooms",
+          "todo": "TODO: number"
+        },
+        "price": {
+          "label": "Price",
+          "todo": "TODO: price"
+        }
+      },
+      "photoAlt": {
+        "smallHouse": "A small house with a tiled roof and a front gate",
+        "street": "A paved street between white houses",
+        "courtyardHouse": "A large house around a paved courtyard with palm trees",
+        "whiteHouse": "A white house with a lawn and palm trees"
+      }
+    },
+    "visit": {
+      "title": "How to book a visit",
+      "steps": {
+        "choose": {
+          "title": "Choose a house",
+          "body": "Look at the houses to rent or to buy, and pick the ones you like."
+        },
+        "message": {
+          "title": "Send us a message",
+          "body": "Write to us on WhatsApp. We tell you if the house is still available, and agree on a day."
+        },
+        "visit": {
+          "title": "See it for yourself",
+          "body": "Visit the house and ask your questions before you decide."
+        }
+      }
+    },
+    "search": {
+      "title": "Did not find the right house?",
+      "body": "Tell us the area, the number of bedrooms and your budget. We will tell you if we have something for you.",
+      "message": "Hello Urikas Real Estate, I am looking for a house. Area: ... Bedrooms: ... Budget: ...",
+      "photoAlt": "An empty white room with a large window"
+    },
+    "areas": {
+      "title": "Where our houses are",
+      "body": "We are based in Ibadan.",
+      "todo": "TODO: areas of the city we cover"
+    },
+    "illustrationNote": "All the photos on this page are examples. They do not show our own houses. Our own photos will replace them."
+  },
+  "construction": {
+    "nav": {
+      "services": "Services",
+      "projects": "Projects",
+      "quote": "Get a price",
+      "contact": "Contact"
+    },
+    "hero": {
+      "title": "Let us build your next project",
+      "body": "Urikas Construction Company builds for clients in Ibadan. Tell us about your project and ask for a price.",
+      "action": "How to get a price",
+      "message": "Hello Urikas Construction Company, I would like a price for a building project.",
+      "photoAlt": "A two-storey concrete house under construction"
+    },
+    "services": {
+      "title": "From the plan to the paint",
+      "body": "A building goes through several stages. Tell us where yours is, and what you need next.",
+      "todo": "TODO: confirm the services we offer",
+      "items": {
+        "plans": {
+          "title": "Plans",
+          "body": "The layout of the rooms and the size of the building, on paper first."
+        },
+        "walls": {
+          "title": "Foundations and walls",
+          "body": "The base, the columns and the block walls that carry everything else."
+        },
+        "roof": {
+          "title": "Roof",
+          "body": "The frame and the covering that keep the rain out."
+        },
+        "paint": {
+          "title": "Finishing",
+          "body": "Plaster, tiles and paint, inside and outside."
+        }
+      }
+    },
+    "projects": {
+      "title": "Our projects",
+      "body": "Photos of the buildings we finished will go here, with the agreement of each client.",
+      "todo": "TODO: project, place and year",
+      "photoAlt": {
+        "brickHouse": "A finished brick building with a metal roof",
+        "twoFloors": "A two-storey brick house under construction",
+        "smallBuilding": "A small brick building before plastering"
+      }
+    },
+    "quote": {
+      "title": "How to get a price",
+      "steps": {
+        "describe": {
+          "title": "Describe your project",
+          "body": "Tell us what you want to build or repair, and where."
+        },
+        "talk": {
+          "title": "Talk it through",
+          "body": "Send your plans or photos on WhatsApp if you have them. We ask what we need to know."
+        },
+        "price": {
+          "title": "Receive your price",
+          "body": "We send you a price. You decide if you want to go ahead."
+        }
+      }
+    },
+    "ask": {
+      "title": "Have a plan already? Even a sketch helps",
+      "body": "Send us a photo of it on WhatsApp, with the place and the size of the land.",
+      "message": "Hello Urikas Construction Company, I would like a price. Project: ... Place: ... Size of the land: ...",
+      "photoAlt": "A hand-drawn garden and house plan on a wooden table"
+    },
+    "areas": {
+      "title": "Where we build",
+      "body": "We are based in Ibadan.",
+      "todo": "TODO: cities and areas we cover, office address"
+    },
+    "illustrationNote": "All the photos on this page are examples. They do not show our own building sites. Our own photos will replace them."
   }
 }

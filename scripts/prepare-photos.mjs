@@ -39,6 +39,20 @@ const stockPhotos = [
   { name: "construction/building-site", id: "rpyO1YBI6bU", author: "Divaris Shirichena", photo: "1787672357652-b1c8c1d17dc8" },
   { name: "ice-haven/ice-block", id: "XXtIJuB2XGE", author: "REGINE THOLEN", photo: "1775126703312-b25d1ece9cbb" },
   { name: "ice-haven/bottles-on-ice", id: "Go195Mdy8ws", author: "Barney Goodman", photo: "1787038728229-47363c456318" },
+  { name: "real-estate/apartments", id: "-W9baa2VIBU", author: "Joshua Oluwagbemiga", photo: "1531300365552-da5abe58a725" },
+  { name: "real-estate/small-house", id: "kFAlfvvWh6Q", author: "Mạnh Ngô", photo: "1790059634292-a092e1eb3545" },
+  { name: "real-estate/street", id: "BE9-swZtUa8", author: "Mac Nzombola", photo: "1752622176337-5d9315e2df6e" },
+  { name: "real-estate/courtyard-house", id: "QYVarY4t49o", author: "Vitalis Nwenyi", photo: "1745725427804-4d94df0c5eb7" },
+  { name: "real-estate/white-house", id: "40fiwxjjlaQ", author: "Brian Zajac", photo: "1757361652977-218a1173e8d6" },
+  { name: "real-estate/empty-room", id: "g088A6P6ywU", author: "RETRATO INMOBILIARIO", photo: "1762810951632-68c9f197cf33" },
+  { name: "construction/plans", id: "Yn8D5B8C-eY", author: "Lucas Kepner", photo: "1603901622056-0a5bee231395" },
+  { name: "construction/walls", id: "NIwHkp-Nhok", author: "Divaris Shirichena", photo: "1787672358388-0560d8940f03" },
+  { name: "construction/roof", id: "6PIUZip2R_k", author: "Alexander von Schulz", photo: "1772920908982-7c6e630f668b" },
+  { name: "construction/paint", id: "eQ-8iUrb07g", author: "Karl Solano", photo: "1599619585752-c3edb42a414c" },
+  { name: "construction/brick-house", id: "ly75BRc1eKI", author: "Divaris Shirichena", photo: "1787672358452-90b5ddc467e5" },
+  { name: "construction/two-floors", id: "VggmWsUgA10", author: "Divaris Shirichena", photo: "1787672358208-94075d85ab7d" },
+  { name: "construction/small-building", id: "_zT6QbR10Cw", author: "Anas Malik", photo: "1653150598883-e3f716a4af3d" },
+  { name: "construction/sketch", id: "0w1MiTY78h0", author: "Ryan Ancill", photo: "1599420186985-5c3d1a038e84" },
 ];
 
 const outputOf = ({ name }) => path.join(destination, `${name}.webp`);

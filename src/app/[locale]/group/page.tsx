@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { ContactSection } from "@/components/ContactSection";
+import { Todo } from "@/components/Todo";
 import { getSiteUrl } from "@/config/routing";
 import { businessIds, sites, type BusinessId } from "@/config/sites";
 
@@ -10,6 +11,16 @@ const photos: Record<BusinessId, string> = {
   "real-estate": "/images/real-estate/house.webp",
   construction: "/images/construction/building-site.webp",
 };
+
+/** Besoin du visiteur, et partie du site qui y répond. */
+const needs = [
+  { site: "farm", section: "products" },
+  { site: "ice-haven", section: "delivery" },
+  { site: "real-estate", section: "to-rent" },
+  { site: "construction", section: "quote" },
+] as const satisfies { site: BusinessId; section: string }[];
+
+const sectionTitle = "text-3xl font-bold tracking-tight text-balance md:text-5xl";
 
 /** Accueil du groupe : les quatre bandes du logo deviennent les quatre sociétés. */
 export default function GroupHomePage() {
@@ -49,6 +60,48 @@ export default function GroupHomePage() {
           ))}
         </ul>
         <p className="mx-auto mt-5 max-w-6xl px-4 text-sm">{t("group.illustrationNote")}</p>
+      </section>
+
+      <section id="needs" className="mx-auto max-w-6xl px-4 pt-20">
+        <h2 className={sectionTitle}>{t("group.needs.title")}</h2>
+        <ul className="mt-10 grid gap-3">
+          {needs.map(({ site, section }) => (
+            <li key={site}>
+              <a
+                href={new URL(`#${section}`, getSiteUrl(site)).href}
+                className="group grid grid-cols-[3rem_1fr] items-center gap-x-5 bg-white p-4 md:grid-cols-[3.5rem_1fr_auto] md:p-5"
+              >
+                <Image src={`/logos/${sites[site].logo}/icone-1024.png`} alt="" width={56} height={56} className="max-md:row-span-2" />
+                <span className="text-xl font-bold underline-offset-4 group-hover:underline md:text-2xl">
+                  {t(`group.needs.items.${site}`)}
+                </span>
+                <span className="font-medium">{t(`sites.${site}.name`)}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section id="about" className="mt-20 bg-ink text-white">
+        <div className="grid lg:grid-cols-2">
+          <div className="relative min-h-72 lg:order-2">
+            <Image
+              src="/images/farm/sunrise-rows.webp"
+              alt={t("group.about.photoAlt")}
+              fill
+              sizes="(min-width: 1024px) 50vw, 100vw"
+              className="object-cover"
+            />
+          </div>
+          <div className="px-4 py-16 lg:ml-auto lg:w-full lg:max-w-[36rem] lg:py-24 lg:pr-14">
+            <h2 className={sectionTitle}>{t("group.about.title")}</h2>
+            <p className="mt-5 max-w-[48ch] text-lg leading-relaxed">{t("group.about.body")}</p>
+            <p className="mt-4 max-w-[48ch] text-lg leading-relaxed">{t("group.about.contact")}</p>
+            <p className="mt-6">
+              <Todo>{t("group.about.todo")}</Todo>
+            </p>
+          </div>
+        </div>
       </section>
 
       <div className="mx-auto max-w-6xl px-4 pt-20">
