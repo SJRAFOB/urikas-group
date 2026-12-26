@@ -2,7 +2,8 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { getWhatsAppUrl, whatsappNumber } from "@/config/contact";
 import { getSiteUrl } from "@/config/routing";
-import { businessIds, sites, type SiteId } from "@/config/sites";
+import { getLinkedSites, sites, type SiteId } from "@/config/sites";
+import { GroupStripe } from "./GroupStripe";
 import { Todo } from "./Todo";
 
 const PORTFOLIO_URL = "https://sjrafob.github.io";
@@ -15,15 +16,15 @@ export function SiteFooter({ site }: { site: SiteId }) {
 
   return (
     <footer className="mt-24">
-      {/* Une case par société, dans sa couleur. */}
+      {/* Une case par site, dans sa couleur. L'accueil du groupe remplace la société affichée. */}
       <nav aria-label={t("navigation.businesses")}>
         <ul className="grid grid-cols-2 lg:grid-cols-4">
-          {businessIds.map((id) => (
-            <li key={id} style={{ background: sites[id].tile, color: sites[id].onTile }}>
+          {getLinkedSites(site).map((id) => (
+            <li key={id} className="flex flex-col" style={{ background: sites[id].tile, color: sites[id].onTile }}>
+              {id === "group" && <GroupStripe onDark />}
               <a
                 href={getSiteUrl(id)}
-                aria-current={id === site ? "true" : undefined}
-                className="flex h-full min-h-32 items-end p-4 text-xl font-bold leading-tight underline-offset-4 outline-offset-[-6px] hover:underline focus-visible:outline-current sm:p-6 lg:min-h-40"
+                className="flex min-h-32 flex-1 items-end p-4 text-xl font-bold leading-tight underline-offset-4 outline-offset-[-6px] hover:underline focus-visible:outline-current sm:p-6 lg:min-h-40"
               >
                 {t(`sites.${id}.name`)}
               </a>

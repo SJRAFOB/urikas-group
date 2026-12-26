@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { sites } from "./sites";
+import { sites, businessIds, getLinkedSites } from "./sites";
 
 /** Luminance relative d'une couleur #RRGGBB (formule WCAG). */
 function luminance(hex: string): number {
@@ -21,5 +21,16 @@ describe("couleurs des sites", () => {
     expect(contrast(site.accent, "#FFFFFF")).toBeGreaterThanOrEqual(4.5);
     // Les cases portent un grand texte gras : le minimum est de 3.
     expect(contrast(site.tile, site.onTile)).toBeGreaterThanOrEqual(3);
+  });
+});
+
+describe("getLinkedSites", () => {
+  it("remplace la société affichée par le groupe, à la même place", () => {
+    expect(getLinkedSites("farm")).toEqual(["group", "ice-haven", "real-estate", "construction"]);
+    expect(getLinkedSites("construction")).toEqual(["farm", "ice-haven", "real-estate", "group"]);
+  });
+
+  it("montre les quatre sociétés sur le site du groupe", () => {
+    expect(getLinkedSites("group")).toEqual([...businessIds]);
   });
 });

@@ -66,3 +66,11 @@ export const sites: Record<SiteId, SiteConfig> = {
     tile: "#2B2B2B", onTile: "#FFFFFF",
   },
 };
+
+/**
+ * Sites proposés dans le menu et le pied de page.
+ * La société affichée est remplacée par l'accueil du groupe.
+ */
+export function getLinkedSites(currentSite: SiteId): SiteId[] {
+  return businessIds.map((id) => (id === currentSite ? "group" : id));
+}
