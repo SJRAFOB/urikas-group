@@ -2,20 +2,31 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { ContactSection } from "@/components/ContactSection";
 import { ExamplePhoto } from "@/components/ExamplePhoto";
+import { MessageBuilder } from "@/components/MessageBuilder";
 import { OrderSteps } from "@/components/OrderSteps";
-import { PhotoBand } from "@/components/PhotoBand";
 import { Todo } from "@/components/Todo";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { BuildStages } from "./BuildStages";
 
 /** Dans l'ordre d'un chantier. TODO: liste à confirmer par les propriétaires. */
 const services = ["plans", "walls", "roof", "paint"] as const;
+
+/** Étapes montrées par le curseur. */
+const stages = ["walls", "roof", "plaster", "finished"] as const;
 
 /** Exemples de mise en page. TODO: vrais chantiers, avec l'accord des clients. */
 const projects = [
   { key: "brickHouse", photo: "/images/construction/brick-house.webp", layout: "md:col-span-2 md:row-span-2" },
   { key: "twoFloors", photo: "/images/construction/two-floors.webp", layout: "" },
   { key: "smallBuilding", photo: "/images/construction/small-building.webp", layout: "" },
+  { key: "modernHouse", photo: "/images/construction/modern-house.webp", layout: "md:col-span-2" },
+  { key: "upperFloor", photo: "/images/construction/upper-floor.webp", layout: "" },
 ] as const;
+
+/** Questions pour préparer la demande de prix. */
+const works = ["house", "extension", "repairs", "other"] as const;
+const startingPoints = ["idea", "land", "started"] as const;
+const ready = ["plan", "photos", "measurements"] as const;
 
 const quoteSteps = ["describe", "talk", "price"] as const;
 
@@ -23,6 +34,8 @@ const sectionTitle = "text-3xl font-bold tracking-tight text-balance md:text-5xl
 
 export default function ConstructionHomePage() {
   const t = useTranslations("construction");
+  const tMessage = useTranslations("messageBuilder");
+  const badge = useTranslations("examplePhoto")("label");
 
   return (
     <>
@@ -50,7 +63,7 @@ export default function ConstructionHomePage() {
               alt={t("hero.photoAlt")}
               fill
               sizes="(min-width: 768px) 448px, 256px"
-              className="object-cover"
+              className="photo-reveal object-cover"
               priority
             />
           </div>
@@ -82,6 +95,21 @@ export default function ConstructionHomePage() {
         </ul>
       </section>
 
+      <section id="stages" className="mx-auto max-w-6xl px-4 pt-20">
+        <h2 className={sectionTitle}>{t("stages.title")}</h2>
+        <p className="mt-5 max-w-[52ch] text-lg leading-relaxed">{t("stages.body")}</p>
+        <BuildStages
+          label={t("stages.slider")}
+          badge={badge}
+          stages={stages.map((stage) => ({
+            photo: `/images/construction/stage-${stage}.webp`,
+            title: t(`stages.items.${stage}.title`),
+            body: t(`stages.items.${stage}.body`),
+            alt: t(`stages.items.${stage}.alt`),
+          }))}
+        />
+      </section>
+
       <section id="projects" className="mt-20 bg-brand-dark text-white">
         <div className="mx-auto max-w-6xl px-4 py-16 md:py-20">
           <h2 className={sectionTitle}>{t("projects.title")}</h2>
@@ -93,7 +121,7 @@ export default function ConstructionHomePage() {
                   src={photo}
                   alt={t(`projects.photoAlt.${key}`)}
                   sizes={layout ? "(min-width: 768px) 730px, 100vw" : "(min-width: 768px) 360px, 100vw"}
-                  className="aspect-[4/3] md:aspect-auto md:min-h-60 md:grow"
+                  className="aspect-[4/3] md:aspect-auto md:min-h-72 md:grow"
                 />
                 <p className="mt-3">
                   <Todo>{t("projects.todo")}</Todo>
@@ -110,13 +138,24 @@ export default function ConstructionHomePage() {
         steps={quoteSteps.map((step) => ({ title: t(`quote.steps.${step}.title`), body: t(`quote.steps.${step}.body`) }))}
       />
 
-      <PhotoBand
+      <MessageBuilder
         id="ask"
         title={t("ask.title")}
         body={t("ask.body")}
-        message={t("ask.message")}
-        photo={{ src: "/images/construction/sketch.webp", alt: t("ask.photoAlt") }}
+        intro={t("ask.intro")}
+        fields={[
+          { id: "work", type: "one", label: t("ask.work.label"), options: works.map((key) => t(`ask.work.${key}`)) },
+          { id: "stage", type: "one", label: t("ask.stage.label"), options: startingPoints.map((key) => t(`ask.stage.${key}`)) },
+          { id: "ready", type: "many", label: t("ask.ready.label"), options: ready.map((key) => t(`ask.ready.${key}`)) },
+          { id: "place", type: "text", label: t("ask.place.label"), placeholder: t("ask.place.placeholder") },
+          { id: "size", type: "text", label: t("ask.size.label"), placeholder: t("ask.size.placeholder") },
+        ]}
+        labels={{ preview: tMessage("preview"), send: tMessage("send"), privacy: tMessage("privacy") }}
       />
+
+      <div className="relative h-72 md:h-[26rem]">
+        <Image src="/images/construction/sketch.webp" alt={t("ask.photoAlt")} fill sizes="100vw" className="object-cover" />
+      </div>
 
       <div className="mx-auto grid max-w-6xl gap-16 px-4 pt-20 md:grid-cols-2">
         <ContactSection site="construction" />

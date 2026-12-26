@@ -20,6 +20,13 @@ export const listings: Listing[] = [
   { id: "whiteHouse", offer: "sale", status: "available", photo: "/images/real-estate/white-house.webp" },
 ];
 
+/** Pièces photographiées pour chaque maison, en plus de la façade. */
+export const rooms = ["living", "kitchen", "bedroom"] as const;
+
+export function getRoomPhoto({ id }: Pick<Listing, "id">, room: (typeof rooms)[number]): string {
+  return `/images/real-estate/rooms/${id}-${room}.webp`;
+}
+
 /** Une maison louée ou vendue disparaît du site. */
 export function getAvailableListings(offer: ListingOffer, all: Listing[] = listings): Listing[] {
   return all.filter((listing) => listing.offer === offer && listing.status === "available");

@@ -47,3 +47,34 @@
 @utility u-shape-wide {
   border-radius: 0 0 clamp(4rem, 18vw, 18rem) clamp(4rem, 18vw, 18rem);
 }
+
+/* À l'ouverture de la page, la photo descend et remplit le U. Rien ne bouge si le visiteur préfère moins d'animations. */
+@utility photo-reveal {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: photo-reveal 900ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+}
+
+@keyframes photo-reveal {
+  from {
+    clip-path: inset(0 0 100% 0);
+    transform: scale(1.12);
+  }
+  to {
+    clip-path: inset(0);
+    transform: none;
+  }
+}
+
+/* Fondu court quand le visiteur choisit une autre photo. */
+@utility photo-fade {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: photo-fade 300ms ease-out;
+  }
+}
+
+@keyframes photo-fade {
+  from {
+    opacity: 0;
+  }
+}

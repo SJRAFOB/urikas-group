@@ -39,7 +39,6 @@ Licence : [Unsplash License](https://unsplash.com/license), usage commercial aut
 | `real-estate/street.webp` | Mac Nzombola | https://unsplash.com/photos/BE9-swZtUa8 |
 | `real-estate/courtyard-house.webp` | Vitalis Nwenyi | https://unsplash.com/photos/QYVarY4t49o |
 | `real-estate/white-house.webp` | Brian Zajac | https://unsplash.com/photos/40fiwxjjlaQ |
-| `real-estate/empty-room.webp` | RETRATO INMOBILIARIO | https://unsplash.com/photos/g088A6P6ywU |
 | `construction/plans.webp` | Lucas Kepner | https://unsplash.com/photos/Yn8D5B8C-eY |
 | `construction/walls.webp` | Divaris Shirichena | https://unsplash.com/photos/NIwHkp-Nhok |
 | `construction/roof.webp` | Alexander von Schulz | https://unsplash.com/photos/6PIUZip2R_k |
@@ -48,3 +47,22 @@ Licence : [Unsplash License](https://unsplash.com/license), usage commercial aut
 | `construction/two-floors.webp` | Divaris Shirichena | https://unsplash.com/photos/VggmWsUgA10 |
 | `construction/small-building.webp` | Anas Malik | https://unsplash.com/photos/_zT6QbR10Cw |
 | `construction/sketch.webp` | Ryan Ancill | https://unsplash.com/photos/0w1MiTY78h0 |
+| `real-estate/rooms/smallHouse-living.webp` | Shiv Eshwath Aadhi | https://unsplash.com/photos/1r0vpyFaQvs |
+| `real-estate/rooms/smallHouse-kitchen.webp` | Mahrous Houses | https://unsplash.com/photos/aNxVZkqr8kw |
+| `real-estate/rooms/smallHouse-bedroom.webp` | Alex Tyson | https://unsplash.com/photos/7Oy8otEwDgw |
+| `real-estate/rooms/street-living.webp` | RETRATO INMOBILIARIO | https://unsplash.com/photos/g088A6P6ywU |
+| `real-estate/rooms/street-kitchen.webp` | Meklay YOTKHAMSAY | https://unsplash.com/photos/Vcrg4HzaQqY |
+| `real-estate/rooms/street-bedroom.webp` | Point3D Commercial Imaging Ltd. | https://unsplash.com/photos/D5UtURCyjIY |
+| `real-estate/rooms/courtyardHouse-living.webp` | Parth Savani | https://unsplash.com/photos/oGJLFNnD_Ek |
+| `real-estate/rooms/courtyardHouse-kitchen.webp` | Sanju Pandita | https://unsplash.com/photos/J05vD7ypEcA |
+| `real-estate/rooms/courtyardHouse-bedroom.webp` | Clay Banks | https://unsplash.com/photos/8HJ1w5qOVdo |
+| `real-estate/rooms/whiteHouse-living.webp` | Seyed Amir Mohammad Tabatabaee | https://unsplash.com/photos/oz3lJFEZiQM |
+| `real-estate/rooms/whiteHouse-kitchen.webp` | Clay Banks | https://unsplash.com/photos/nTqR3B3dp-Q |
+| `real-estate/rooms/whiteHouse-bedroom.webp` | Point3D Commercial Imaging Ltd. | https://unsplash.com/photos/AJCs3SvOzRg |
+| `real-estate/ibadan.webp` | Tunde Buremo | https://unsplash.com/photos/V5w1Gp67lg8 |
+| `construction/stage-walls.webp` | Divaris Shirichena | https://unsplash.com/photos/TPhe0yAgx_0 |
+| `construction/stage-roof.webp` | Divaris Shirichena | https://unsplash.com/photos/YtYt4vSBNpc |
+| `construction/stage-plaster.webp` | Divaris Shirichena | https://unsplash.com/photos/mVL7i-WWzSU |
+| `construction/stage-finished.webp` | Divaris Shirichena | https://unsplash.com/photos/RxCtXB_eqng |
+| `construction/modern-house.webp` | Alef Morais | https://unsplash.com/photos/hPu2n_SfV7Q |
+| `construction/upper-floor.webp` | Jansen Omoro | https://unsplash.com/photos/YaDE_3e7g_0 |
