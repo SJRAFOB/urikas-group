@@ -1,3 +1,4 @@
+import { defaultLocale, type Locale } from "@/i18n/locales";
 import { whatsappNumber } from "./contact";
 import { getAssetPath, getSiteUrl } from "./routing";
 import { businessIds, sites, type SiteId } from "./sites";
@@ -15,10 +16,11 @@ const types: Record<Exclude<SiteId, "admin">, string> = {
  * Fiche de l'entreprise, lue par Google et invisible sur la page.
  * Seulement des informations confirmées. TODO: rue, horaires et prix quand on les aura.
  */
-export function getBusinessData(site: Exclude<SiteId, "admin">, name: string, description: string) {
-  const url = getSiteUrl(site);
+export function getBusinessData(site: Exclude<SiteId, "admin">, name: string, description: string, locale: Locale) {
+  const url = getSiteUrl(site, locale);
   const file = (path: string) => new URL(getAssetPath(path), url).href;
-  const link = (id: SiteId) => ({ "@id": `${getSiteUrl(id)}#business` });
+  // Même identifiant dans toutes les langues : c'est la même entreprise.
+  const link = (id: SiteId) => ({ "@id": `${getSiteUrl(id, defaultLocale)}#business` });
 
   return {
     "@context": "https://schema.org",

@@ -1,4 +1,4 @@
-import { defaultLocale, locales } from "@/i18n/locales";
+import { defaultLocale, locales, type Locale } from "@/i18n/locales";
 import { sites, type SiteId } from "./sites";
 
 const siteIds = Object.keys(sites) as SiteId[];
@@ -18,7 +18,7 @@ export function getInternalPath(host: string | null, pathname: string): string {
   const site = getSiteFromHost(host);
   const segments = pathname.split("/").filter(Boolean);
 
-  // L'anglais n'a pas de préfixe. Les autres langues en auront un (ex. /fr/products).
+  // L'anglais n'a pas de préfixe. Les autres langues en ont un (ex. /fr/products).
   const prefixed = locales.find((locale) => locale !== defaultLocale && locale === segments[0]);
   if (prefixed) segments.shift();
 
@@ -38,21 +38,25 @@ export function getAssetPath(path: string, basePath = demoBasePath): string {
   return `${basePath}${path}`;
 }
 
-/** Chemin de l'accueil d'un site, depuis ce même site. */
-export function getHomePath(site: SiteId, basePath = demoBasePath): string {
+/** Chemin de l'accueil d'un site, depuis ce même site. L'anglais n'a pas de préfixe. */
+export function getHomePath(site: SiteId, locale: Locale, basePath = demoBasePath): string {
+  const prefix = locale === defaultLocale ? "" : `/${locale}`;
+  if (!basePath) return prefix || "/";
+
   const { subdomain } = sites[site];
-  return basePath && subdomain ? `${basePath}/${subdomain}/` : `${basePath}/`;
+  return `${basePath}${prefix}/${subdomain ? `${subdomain}/` : ""}`;
 }
 
-/** Adresse publique d'un site, pour les liens d'une société à l'autre. */
+/** Adresse publique d'un site, pour les liens d'une société à l'autre. Garde la langue du visiteur. */
 export function getSiteUrl(
   site: SiteId,
+  locale: Locale,
   rootDomain = process.env.NEXT_PUBLIC_ROOT_DOMAIN || "localhost:3000",
   basePath = demoBasePath,
 ): string {
-  if (basePath) return `https://${rootDomain}${getHomePath(site, basePath)}`;
+  if (basePath) return `https://${rootDomain}${getHomePath(site, locale, basePath)}`;
 
   const { subdomain } = sites[site];
   const protocol = /^localhost(:|$)/.test(rootDomain) ? "http" : "https";
-  return `${protocol}://${subdomain ? `${subdomain}.` : ""}${rootDomain}`;
+  return `${protocol}://${subdomain ? `${subdomain}.` : ""}${rootDomain}${locale === defaultLocale ? "" : getHomePath(site, locale, "")}`;
 }

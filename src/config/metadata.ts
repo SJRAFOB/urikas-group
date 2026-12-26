@@ -1,20 +1,29 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
+import { defaultLocale, locales } from "@/i18n/locales";
 import { getAssetPath, getSiteUrl, isDemo } from "./routing";
 import { sites, type SiteId } from "./sites";
 
 /** Titre, description et icônes propres à chaque site. */
 export async function getSiteMetadata(site: SiteId): Promise<Metadata> {
-  const t = await getTranslations("sites");
+  const [t, locale] = await Promise.all([getTranslations("sites"), getLocale()]);
   const name = t(`${site}.name`);
   const description = t(`${site}.description`);
   const logos = getAssetPath(`/logos/${sites[site].logo}`);
-  const url = getSiteUrl(site);
+  const url = getSiteUrl(site, locale);
 
   return {
     metadataBase: new URL(url).origin,
     title: { default: name, template: `%s | ${name}` },
     description,
+    // Indique à Google la même page dans les autres langues.
+    alternates: {
+      canonical: url,
+      languages: {
+        ...Object.fromEntries(locales.map((id) => [id, getSiteUrl(site, id)])),
+        "x-default": getSiteUrl(site, defaultLocale),
+      },
+    },
     // Aperçu affiché quand le lien est partagé sur WhatsApp ou Facebook.
     openGraph: {
       type: "website",

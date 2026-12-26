@@ -1,9 +1,10 @@
 import Image from "next/image";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { getHomePath } from "@/config/routing";
 import { sites, type SiteId } from "@/config/sites";
 import { BusinessLinks } from "./BusinessLinks";
 import { GroupStripe } from "./GroupStripe";
+import { LanguageMenu } from "./LanguageMenu";
 import { SectionMenu } from "./SectionMenu";
 
 export type SectionLink = { href: string; label: string };
@@ -21,7 +22,7 @@ export function SiteHeader({ site, sections = [] }: { site: SiteId; sections?: S
       </div>
       {/* Ordinateur : deux colonnes égales sur les côtés, donc le menu reste au milieu. */}
       <div className="mx-auto flex min-h-19 max-w-6xl items-center justify-between gap-4 px-4 py-2 lg:grid lg:grid-cols-[1fr_auto_1fr]">
-        <a href={getHomePath(site)} aria-label={t("navigation.home", { site: name })} className="flex shrink items-center gap-3">
+        <a href={getHomePath(site, useLocale())} aria-label={t("navigation.home", { site: name })} className="flex shrink items-center gap-3">
           {/* Téléphone : icône et nom en texte. Ordinateur : logo horizontal. */}
           <Image
             src={`${logos}/icone-1024.png`}
@@ -57,7 +58,9 @@ export function SiteHeader({ site, sections = [] }: { site: SiteId; sections?: S
           </nav>
         )}
 
-        <div className="shrink-0 lg:col-start-3 lg:justify-self-end">
+        <div className="flex shrink-0 items-center gap-2 lg:col-start-3 lg:justify-self-end">
+          {/* L'administration reste en anglais. */}
+          {site !== "admin" && <LanguageMenu site={site} />}
           <button
             type="button"
             popoverTarget="business-menu"

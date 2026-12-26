@@ -1,0 +1,1040 @@
+{
+  "sites": {
+    "group": {
+      "name": "Urikas Group",
+      "summary": "Un groupe familial d’Ibadan, au Nigeria : agriculture, glace, immobilier et construction.",
+      "description": "Urikas Group, groupe familial d’Ibadan au Nigeria : produits de la ferme, blocs de glace, maisons à louer ou à acheter, et travaux de construction."
+    },
+    "farm": {
+      "name": "Urikas Farm",
+      "summary": "Piments, tomates, bananes plantains, concombres, pastèques, maïs et volailles, d’une ferme familiale basée à Ibadan.",
+      "description": "Achetez piments, tomates, bananes plantains, concombres, pastèques et maïs à une ferme familiale d’Ibadan. Commandez sur WhatsApp."
+    },
+    "ice-haven": {
+      "name": "Urikas Ice-Haven",
+      "summary": "Des blocs de glace, fabriqués et vendus pour les maisons et les entreprises.",
+      "description": "Blocs de glace pour la maison, les fêtes et les entreprises, livrés avec notre camionnette le matin ou l’après-midi. Commandez sur WhatsApp."
+    },
+    "real-estate": {
+      "name": "Urikas Real Estate",
+      "summary": "Des maisons à louer et à acheter.",
+      "description": "Trouvez une maison à louer ou à acheter à Ibadan. Dites-nous ce qu’il vous faut sur WhatsApp, et visitez avant de décider."
+    },
+    "construction": {
+      "name": "Urikas Construction Company",
+      "summary": "Des travaux de construction pour nos clients.",
+      "description": "Construction à Ibadan : maison neuve, agrandissement ou réparations. Décrivez votre projet et demandez un prix sur WhatsApp."
+    },
+    "admin": {
+      "name": "Urikas Admin",
+      "summary": "Manage products, orders and listings. Sign-in is not available yet.",
+      "description": "Manage products, orders and listings. Sign-in is not available yet."
+    }
+  },
+  "navigation": {
+    "language": "Langue",
+    "skipToContent": "Aller au contenu",
+    "home": "{site}, page d’accueil",
+    "menu": "Menu",
+    "sections": "Sur cette page",
+    "businesses": "Nos sites",
+    "whatsapp": "WhatsApp"
+  },
+  "footer": {
+    "contact": "Contact",
+    "location": "Ibadan, Nigeria",
+    "copyright": "© Urikas Group",
+    "credit": "Site réalisé par <link>SJRAFOB</link>"
+  },
+  "notFound": {
+    "title": "Cette page n’existe pas",
+    "body": "L’adresse est peut-être fausse, ou la page a changé de place.",
+    "action": "Aller à la page d’accueil"
+  },
+  "todo": {
+    "price": "TODO: price",
+    "unit": "TODO: unit",
+    "whatsapp": "TODO: WhatsApp number",
+    "availability": "TODO: availability"
+  },
+  "whatsapp": {
+    "action": "Écrivez-nous sur WhatsApp"
+  },
+  "farm": {
+    "nav": {
+      "products": "Produits",
+      "poultry": "Volailles",
+      "how-to-order": "Commander",
+      "restaurants": "Restaurants",
+      "our-farm": "Notre ferme",
+      "market": "Marchés",
+      "contact": "Contact"
+    },
+    "hero": {
+      "title": "Piments et bananes plantains frais, directement de la ferme",
+      "body": "Urikas Farm est une ferme familiale basée à Ibadan. Nous cultivons des piments, des tomates, des bananes plantains, des concombres, des pastèques et du maïs, et nous élevons des volailles.",
+      "shop": "Voir nos produits",
+      "photoAlt": "Des rangs de jeunes plants de piment devant des bananiers plantains, sous un soleil bas",
+      "message": "Bonjour Urikas Farm, je voudrais commander."
+    },
+    "products": {
+      "title": "Nos produits",
+      "illustrationNote": "Certaines photos de produits sont des illustrations. Nos propres photos les remplaceront.",
+      "price": "{price} par {unit}",
+      "units": {
+        "kg": "kg",
+        "basket": "panier",
+        "bag": "sac",
+        "bunch": "régime",
+        "piece": "pièce"
+      },
+      "status": {
+        "available": "Disponible",
+        "coming_soon": "Bientôt disponible",
+        "out_of_stock": "Épuisé"
+      },
+      "items": {
+        "peppers": {
+          "name": "Piments",
+          "description": "Des piments forts pour les ragoûts, les soupes et les sauces.",
+          "photoAlt": "Piments forts rouges, orange et jaunes"
+        },
+        "bell-peppers": {
+          "name": "Poivrons",
+          "description": "Doux, pour les ragoûts et les salades.",
+          "photoAlt": "Poivrons rouges et jaunes"
+        },
+        "tomatoes": {
+          "name": "Tomates",
+          "description": "Pour les ragoûts, les sauces et les salades.",
+          "photoAlt": "Tomates rouges bien mûres"
+        },
+        "corn": {
+          "name": "Maïs",
+          "description": "Séché en épi.",
+          "photoAlt": "Épis de maïs séchés de la ferme, étalés sur le sol"
+        },
+        "plantains": {
+          "name": "Bananes plantains",
+          "description": "À frire, à bouillir ou à griller.",
+          "photoAlt": "Bananes plantains vertes"
+        },
+        "cucumbers": {
+          "name": "Concombres",
+          "description": "Croquants, pour les salades et les en-cas.",
+          "photoAlt": "Concombres verts et frais"
+        },
+        "watermelons": {
+          "name": "Pastèques",
+          "description": "Sucrées et juteuses, à partager.",
+          "photoAlt": "Pastèques coupées en deux, à la chair rouge"
+        }
+      },
+      "body": "Nos produits changent avec la saison. Écrivez-nous pour savoir ce qui est disponible.",
+      "ask": {
+        "title": "Qu’est-ce qui est prêt cette semaine ?",
+        "body": "Demandez-nous avant de commander. Nous vous disons ce que nous avons.",
+        "action": "Demander sur WhatsApp",
+        "message": "Bonjour Urikas Farm, qu’est-ce qui est disponible cette semaine ?"
+      }
+    },
+    "restaurants": {
+      "title": "Vous cuisinez pour un restaurant ?",
+      "body": "Dites-nous ce qu’il vous faut et à quel rythme. Nous pouvons préparer de plus grandes commandes et livrer régulièrement. Prix pour les restaurants sur demande.",
+      "message": "Bonjour Urikas Farm, je tiens un restaurant et je voudrais un prix pour une commande régulière.",
+      "photoAlt": "De jeunes plants en longs rangs dans le champ"
+    },
+    "ourFarm": {
+      "title": "Notre ferme",
+      "body": "Nous cultivons 3 à 4 hectares, répartis sur plusieurs terrains. L’un d’eux est à Ibadan.",
+      "photos": {
+        "rows": {
+          "caption": "Les rangs couverts gardent la terre humide et limitent les mauvaises herbes.",
+          "alt": "De longs rangs couverts dans le champ, avec le soleil bas à l’horizon"
+        },
+        "plantains": {
+          "caption": "Des bananiers plantains poussent entre les rangs.",
+          "alt": "Des bananiers plantains au-dessus de longs rangs plantés"
+        },
+        "irrigation": {
+          "caption": "L’irrigation goutte à goutte apporte l’eau aux plantes.",
+          "alt": "Un tuyau d’irrigation noir entre des bananiers plantains"
+        },
+        "water": {
+          "caption": "Nos propres réservoirs stockent l’eau.",
+          "alt": "Deux réservoirs d’eau noirs sur une tour en métal à la ferme"
+        }
+      }
+    },
+    "market": {
+      "title": "Nos produits au marché",
+      "body": "Des commerçants achètent à notre ferme et vendent nos produits sur ces trois marchés.",
+      "findOnMap": "Voir sur la carte",
+      "findOnMapOf": "Trouver {name} sur Google Maps",
+      "items": {
+        "bodija": "Marché de Bodija",
+        "ogere": "Marché d’Ogere",
+        "ojaOba": "Marché d’Oja Oba, Ibadan"
+      },
+      "photoNote": "Les photos d’Ogere et d’Oja Oba sont des illustrations.",
+      "resell": {
+        "title": "Vous vendez au marché ?",
+        "body": "Achetez à notre ferme pour revendre. Dites-nous ce qu’il vous faut, et nous vous envoyons notre prix.",
+        "action": "Acheter pour revendre",
+        "message": "Bonjour Urikas Farm, je voudrais acheter vos produits pour les revendre. Mon marché : ... Produits : ... Quantité (kg, paniers ou sacs) : ..."
+      }
+    },
+    "poultry": {
+      "title": "Nous élevons aussi des volailles",
+      "body": "Poulets, dindes et canards vivent à la ferme, à côté de nos cultures. Écrivez-nous pour en savoir plus.",
+      "message": "Bonjour Urikas Farm, j’ai une question sur vos volailles.",
+      "items": {
+        "chickens": {
+          "name": "Poulets",
+          "photoAlt": "Une poule brune et une poule tachetée dans l’herbe"
+        },
+        "turkeys": {
+          "name": "Dindes",
+          "photoAlt": "Une dinde noire qui mange du grain au sol"
+        },
+        "ducks": {
+          "name": "Canards",
+          "photoAlt": "Des canards blancs et noirs à face rouge"
+        }
+      }
+    },
+    "howToOrder": {
+      "title": "Comment commander",
+      "steps": {
+        "choose": {
+          "title": "Choisissez vos produits",
+          "body": "Décidez des produits qu’il vous faut, et de la quantité."
+        },
+        "message": {
+          "title": "Envoyez-nous un message",
+          "body": "Écrivez-nous sur WhatsApp. Nous confirmons ce qui est disponible, le prix et le moyen de payer."
+        },
+        "receive": {
+          "title": "Livraison ou retrait",
+          "body": "Nous livrons à Ibadan et à Lagos, ou vous venez chercher votre commande."
+        }
+      }
+    },
+    "locations": {
+      "title": "Où nous cultivons",
+      "openMap": "Ouvrir dans Google Maps",
+      "openMapOf": "Ouvrir {name} dans Google Maps",
+      "items": {
+        "main": {
+          "name": "Notre ferme principale",
+          "body": "Nos légumes, nos bananes plantains et nos volailles sont ici.",
+          "photoAlt": "De jeunes plants en longs rangs à la ferme principale"
+        },
+        "second": {
+          "name": "Notre deuxième ferme",
+          "body": "Des champs ouverts de maïs et d’autres cultures, à moins de 2 km de la ferme principale.",
+          "photoAlt": "Un grand champ vert à la deuxième ferme, au coucher du soleil"
+        }
+      }
+    },
+    "questions": {
+      "title": "Questions fréquentes",
+      "items": {
+        "available": {
+          "question": "Que puis-je acheter aujourd’hui ?",
+          "answer": "Nos produits changent avec la saison. Écrivez-nous sur WhatsApp, et nous vous disons ce qui est prêt."
+        },
+        "delivery": {
+          "question": "Livrez-vous ?",
+          "answer": "Oui, à Ibadan et à Lagos. Vous pouvez aussi venir chercher votre commande."
+        },
+        "markets": {
+          "question": "Puis-je trouver vos produits au marché ?",
+          "answer": "Oui. Des commerçants les vendent aux marchés de Bodija, d’Ogere et d’Oja Oba à Ibadan."
+        },
+        "large": {
+          "question": "Puis-je passer une grosse commande ?",
+          "answer": "Oui. Nous travaillons avec des restaurants et des commerçants qui achètent pour revendre. Dites-nous ce qu’il vous faut et à quel rythme, et nous vous envoyons notre prix."
+        },
+        "pay": {
+          "question": "Comment payer ?",
+          "answer": "Nous vous disons comment payer sur WhatsApp, quand nous confirmons votre commande."
+        }
+      }
+    }
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "body": "Envoyez-nous un message sur WhatsApp. Un seul numéro pour tout Urikas Group.",
+    "message": "Bonjour {site}, j’ai une question."
+  },
+  "group": {
+    "businesses": "Nos entreprises",
+    "illustrationNote": "Les photos de glace, de maisons et de chantiers sont des illustrations. Elles ne montrent pas notre propre travail.",
+    "nav": {
+      "needs": "Vos besoins",
+      "photos": "Photos",
+      "about": "Qui sommes-nous",
+      "contact": "Contact"
+    },
+    "needs": {
+      "title": "De quoi avez-vous besoin aujourd’hui ?",
+      "items": {
+        "farm": "Acheter des produits frais de la ferme",
+        "ice-haven": "Me faire livrer des blocs de glace",
+        "real-estate": "Trouver une maison à louer ou à acheter",
+        "construction": "Demander un prix pour des travaux"
+      }
+    },
+    "about": {
+      "title": "Une famille, quatre entreprises",
+      "body": "Urikas Group est un groupe familial d’Ibadan. Nous cultivons, nous fabriquons de la glace, nous louons et vendons des maisons, et nous construisons pour nos clients.",
+      "contact": "Vous pouvez joindre les quatre entreprises au même numéro WhatsApp.",
+      "todo": "TODO: how the group started, and when",
+      "photoAlt": "De longs rangs plantés à Urikas Farm, avec le soleil bas à l’horizon"
+    },
+    "photos": {
+      "title": "Découvrez nos fermes",
+      "body": "Ces photos ont été prises dans nos propres fermes.",
+      "previous": "Retour",
+      "next": "Plus de photos",
+      "pause": "Pause",
+      "play": "Lecture",
+      "items": {
+        "rows": {
+          "caption": "Les rangs plantés, prêts pour la journée",
+          "alt": "De longs rangs plantés entre les bananiers plantains"
+        },
+        "chickens": {
+          "caption": "Des poulets élevés en plein air",
+          "alt": "Des poulets au sol, à la ferme"
+        },
+        "sunset": {
+          "caption": "Le champ de piments au coucher du soleil",
+          "alt": "Un grand champ de piments, avec le soleil qui se couche derrière"
+        },
+        "tanks": {
+          "caption": "Des réservoirs d’eau pour les cultures",
+          "alt": "Des réservoirs d’eau au-dessus de la ferme"
+        },
+        "turkeys": {
+          "caption": "Dindes",
+          "alt": "Des dindes qui marchent à la ferme"
+        },
+        "pipe": {
+          "caption": "Des tuyaux qui apportent l’eau aux bananiers plantains",
+          "alt": "Un tuyau d’irrigation entre de jeunes bananiers plantains"
+        },
+        "ducks": {
+          "caption": "Canards",
+          "alt": "Des canards au sol, à la ferme"
+        },
+        "secondFarm": {
+          "caption": "Notre deuxième ferme",
+          "alt": "Un champ planté à la deuxième ferme, avec des palmiers derrière"
+        }
+      }
+    },
+    "questions": {
+      "title": "Questions fréquentes",
+      "items": {
+        "order": {
+          "question": "Comment commander ?",
+          "answer": "Envoyez-nous un message sur WhatsApp. Dites-nous ce qu’il vous faut, la quantité et où vous êtes. Nous répondons avec le prix et ce qui est disponible."
+        },
+        "markets": {
+          "question": "Où acheter les produits de votre ferme ?",
+          "answer": "Des commerçants vendent nos produits aux marchés de Bodija, d’Ogere et d’Oja Oba à Ibadan. Vous pouvez aussi commander sur WhatsApp."
+        },
+        "visit": {
+          "question": "Puis-je voir une maison avant de décider ?",
+          "answer": "Oui. Choisissez une maison sur la page Urikas Real Estate et réservez une visite sur WhatsApp."
+        },
+        "price": {
+          "question": "Comment obtenir un prix pour des travaux ?",
+          "answer": "Ouvrez la page Urikas Construction Company et répondez à quelques questions. Elle prépare un message WhatsApp que vous envoyez."
+        },
+        "where": {
+          "question": "Où êtes-vous ?",
+          "answer": "Nous sommes à Ibadan, au Nigeria. La page Urikas Farm montre nos deux fermes sur une carte."
+        }
+      }
+    }
+  },
+  "iceHaven": {
+    "nav": {
+      "ice-blocks": "Blocs de glace",
+      "delivery": "Livraison",
+      "how-to-order": "Commander",
+      "businesses": "Entreprises",
+      "contact": "Contact"
+    },
+    "hero": {
+      "title": "Des blocs de glace pour votre maison ou votre entreprise",
+      "body": "Nous fabriquons des blocs de glace et nous vous les apportons avec notre camionnette, le matin ou l’après-midi.",
+      "action": "Choisir l’heure de livraison",
+      "message": "Bonjour Urikas Ice-Haven, je voudrais commander des blocs de glace.",
+      "photoAlt": "Un gros bloc de glace"
+    },
+    "blocks": {
+      "title": "Nos blocs de glace",
+      "body": "Ils gardent la nourriture et les boissons au frais à la maison, à une fête ou dans votre magasin. Dites-nous ce que vous voulez garder au froid, et nous vous aidons à choisir le nombre de blocs.",
+      "facts": {
+        "size": {
+          "label": "Taille et poids",
+          "todo": "TODO: block sizes"
+        },
+        "price": {
+          "label": "Prix",
+          "todo": "TODO: price per block"
+        },
+        "availability": {
+          "label": "Disponibilité",
+          "todo": "TODO: availability"
+        }
+      }
+    },
+    "delivery": {
+      "title": "La glace fond, alors vous choisissez l’heure",
+      "body": "Choisissez le moment de la journée qui vous convient. Nous confirmons l’heure avec vous sur WhatsApp.",
+      "slots": {
+        "morning": {
+          "title": "Matin",
+          "hours": "TODO: morning hours",
+          "action": "Demander une livraison le matin",
+          "message": "Bonjour Urikas Ice-Haven, je voudrais des blocs de glace livrés le matin."
+        },
+        "afternoon": {
+          "title": "Après-midi",
+          "hours": "TODO: afternoon hours",
+          "action": "Demander une livraison l’après-midi",
+          "message": "Bonjour Urikas Ice-Haven, je voudrais des blocs de glace livrés l’après-midi."
+        }
+      },
+      "areas": "Où nous livrons :",
+      "areasTodo": "TODO: delivery areas and fees"
+    },
+    "howToOrder": {
+      "title": "Comment commander",
+      "steps": {
+        "amount": {
+          "title": "Comptez vos blocs",
+          "body": "Décidez du nombre de blocs de glace et du jour."
+        },
+        "time": {
+          "title": "Choisissez un moment",
+          "body": "Choisissez le matin ou l’après-midi, quand quelqu’un peut recevoir la glace."
+        },
+        "message": {
+          "title": "Envoyez-nous un message",
+          "body": "Écrivez-nous sur WhatsApp avec votre adresse. Nous confirmons le prix, l’heure et le moyen de payer."
+        }
+      }
+    },
+    "businesses": {
+      "title": "De la glace pour votre entreprise ?",
+      "body": "Dites-nous le nombre de blocs et le rythme. Nous vous dirons ce que nous pouvons livrer, et à quel prix.",
+      "message": "Bonjour Urikas Ice-Haven, j’ai une entreprise et je voudrais un prix pour des blocs de glace.",
+      "photoAlt": "Des bouteilles d’eau dans la glace pilée, sur un étal de marché"
+    },
+    "place": {
+      "title": "Où nous trouver",
+      "body": "Envoyez-nous un message avant de venir, pour que votre glace soit prête.",
+      "todo": "TODO: address and opening hours"
+    },
+    "illustrationNote": "Les photos de cette page sont des illustrations. Nos propres photos les remplaceront.",
+    "questions": {
+      "title": "Questions fréquentes",
+      "items": {
+        "time": {
+          "question": "Quand livrez-vous ?",
+          "answer": "Le matin ou l’après-midi. Vous choisissez, et nous confirmons l’heure avec vous sur WhatsApp."
+        },
+        "amount": {
+          "question": "Combien de blocs me faut-il ?",
+          "answer": "Dites-nous ce que vous voulez garder au froid et combien de temps. Nous vous aidons à choisir."
+        },
+        "collect": {
+          "question": "Puis-je venir chercher ma glace ?",
+          "answer": "Oui. Envoyez-nous un message avant de venir, pour que votre glace soit prête."
+        },
+        "regular": {
+          "question": "Mon entreprise peut-elle commander régulièrement ?",
+          "answer": "Oui, demandez-nous. Dites-nous le nombre de blocs et le rythme. Nous vous disons ce que nous pouvons livrer, et à quel prix."
+        },
+        "pay": {
+          "question": "Comment payer ?",
+          "answer": "Nous vous disons comment payer sur WhatsApp, quand nous confirmons votre commande."
+        }
+      }
+    },
+    "ask": {
+      "title": "Préparez votre demande de glace",
+      "body": "Répondez à ce que vous pouvez. Votre message WhatsApp s’écrit tout seul.",
+      "intro": "Bonjour Urikas Ice-Haven, je voudrais commander des blocs de glace.",
+      "fields": {
+        "use": {
+          "label": "C’est pour quoi, la glace ?",
+          "short": "Pour",
+          "options": {
+            "home": "Ma maison",
+            "party": "Une fête",
+            "business": "Mon entreprise"
+          }
+        },
+        "often": {
+          "label": "À quel rythme en avez-vous besoin ?",
+          "short": "Rythme",
+          "options": {
+            "once": "Une seule fois",
+            "week": "Chaque semaine",
+            "day": "Chaque jour"
+          }
+        },
+        "blocks": {
+          "label": "Combien de blocs ? Si vous ne savez pas, laissez vide et nous vous aidons.",
+          "short": "Blocs"
+        },
+        "keepCold": {
+          "label": "Que voulez-vous garder au froid ?",
+          "short": "À garder au froid",
+          "options": {
+            "drinks": "Boissons",
+            "food": "Nourriture",
+            "fish": "Poisson ou viande",
+            "other": "Autre chose"
+          }
+        },
+        "day": {
+          "label": "Quel jour en avez-vous besoin ?",
+          "short": "Jour",
+          "placeholder": "Par exemple, samedi"
+        },
+        "time": {
+          "label": "À quel moment de la journée ?",
+          "short": "Moment",
+          "options": {
+            "morning": "Matin",
+            "afternoon": "Après-midi",
+            "any": "N’importe quand"
+          }
+        },
+        "receive": {
+          "label": "Comment voulez-vous recevoir votre glace ?",
+          "short": "Réception",
+          "options": {
+            "delivery": "Livrez-la-moi",
+            "collect": "Je viendrai la chercher"
+          }
+        },
+        "place": {
+          "label": "Où devons-nous livrer ?",
+          "short": "Lieu",
+          "placeholder": "Ville, quartier et rue"
+        }
+      }
+    }
+  },
+  "examplePhoto": {
+    "label": "Photo d’exemple"
+  },
+  "realEstate": {
+    "nav": {
+      "to-rent": "À louer",
+      "to-buy": "À acheter",
+      "visit": "Visiter",
+      "contact": "Contact"
+    },
+    "hero": {
+      "title": "Trouvez une maison à louer ou à acheter",
+      "body": "Dites-nous ce que vous cherchez à Ibadan, et visitez la maison avant de décider.",
+      "choices": {
+        "rent": "Louer",
+        "buy": "Acheter"
+      }
+    },
+    "listings": {
+      "rent": {
+        "title": "Maisons à louer",
+        "body": "Comparez le quartier, le nombre de chambres et le prix de chaque maison.",
+        "example": "Exemple de maison à louer",
+        "message": "Bonjour Urikas Real Estate, je cherche une maison à louer. Que puis-je visiter ?"
+      },
+      "sale": {
+        "title": "Maisons à acheter",
+        "body": "Une maison quitte cette page dès qu’elle est vendue.",
+        "example": "Exemple de maison à vendre",
+        "message": "Bonjour Urikas Real Estate, je cherche une maison à acheter. Que puis-je visiter ?"
+      },
+      "visit": "Réserver une visite",
+      "empty": "Aucune maison n’est disponible pour le moment. Envoyez-nous un message pour savoir ce qui arrive.",
+      "facts": {
+        "area": {
+          "label": "Quartier",
+          "todo": "TODO: area"
+        },
+        "bedrooms": {
+          "label": "Chambres",
+          "todo": "TODO: number"
+        },
+        "price": {
+          "label": "Prix",
+          "todo": "TODO: price"
+        }
+      },
+      "photoAlt": {
+        "smallHouse": "Une petite maison avec un toit de tuiles et un portail",
+        "street": "Une rue pavée entre des maisons blanches",
+        "courtyardHouse": "Une grande maison autour d’une cour pavée, avec des palmiers",
+        "whiteHouse": "Une maison blanche avec une pelouse et des palmiers"
+      },
+      "rooms": {
+        "outside": {
+          "label": "Extérieur"
+        },
+        "living": {
+          "label": "Salon",
+          "alt": "Exemple de salon"
+        },
+        "kitchen": {
+          "label": "Cuisine",
+          "alt": "Exemple de cuisine"
+        },
+        "bedroom": {
+          "label": "Chambre",
+          "alt": "Exemple de chambre"
+        }
+      }
+    },
+    "visit": {
+      "title": "Comment réserver une visite",
+      "steps": {
+        "choose": {
+          "title": "Choisissez une maison",
+          "body": "Regardez les maisons à louer ou à acheter, et choisissez celles qui vous plaisent."
+        },
+        "message": {
+          "title": "Envoyez-nous un message",
+          "body": "Écrivez-nous sur WhatsApp. Nous vous disons si la maison est encore disponible, et nous convenons d’un jour."
+        },
+        "visit": {
+          "title": "Voyez par vous-même",
+          "body": "Visitez la maison et posez vos questions avant de décider."
+        }
+      }
+    },
+    "search": {
+      "title": "Dites-nous ce qu’il vous faut",
+      "body": "Répondez à ce que vous pouvez. Votre message WhatsApp s’écrit tout seul.",
+      "intro": "Bonjour Urikas Real Estate, je cherche une maison.",
+      "offer": {
+        "label": "Louer ou acheter",
+        "rent": "À louer",
+        "buy": "À acheter"
+      },
+      "bedrooms": {
+        "label": "Chambres",
+        "more": "4 ou plus"
+      },
+      "area": {
+        "label": "Quartier",
+        "placeholder": "Quelle partie d’Ibadan ?"
+      },
+      "rentBudget": "Budget pour le loyer",
+      "buyBudget": "Budget pour l’achat",
+      "perYear": "par an",
+      "perMonth": "par mois",
+      "questions": {
+        "label": "Je veux des informations sur",
+        "water": "Eau",
+        "power": "Électricité",
+        "road": "Accès par la route",
+        "parking": "Stationnement",
+        "papers": "Papiers de la maison"
+      }
+    },
+    "areas": {
+      "title": "Nous sommes basés à Ibadan",
+      "body": "Dites-nous quel quartier vous plaît, et nous vous disons ce que nous avons.",
+      "todo": "TODO: areas of the city we cover",
+      "caption": "Bodija, Ibadan",
+      "photoAlt": "Bodija, un quartier d’Ibadan, vu d’en haut"
+    },
+    "illustrationNote": "Les photos de maisons et de pièces de cette page sont des exemples. Elles ne montrent pas nos maisons, et les pièces ne viennent pas de la même maison. Nos propres photos les remplaceront.",
+    "questions": {
+      "title": "Questions fréquentes",
+      "items": {
+        "visit": {
+          "question": "Puis-je visiter avant de décider ?",
+          "answer": "Oui. Envoyez-nous un message sur WhatsApp, et nous convenons d’un jour."
+        },
+        "available": {
+          "question": "La maison est-elle encore disponible ?",
+          "answer": "Demandez-nous sur WhatsApp avant de vous déplacer. Nous vous disons si elle est encore libre."
+        },
+        "ask": {
+          "question": "Que demander avant une visite ?",
+          "answer": "Renseignez-vous sur l’eau, l’électricité, l’accès par la route, le stationnement et les papiers de la maison. Vous pouvez ajouter ces questions à votre message sur cette page."
+        },
+        "none": {
+          "question": "Et si aucune maison ne me convient ?",
+          "answer": "Dites-nous le nombre de chambres, le quartier qui vous plaît et votre budget. Nous vous répondons sur WhatsApp."
+        }
+      }
+    }
+  },
+  "construction": {
+    "nav": {
+      "services": "Services",
+      "projects": "Projets",
+      "quote": "Demander un prix",
+      "contact": "Contact"
+    },
+    "hero": {
+      "title": "Construisons ensemble votre prochain projet",
+      "body": "Urikas Construction Company construit pour des clients à Ibadan. Parlez-nous de votre projet et demandez un prix.",
+      "action": "Comment obtenir un prix",
+      "message": "Bonjour Urikas Construction Company, je voudrais un prix pour un projet de construction.",
+      "photoAlt": "Une maison en béton à deux niveaux en construction"
+    },
+    "services": {
+      "title": "Du plan à la peinture",
+      "body": "Un bâtiment passe par plusieurs étapes. Dites-nous où en est le vôtre, et ce qu’il vous faut ensuite.",
+      "todo": "TODO: confirm the services we offer",
+      "items": {
+        "plans": {
+          "title": "Plans",
+          "body": "La disposition des pièces et la taille du bâtiment, d’abord sur papier."
+        },
+        "walls": {
+          "title": "Fondations et murs",
+          "body": "La base, les poteaux et les murs en parpaings qui portent tout le reste."
+        },
+        "roof": {
+          "title": "Toit",
+          "body": "La charpente et la couverture qui protègent de la pluie."
+        },
+        "paint": {
+          "title": "Finitions",
+          "body": "Enduit, carrelage et peinture, à l’intérieur et à l’extérieur."
+        }
+      }
+    },
+    "projects": {
+      "title": "Nos projets",
+      "body": "Les photos des bâtiments terminés viendront ici, avec l’accord de chaque client.",
+      "todo": "TODO: project, place and year",
+      "photoAlt": {
+        "brickHouse": "Un bâtiment en briques terminé, avec un toit en métal",
+        "twoFloors": "Une maison en briques à deux niveaux en construction",
+        "smallBuilding": "Un petit bâtiment en briques avant l’enduit",
+        "modernHouse": "Une grande maison moderne avec des palmiers et une pelouse",
+        "upperFloor": "Des ouvriers au travail à l’étage d’un bâtiment"
+      }
+    },
+    "quote": {
+      "title": "Comment obtenir un prix",
+      "steps": {
+        "describe": {
+          "title": "Décrivez votre projet",
+          "body": "Dites-nous ce que vous voulez construire ou réparer, et où."
+        },
+        "talk": {
+          "title": "Parlons-en",
+          "body": "Envoyez vos plans ou vos photos sur WhatsApp si vous en avez. Nous demandons ce que nous devons savoir."
+        },
+        "price": {
+          "title": "Recevez votre prix",
+          "body": "Nous vous envoyons un prix. Vous décidez si vous voulez continuer."
+        }
+      }
+    },
+    "ask": {
+      "intro": "Bonjour Urikas Construction Company, je voudrais un prix.",
+      "title": "Préparez votre demande",
+      "body": "Commencez par votre projet. Les questions suivantes dépendent de vos réponses, et votre message WhatsApp s’écrit tout seul.",
+      "photoAlt": "Un plan de maison et de jardin dessiné à la main, sur une table en bois",
+      "fields": {
+        "work": {
+          "label": "Quel est votre projet ?",
+          "short": "Projet",
+          "options": {
+            "house": "Maison neuve",
+            "extension": "Agrandissement",
+            "repairs": "Réparations",
+            "other": "Autre chose"
+          }
+        },
+        "stage": {
+          "label": "Où en êtes-vous ?",
+          "short": "Avancement",
+          "options": {
+            "idea": "Juste une idée",
+            "land": "J’ai le terrain",
+            "started": "Les travaux ont commencé"
+          }
+        },
+        "landSize": {
+          "label": "Quelle est la taille du terrain ?",
+          "short": "Taille du terrain"
+        },
+        "built": {
+          "label": "Qu’est-ce qui est déjà construit ?",
+          "short": "Déjà construit",
+          "options": {
+            "foundation": "Fondations",
+            "walls": "Murs",
+            "slab": "Dalle en béton",
+            "roof": "Toit"
+          }
+        },
+        "houseType": {
+          "label": "Quel type de maison ?",
+          "short": "Type de maison",
+          "options": {
+            "bungalow": "Plain-pied (bungalow)",
+            "duplex": "Duplex",
+            "flats": "Immeuble d’appartements",
+            "unsure": "Je ne sais pas encore"
+          }
+        },
+        "flats": {
+          "label": "Combien d’appartements ?",
+          "short": "Nombre d’appartements",
+          "options": {
+            "two": "2",
+            "three": "3",
+            "four": "4",
+            "more": "Plus de 4"
+          }
+        },
+        "bedrooms": {
+          "label": "Combien de chambres ?",
+          "short": "Chambres",
+          "options": {
+            "two": "1 ou 2",
+            "three": "3",
+            "four": "4",
+            "more": "5 ou plus"
+          }
+        },
+        "add": {
+          "label": "Que voulez-vous ajouter ?",
+          "short": "À ajouter",
+          "options": {
+            "bedroom": "Chambre",
+            "kitchen": "Cuisine",
+            "bathroom": "Salle de bain",
+            "floor": "Un étage de plus",
+            "shop": "Magasin",
+            "garage": "Garage"
+          }
+        },
+        "roomCount": {
+          "label": "Combien de chambres voulez-vous ajouter ?",
+          "short": "Chambres à ajouter",
+          "options": {
+            "one": "1",
+            "two": "2",
+            "more": "3 ou plus"
+          }
+        },
+        "currentFloors": {
+          "label": "Combien d’étages a le bâtiment aujourd’hui ?",
+          "short": "Étages actuels",
+          "options": {
+            "ground": "Rez-de-chaussée seulement",
+            "one": "1 étage",
+            "more": "2 étages ou plus"
+          }
+        },
+        "currentRoof": {
+          "label": "Qu’y a-t-il au-dessus du bâtiment aujourd’hui ?",
+          "short": "Au-dessus aujourd’hui",
+          "options": {
+            "slab": "Dalle en béton",
+            "sheets": "Tôles",
+            "unsure": "Je ne sais pas"
+          }
+        },
+        "extensionSize": {
+          "label": "Quelle taille pour l’agrandissement ?",
+          "short": "Taille de l’agrandissement"
+        },
+        "repair": {
+          "label": "Que faut-il réparer ?",
+          "short": "À réparer",
+          "options": {
+            "roof": "Toit",
+            "walls": "Murs",
+            "floor": "Sol ou carrelage",
+            "plumbing": "Plomberie",
+            "electricity": "Électricité",
+            "doors": "Portes ou fenêtres",
+            "paint": "Peinture"
+          }
+        },
+        "roofProblem": {
+          "label": "Quel est le problème du toit ?",
+          "short": "Toit",
+          "options": {
+            "leak": "Il fuit",
+            "sheets": "Tôles abîmées",
+            "wood": "Bois abîmé",
+            "replace": "Je veux un nouveau toit"
+          }
+        },
+        "wallProblem": {
+          "label": "Quel est le problème des murs ?",
+          "short": "Murs",
+          "options": {
+            "cracks": "Fissures",
+            "damp": "Humidité",
+            "plaster": "L’enduit tombe",
+            "fallen": "Un mur est tombé"
+          }
+        },
+        "plumbingProblem": {
+          "label": "Quel est le problème de plomberie ?",
+          "short": "Plomberie",
+          "options": {
+            "leak": "Une fuite",
+            "blocked": "Un tuyau bouché",
+            "noWater": "Pas d’eau",
+            "newBathroom": "Je veux une nouvelle salle de bain"
+          }
+        },
+        "electricityProblem": {
+          "label": "Quel est le problème d’électricité ?",
+          "short": "Électricité",
+          "options": {
+            "noPower": "Pas de courant dans certaines pièces",
+            "sockets": "Prises ou lumières",
+            "rewire": "Toute l’installation est à refaire"
+          }
+        },
+        "paintArea": {
+          "label": "Où voulez-vous peindre ?",
+          "short": "Peinture",
+          "options": {
+            "inside": "Intérieur",
+            "outside": "Extérieur"
+          }
+        },
+        "urgency": {
+          "label": "Est-ce urgent ?",
+          "short": "Urgence",
+          "options": {
+            "now": "Très urgent",
+            "month": "Ce mois-ci",
+            "wait": "Cela peut attendre"
+          }
+        },
+        "description": {
+          "label": "Que voulez-vous construire ?",
+          "short": "Description",
+          "placeholder": "Par exemple, une clôture, un magasin ou un entrepôt"
+        },
+        "start": {
+          "label": "Quand voulez-vous commencer ?",
+          "short": "Début",
+          "options": {
+            "soon": "Dès que possible",
+            "months": "Dans les 3 prochains mois",
+            "year": "Cette année ou plus tard",
+            "unsure": "Je ne sais pas encore"
+          }
+        },
+        "place": {
+          "label": "Où est-ce ?",
+          "short": "Lieu",
+          "placeholder": "Ville et quartier"
+        },
+        "budget": {
+          "label": "Avez-vous un budget ?",
+          "short": "Budget"
+        },
+        "ready": {
+          "label": "Que pouvez-vous nous envoyer sur WhatsApp ?",
+          "short": "Je peux envoyer",
+          "options": {
+            "plan": "Un plan ou un croquis",
+            "photos": "Photos",
+            "measurements": "Des mesures"
+          }
+        }
+      }
+    },
+    "areas": {
+      "title": "Où nous construisons",
+      "body": "Nous sommes basés à Ibadan.",
+      "todo": "TODO: cities and areas we cover, office address"
+    },
+    "illustrationNote": "Toutes les photos de cette page sont des exemples. Elles ne montrent pas nos chantiers. Nos propres photos les remplaceront.",
+    "stages": {
+      "title": "Voyez une maison prendre forme",
+      "body": "Déplacez le curseur pour voir chaque étape. Les photos montrent des bâtiments différents.",
+      "slider": "Étape de construction",
+      "items": {
+        "walls": {
+          "title": "Murs",
+          "body": "Les murs montent, avec des poutres en béton au-dessus des portes et des fenêtres.",
+          "alt": "Des murs en briques avec des poutres en béton, sur un chantier"
+        },
+        "roof": {
+          "title": "Toit",
+          "body": "Une charpente en bois donne sa forme au toit avant la couverture.",
+          "alt": "Une maison en briques avec la charpente en bois de son toit"
+        },
+        "plaster": {
+          "title": "Enduit",
+          "body": "Le toit est couvert, et les murs reçoivent leur enduit.",
+          "alt": "Une maison au toit terminé et aux murs enduits, encore en chantier"
+        },
+        "finished": {
+          "title": "Terminé",
+          "body": "Portes, fenêtres et peinture. Puis le chantier est nettoyé.",
+          "alt": "Une maison grise avec un toit en métal vert"
+        }
+      }
+    },
+    "questions": {
+      "title": "Questions fréquentes",
+      "items": {
+        "price": {
+          "question": "Comment obtenir un prix ?",
+          "answer": "Répondez aux questions de cette page. Elles préparent un message WhatsApp que vous envoyez, et nous répondons avec ce que nous devons savoir."
+        },
+        "plan": {
+          "question": "Me faut-il d’abord un plan ?",
+          "answer": "Non. Si vous avez un plan, un croquis ou des photos, envoyez-les sur WhatsApp. Sinon, décrivez votre projet."
+        },
+        "repairs": {
+          "question": "Puis-je demander seulement des réparations ?",
+          "answer": "Oui. Choisissez « Réparations » dans les questions, puis dites-nous ce qu’il faut réparer."
+        },
+        "decide": {
+          "question": "Suis-je obligé d’accepter le prix ?",
+          "answer": "Non. Nous vous envoyons un prix, et vous décidez si vous voulez continuer."
+        }
+      }
+    }
+  },
+  "messageBuilder": {
+    "labels": {
+      "preview": "Votre message",
+      "send": "Envoyer sur WhatsApp",
+      "privacy": "Ce site ne garde pas vos réponses. WhatsApp s’ouvre avec le message, et c’est vous qui l’envoyez.",
+      "length": "Longueur",
+      "width": "Largeur",
+      "number": "Nombre",
+      "amount": "Montant maximum"
+    },
+    "units": {
+      "feet": "pieds",
+      "metres": "mètres",
+      "plots": "parcelle(s)",
+      "blocks": "bloc(s)"
+    }
+  }
+}

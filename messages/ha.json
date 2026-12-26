@@ -1,0 +1,1040 @@
+{
+  "sites": {
+    "group": {
+      "name": "Urikas Group",
+      "summary": "Rukunin kamfanonin iyali a Ibadan, Najeriya: noma, ƙanƙara, gidaje da gine-gine.",
+      "description": "Urikas Group na iyali ne a Ibadan, Najeriya: kayan gona sabo, ƙanƙara, gidajen haya ko na sayarwa, da aikin gini."
+    },
+    "farm": {
+      "name": "Urikas Farm",
+      "summary": "Barkono, tumatir, agade, kokwamba, kankana, masara da kaji, daga gonar iyali a Ibadan.",
+      "description": "Sayi barkono, tumatir, agade, kokwamba, kankana da masara daga gonar iyali a Ibadan. Yi oda ta WhatsApp."
+    },
+    "ice-haven": {
+      "name": "Urikas Ice-Haven",
+      "summary": "Bulon ƙanƙara da muke yi muke sayarwa ga gidaje da wuraren kasuwanci.",
+      "description": "Ƙanƙara don gida, biki da kasuwanci. Muna kawo ta da motarmu da safe ko da rana. Yi oda ta WhatsApp."
+    },
+    "real-estate": {
+      "name": "Urikas Real Estate",
+      "summary": "Gidajen haya da na sayarwa.",
+      "description": "Nemi gidan haya ko na saya a Ibadan. Faɗa mana abin da kake buƙata ta WhatsApp, ka duba gidan kafin ka yanke shawara."
+    },
+    "construction": {
+      "name": "Urikas Construction Company",
+      "summary": "Aikin gini ga abokan ciniki.",
+      "description": "Aikin gini a Ibadan: sabon gida, ƙari ko gyara. Bayyana aikinka ka tambayi farashi ta WhatsApp."
+    },
+    "admin": {
+      "name": "Urikas Admin",
+      "summary": "Manage products, orders and listings. Sign-in is not available yet.",
+      "description": "Manage products, orders and listings. Sign-in is not available yet."
+    }
+  },
+  "navigation": {
+    "language": "Harshe",
+    "skipToContent": "Je zuwa abun ciki",
+    "home": "{site}, shafin farko",
+    "menu": "Menu",
+    "sections": "A wannan shafi",
+    "businesses": "Shafukanmu",
+    "whatsapp": "WhatsApp"
+  },
+  "footer": {
+    "contact": "Tuntuɓe mu",
+    "location": "Ibadan, Najeriya",
+    "copyright": "© Urikas Group",
+    "credit": "Wanda ya yi shafin: <link>SJRAFOB</link>"
+  },
+  "notFound": {
+    "title": "Wannan shafi babu shi",
+    "body": "Wataƙila adireshin ba daidai ba ne, ko an canja wa shafin wuri.",
+    "action": "Je zuwa shafin farko"
+  },
+  "todo": {
+    "price": "TODO: price",
+    "unit": "TODO: unit",
+    "whatsapp": "TODO: WhatsApp number",
+    "availability": "TODO: availability"
+  },
+  "whatsapp": {
+    "action": "Rubuta mana ta WhatsApp"
+  },
+  "farm": {
+    "nav": {
+      "products": "Kaya",
+      "poultry": "Kaji",
+      "how-to-order": "Yi oda",
+      "restaurants": "Gidajen abinci",
+      "our-farm": "Gonarmu",
+      "market": "Kasuwanni",
+      "contact": "Tuntuɓe mu"
+    },
+    "hero": {
+      "title": "Barkono da agade sabo, kai tsaye daga gona",
+      "body": "Urikas Farm gonar iyali ce a Ibadan. Muna noma barkono, tumatir, agade, kokwamba, kankana da masara, kuma muna kiwon kaji.",
+      "shop": "Duba kayanmu",
+      "photoAlt": "Layukan ƙananan shukar barkono da bishiyoyin agade a bayansu, rana na faɗuwa",
+      "message": "Sannu Urikas Farm, ina son yin oda."
+    },
+    "products": {
+      "title": "Kayanmu",
+      "illustrationNote": "Wasu hotunan kaya misali ne. Za mu maye gurbinsu da namu hotunan.",
+      "price": "{price} kan {unit}",
+      "units": {
+        "kg": "kg",
+        "basket": "kwando",
+        "bag": "buhu",
+        "bunch": "dami",
+        "piece": "guda"
+      },
+      "status": {
+        "available": "Akwai",
+        "coming_soon": "Yana zuwa",
+        "out_of_stock": "Ya ƙare"
+      },
+      "items": {
+        "peppers": {
+          "name": "Barkono",
+          "description": "Barkono mai yaji don miya da romo.",
+          "photoAlt": "Barkono ja, ruwan lemu da rawaya"
+        },
+        "bell-peppers": {
+          "name": "Tattasai",
+          "description": "Ba yaji sosai, don miya da salati.",
+          "photoAlt": "Tattasai ja da rawaya"
+        },
+        "tomatoes": {
+          "name": "Tumatir",
+          "description": "Don miya da salati.",
+          "photoAlt": "Jan tumatir nunanne"
+        },
+        "corn": {
+          "name": "Masara",
+          "description": "Busasshe, a kan totuwa.",
+          "photoAlt": "Busasshiyar masara daga gona, a shimfiɗe a ƙasa"
+        },
+        "plantains": {
+          "name": "Agade",
+          "description": "Don soyawa, dafawa ko gasawa.",
+          "photoAlt": "Ɗanyen agade"
+        },
+        "cucumbers": {
+          "name": "Kokwamba",
+          "description": "Mai ƙamas, don salati da kayan ciye-ciye.",
+          "photoAlt": "Sabon kokwamba"
+        },
+        "watermelons": {
+          "name": "Kankana",
+          "description": "Mai zaƙi da ruwa, don a raba.",
+          "photoAlt": "Kankana da aka yanka biyu, cikinta ja"
+        }
+      },
+      "body": "Abin da muke sayarwa yana canjawa da lokaci. Rubuta mana don sanin abin da akwai.",
+      "ask": {
+        "title": "Me yake akwai a wannan mako?",
+        "body": "Tambaye mu kafin ka yi oda. Za mu faɗa maka abin da muke da shi.",
+        "action": "Tambaya ta WhatsApp",
+        "message": "Sannu Urikas Farm, me yake akwai a wannan mako?"
+      }
+    },
+    "restaurants": {
+      "title": "Kana girki don gidan abinci?",
+      "body": "Faɗa mana abin da kake buƙata da sau nawa. Za mu iya shirya babban oda mu riƙa kawowa akai-akai. Tambaye mu farashin gidajen abinci.",
+      "message": "Sannu Urikas Farm, ina da gidan abinci, ina son farashin oda ta akai-akai.",
+      "photoAlt": "Ƙananan shuke-shuke a dogayen layuka a gona"
+    },
+    "ourFarm": {
+      "title": "Gonarmu",
+      "body": "Muna noma a hekta 3 zuwa 4, a filaye daban-daban. Ɗaya daga cikinsu yana Ibadan.",
+      "photos": {
+        "rows": {
+          "caption": "Rufaffun layuka suna riƙe danshin ƙasa suna hana ciyawa.",
+          "alt": "Dogayen rufaffun layuka a gona, rana na faɗuwa"
+        },
+        "plantains": {
+          "caption": "Bishiyoyin agade suna girma tsakanin layuka.",
+          "alt": "Bishiyoyin agade a kan dogayen layukan shuka"
+        },
+        "irrigation": {
+          "caption": "Ban ruwa na ɗiga-ɗiga yana kai ruwa ga shuka.",
+          "alt": "Baƙin bututun ruwa tsakanin bishiyoyin agade"
+        },
+        "water": {
+          "caption": "Tankunanmu ne ke adana ruwa.",
+          "alt": "Baƙaƙen tankunan ruwa biyu a kan hasumiyar ƙarfe a gona"
+        }
+      }
+    },
+    "market": {
+      "title": "Kayan gonarmu a kasuwa",
+      "body": "’Yan kasuwa suna saya daga gonarmu suna sayar da kayanmu a waɗannan kasuwanni uku.",
+      "findOnMap": "Nemo a taswira",
+      "findOnMapOf": "Nemo {name} a Google Maps",
+      "items": {
+        "bodija": "Kasuwar Bodija",
+        "ogere": "Kasuwar Ogere",
+        "ojaOba": "Kasuwar Oja Oba, Ibadan"
+      },
+      "photoNote": "Hotunan Ogere da Oja Oba misali ne.",
+      "resell": {
+        "title": "Kana sayarwa a kasuwa?",
+        "body": "Saya daga gonarmu don ka sake sayarwa. Faɗa mana abin da kake buƙata, za mu aika maka farashinmu.",
+        "action": "Saya don sayarwa",
+        "message": "Sannu Urikas Farm, ina son sayen kayanku don sake sayarwa. Kasuwata: ... Kaya: ... Yawa (kg, kwando ko buhu): ..."
+      }
+    },
+    "poultry": {
+      "title": "Muna kuma kiwon kaji",
+      "body": "Kaji, talotalo da agwagi suna rayuwa a gona, kusa da shukarmu. Rubuta mana don tambaya game da su.",
+      "message": "Sannu Urikas Farm, ina da tambaya game da kajinku.",
+      "items": {
+        "chickens": {
+          "name": "Kaji",
+          "photoAlt": "Kaza mai ruwan ƙasa da mai ɗigo-ɗigo a cikin ciyawa"
+        },
+        "turkeys": {
+          "name": "Talotalo",
+          "photoAlt": "Baƙin talotalo yana cin hatsi a ƙasa"
+        },
+        "ducks": {
+          "name": "Agwagi",
+          "photoAlt": "Farare da baƙaƙen agwagi masu jan fuska"
+        }
+      }
+    },
+    "howToOrder": {
+      "title": "Yadda ake yin oda",
+      "steps": {
+        "choose": {
+          "title": "Zaɓi kayanka",
+          "body": "Yanke shawarar kayan da kake buƙata, da yawansu."
+        },
+        "message": {
+          "title": "Aiko mana saƙo",
+          "body": "Rubuta mana ta WhatsApp. Za mu tabbatar da abin da akwai, farashi da yadda za a biya."
+        },
+        "receive": {
+          "title": "Kawowa ko zuwa karɓa",
+          "body": "Muna kai kaya a Ibadan da Legas, ko ka zo ka karɓi odarka."
+        }
+      }
+    },
+    "locations": {
+      "title": "Inda muke noma",
+      "openMap": "Buɗe a Google Maps",
+      "openMapOf": "Buɗe {name} a Google Maps",
+      "items": {
+        "main": {
+          "name": "Babbar gonarmu",
+          "body": "Kayan lambunmu, agade da kajinmu suna nan.",
+          "photoAlt": "Ƙananan shuke-shuke a dogayen layuka a babbar gona"
+        },
+        "second": {
+          "name": "Gonarmu ta biyu",
+          "body": "Filayen masara da sauran shuka, ƙasa da kilomita 2 daga babbar gona.",
+          "photoAlt": "Babban koren fili a gona ta biyu, lokacin faɗuwar rana"
+        }
+      }
+    },
+    "questions": {
+      "title": "Tambayoyin da ake yawan yi",
+      "items": {
+        "available": {
+          "question": "Me zan iya saya yau?",
+          "answer": "Abin da muke sayarwa yana canjawa da lokaci. Rubuta mana ta WhatsApp, za mu faɗa maka abin da ya shirya."
+        },
+        "delivery": {
+          "question": "Kuna kai kaya?",
+          "answer": "I, a Ibadan da Legas. Za ka kuma iya zuwa ka karɓi odarka."
+        },
+        "markets": {
+          "question": "Zan iya samun kayanku a kasuwa?",
+          "answer": "I. ’Yan kasuwa suna sayar da su a Kasuwar Bodija, Kasuwar Ogere da Kasuwar Oja Oba a Ibadan."
+        },
+        "large": {
+          "question": "Zan iya yin babban oda?",
+          "answer": "I. Muna aiki da gidajen abinci da ’yan kasuwa masu saye don sayarwa. Faɗa mana abin da kake buƙata da sau nawa, za mu aika maka farashinmu."
+        },
+        "pay": {
+          "question": "Ta yaya zan biya?",
+          "answer": "Za mu faɗa maka yadda za ka biya ta WhatsApp, idan mun tabbatar da odarka."
+        }
+      }
+    }
+  },
+  "contact": {
+    "title": "Tuntuɓe mu",
+    "body": "Aiko mana saƙo ta WhatsApp. Lamba ɗaya ga duk Urikas Group.",
+    "message": "Sannu {site}, ina da tambaya."
+  },
+  "group": {
+    "businesses": "Kamfanoninmu",
+    "illustrationNote": "Hotunan ƙanƙara, gidaje da wuraren gini misali ne. Ba aikinmu suke nunawa ba.",
+    "nav": {
+      "needs": "Abin da kake buƙata",
+      "photos": "Hotuna",
+      "about": "Game da mu",
+      "contact": "Tuntuɓe mu"
+    },
+    "needs": {
+      "title": "Me kake buƙata yau?",
+      "items": {
+        "farm": "Sayi sabon abinci daga gona",
+        "ice-haven": "A kawo maka ƙanƙara",
+        "real-estate": "Nemi gidan haya ko na saya",
+        "construction": "Tambayi farashin aikin gini"
+      }
+    },
+    "about": {
+      "title": "Iyali ɗaya, kamfanoni huɗu",
+      "body": "Urikas Group na iyali ne a Ibadan. Muna noma, muna yin ƙanƙara, muna ba da haya da sayar da gidaje, kuma muna gina wa abokan cinikinmu.",
+      "contact": "Za ka iya samun duk kamfanonin huɗu a lambar WhatsApp ɗaya.",
+      "todo": "TODO: how the group started, and when",
+      "photoAlt": "Dogayen layukan shuka a Urikas Farm, rana na faɗuwa"
+    },
+    "photos": {
+      "title": "Duba gonakinmu",
+      "body": "An ɗauki waɗannan hotuna a gonakinmu.",
+      "previous": "Baya",
+      "next": "Ƙarin hotuna",
+      "pause": "Dakata",
+      "play": "Ci gaba",
+      "items": {
+        "rows": {
+          "caption": "Layukan shuka, a shirye don yini",
+          "alt": "Dogayen layukan shuka tsakanin bishiyoyin agade"
+        },
+        "chickens": {
+          "caption": "Kaji da ake kiwo a waje",
+          "alt": "Kaji a ƙasa a gona"
+        },
+        "sunset": {
+          "caption": "Gonar barkono lokacin faɗuwar rana",
+          "alt": "Babbar gonar barkono, rana na faɗuwa a bayanta"
+        },
+        "tanks": {
+          "caption": "Tankunan ruwa don shuka",
+          "alt": "Tankunan ruwa a saman gona"
+        },
+        "turkeys": {
+          "caption": "Talotalo",
+          "alt": "Talotalo suna yawo a gona"
+        },
+        "pipe": {
+          "caption": "Bututun da ke kai wa agade ruwa",
+          "alt": "Bututun ruwa tsakanin ƙananan bishiyoyin agade"
+        },
+        "ducks": {
+          "caption": "Agwagi",
+          "alt": "Agwagi a ƙasa a gona"
+        },
+        "secondFarm": {
+          "caption": "Gonarmu ta biyu",
+          "alt": "Filin shuka a gona ta biyu, da bishiyoyin kwakwar manja a baya"
+        }
+      }
+    },
+    "questions": {
+      "title": "Tambayoyin da ake yawan yi",
+      "items": {
+        "order": {
+          "question": "Ta yaya zan yi oda?",
+          "answer": "Aiko mana saƙo ta WhatsApp. Faɗa mana abin da kake buƙata, yawansa da inda kake. Za mu amsa da farashi da abin da akwai."
+        },
+        "markets": {
+          "question": "A ina zan sayi kayan gonarku?",
+          "answer": "’Yan kasuwa suna sayar da kayanmu a Kasuwar Bodija, Kasuwar Ogere da Kasuwar Oja Oba a Ibadan. Za ka kuma iya yin oda ta WhatsApp."
+        },
+        "visit": {
+          "question": "Zan iya ganin gida kafin na yanke shawara?",
+          "answer": "I. Zaɓi gida a shafin Urikas Real Estate ka shirya ziyara ta WhatsApp."
+        },
+        "price": {
+          "question": "Ta yaya zan sami farashin aikin gini?",
+          "answer": "Buɗe shafin Urikas Construction Company ka amsa ’yan tambayoyi. Zai shirya saƙon WhatsApp da za ka aika."
+        },
+        "where": {
+          "question": "Ina kuke?",
+          "answer": "Muna Ibadan, Najeriya. Shafin Urikas Farm yana nuna gonakinmu biyu a taswira."
+        }
+      }
+    }
+  },
+  "iceHaven": {
+    "nav": {
+      "ice-blocks": "Bulon ƙanƙara",
+      "delivery": "Kawowa",
+      "how-to-order": "Yi oda",
+      "businesses": "Kasuwanci",
+      "contact": "Tuntuɓe mu"
+    },
+    "hero": {
+      "title": "Ƙanƙara don gidanka ko kasuwancinka",
+      "body": "Muna yin bulon ƙanƙara mu kawo maka da motarmu, da safe ko da rana.",
+      "action": "Zaɓi lokacin kawowa",
+      "message": "Sannu Urikas Ice-Haven, ina son yin odar ƙanƙara.",
+      "photoAlt": "Babban bulon ƙanƙara"
+    },
+    "blocks": {
+      "title": "Bulon ƙanƙararmu",
+      "body": "Yi amfani da su don sanyaya abinci da abin sha a gida, wajen biki ko a shagonka. Faɗa mana abin da kake son sanyayawa, za mu taimaka maka zaɓar yawan bulo.",
+      "facts": {
+        "size": {
+          "label": "Girma da nauyi",
+          "todo": "TODO: block sizes"
+        },
+        "price": {
+          "label": "Farashi",
+          "todo": "TODO: price per block"
+        },
+        "availability": {
+          "label": "Ko akwai",
+          "todo": "TODO: availability"
+        }
+      }
+    },
+    "delivery": {
+      "title": "Ƙanƙara tana narkewa, don haka kai ke zaɓar lokaci",
+      "body": "Zaɓi lokacin da ya dace da kai. Za mu tabbatar da lokacin tare da kai ta WhatsApp.",
+      "slots": {
+        "morning": {
+          "title": "Safe",
+          "hours": "TODO: morning hours",
+          "action": "Nemi a kawo da safe",
+          "message": "Sannu Urikas Ice-Haven, ina son a kawo mini ƙanƙara da safe."
+        },
+        "afternoon": {
+          "title": "Rana",
+          "hours": "TODO: afternoon hours",
+          "action": "Nemi a kawo da rana",
+          "message": "Sannu Urikas Ice-Haven, ina son a kawo mini ƙanƙara da rana."
+        }
+      },
+      "areas": "Inda muke kaiwa:",
+      "areasTodo": "TODO: delivery areas and fees"
+    },
+    "howToOrder": {
+      "title": "Yadda ake yin oda",
+      "steps": {
+        "amount": {
+          "title": "Ƙirga bulonka",
+          "body": "Yanke shawarar yawan bulo da kake buƙata, da ranar."
+        },
+        "time": {
+          "title": "Zaɓi lokaci",
+          "body": "Zaɓi safe ko rana, lokacin da wani zai iya karɓar ƙanƙarar."
+        },
+        "message": {
+          "title": "Aiko mana saƙo",
+          "body": "Rubuta mana ta WhatsApp tare da adireshinka. Za mu tabbatar da farashi, lokaci da yadda za a biya."
+        }
+      }
+    },
+    "businesses": {
+      "title": "Kana buƙatar ƙanƙara don kasuwancinka?",
+      "body": "Faɗa mana yawan bulo da kake buƙata da sau nawa. Za mu faɗa maka abin da za mu iya kawowa da farashinsa.",
+      "message": "Sannu Urikas Ice-Haven, ina da kasuwanci, ina son farashin ƙanƙara.",
+      "photoAlt": "Kwalaben ruwa a cikin niƙaƙƙiyar ƙanƙara a rumfar kasuwa"
+    },
+    "place": {
+      "title": "Inda za ka same mu",
+      "body": "Aiko mana saƙo kafin ka zo, don ƙanƙararka ta kasance a shirye.",
+      "todo": "TODO: address and opening hours"
+    },
+    "illustrationNote": "Hotunan wannan shafi misali ne. Za mu maye gurbinsu da namu hotunan.",
+    "questions": {
+      "title": "Tambayoyin da ake yawan yi",
+      "items": {
+        "time": {
+          "question": "Yaushe kuke kawowa?",
+          "answer": "Da safe ko da rana. Kai ke zaɓa, mu kuma mu tabbatar da lokacin ta WhatsApp."
+        },
+        "amount": {
+          "question": "Bulo nawa nake buƙata?",
+          "answer": "Faɗa mana abin da kake son sanyayawa da tsawon lokaci. Za mu taimaka maka zaɓa."
+        },
+        "collect": {
+          "question": "Zan iya zuwa karɓar ƙanƙarata?",
+          "answer": "I. Aiko mana saƙo kafin ka zo, don ƙanƙararka ta kasance a shirye."
+        },
+        "regular": {
+          "question": "Kasuwancina zai iya yin oda akai-akai?",
+          "answer": "I, tambaye mu. Faɗa mana yawan bulo da kake buƙata da sau nawa. Za mu faɗa maka abin da za mu iya kawowa da farashinsa."
+        },
+        "pay": {
+          "question": "Ta yaya zan biya?",
+          "answer": "Za mu faɗa maka yadda za ka biya ta WhatsApp, idan mun tabbatar da odarka."
+        }
+      }
+    },
+    "ask": {
+      "title": "Shirya buƙatar ƙanƙararka",
+      "body": "Amsa abin da za ka iya. Saƙon WhatsApp naka zai rubuta kansa.",
+      "intro": "Sannu Urikas Ice-Haven, ina son yin odar ƙanƙara.",
+      "fields": {
+        "use": {
+          "label": "Me za ka yi da ƙanƙarar?",
+          "short": "Don",
+          "options": {
+            "home": "Gidana",
+            "party": "Biki",
+            "business": "Kasuwancina"
+          }
+        },
+        "often": {
+          "label": "Sau nawa kake buƙatarta?",
+          "short": "Sau nawa",
+          "options": {
+            "once": "Sau ɗaya kawai",
+            "week": "Kowane mako",
+            "day": "Kowace rana"
+          }
+        },
+        "blocks": {
+          "label": "Bulo nawa? Idan ba ka sani ba, bar shi babu komai, za mu taimaka maka.",
+          "short": "Bulo"
+        },
+        "keepCold": {
+          "label": "Me kake son sanyayawa?",
+          "short": "Abin sanyayawa",
+          "options": {
+            "drinks": "Abin sha",
+            "food": "Abinci",
+            "fish": "Kifi ko nama",
+            "other": "Wani abu"
+          }
+        },
+        "day": {
+          "label": "Wace rana kake buƙatarta?",
+          "short": "Rana",
+          "placeholder": "Misali, Asabar"
+        },
+        "time": {
+          "label": "Wane lokaci na rana?",
+          "short": "Lokaci",
+          "options": {
+            "morning": "Safe",
+            "afternoon": "Rana",
+            "any": "Kowane lokaci"
+          }
+        },
+        "receive": {
+          "label": "Ta yaya kake son samun ƙanƙararka?",
+          "short": "Yadda zan karɓa",
+          "options": {
+            "delivery": "A kawo mini",
+            "collect": "Zan zo na karɓa"
+          }
+        },
+        "place": {
+          "label": "Ina za mu kai?",
+          "short": "Wuri",
+          "placeholder": "Gari, unguwa da titi"
+        }
+      }
+    }
+  },
+  "examplePhoto": {
+    "label": "Hoton misali"
+  },
+  "realEstate": {
+    "nav": {
+      "to-rent": "Na haya",
+      "to-buy": "Na saya",
+      "visit": "Ziyara",
+      "contact": "Tuntuɓe mu"
+    },
+    "hero": {
+      "title": "Nemi gidan haya ko na saya",
+      "body": "Faɗa mana abin da kake nema a Ibadan, ka duba gidan kafin ka yanke shawara.",
+      "choices": {
+        "rent": "Haya",
+        "buy": "Saya"
+      }
+    },
+    "listings": {
+      "rent": {
+        "title": "Gidajen haya",
+        "body": "Kwatanta unguwa, yawan ɗakuna da farashin kowane gida.",
+        "example": "Misalin gidan haya",
+        "message": "Sannu Urikas Real Estate, ina neman gidan haya. Wanne zan iya zuwa dubawa?"
+      },
+      "sale": {
+        "title": "Gidajen sayarwa",
+        "body": "Ana cire gida daga wannan shafi da zarar an sayar da shi.",
+        "example": "Misalin gidan sayarwa",
+        "message": "Sannu Urikas Real Estate, ina neman gidan da zan saya. Wanne zan iya zuwa dubawa?"
+      },
+      "visit": "Shirya ziyara",
+      "empty": "Babu gida a yanzu. Aiko mana saƙo don sanin waɗanda ke zuwa.",
+      "facts": {
+        "area": {
+          "label": "Unguwa",
+          "todo": "TODO: area"
+        },
+        "bedrooms": {
+          "label": "Ɗakuna",
+          "todo": "TODO: number"
+        },
+        "price": {
+          "label": "Farashi",
+          "todo": "TODO: price"
+        }
+      },
+      "photoAlt": {
+        "smallHouse": "Ƙaramin gida mai rufin tayil da ƙofar gaba",
+        "street": "Titi tsakanin fararen gidaje",
+        "courtyardHouse": "Babban gida kewaye da fili, da bishiyoyin kwakwa",
+        "whiteHouse": "Farin gida mai ciyawa da bishiyoyin kwakwa"
+      },
+      "rooms": {
+        "outside": {
+          "label": "Waje"
+        },
+        "living": {
+          "label": "Falo",
+          "alt": "Misalin falo"
+        },
+        "kitchen": {
+          "label": "Kicin",
+          "alt": "Misalin kicin"
+        },
+        "bedroom": {
+          "label": "Ɗaki",
+          "alt": "Misalin ɗakin kwana"
+        }
+      }
+    },
+    "visit": {
+      "title": "Yadda ake shirya ziyara",
+      "steps": {
+        "choose": {
+          "title": "Zaɓi gida",
+          "body": "Duba gidajen haya ko na sayarwa, ka zaɓi waɗanda kake so."
+        },
+        "message": {
+          "title": "Aiko mana saƙo",
+          "body": "Rubuta mana ta WhatsApp. Za mu faɗa maka ko gidan yana nan, mu kuma yarda da rana."
+        },
+        "visit": {
+          "title": "Gani da idonka",
+          "body": "Ziyarci gidan ka yi tambayoyinka kafin ka yanke shawara."
+        }
+      }
+    },
+    "search": {
+      "title": "Faɗa mana abin da kake buƙata",
+      "body": "Amsa abin da za ka iya. Saƙon WhatsApp naka zai rubuta kansa.",
+      "intro": "Sannu Urikas Real Estate, ina neman gida.",
+      "offer": {
+        "label": "Haya ko saya",
+        "rent": "Na haya",
+        "buy": "Na saya"
+      },
+      "bedrooms": {
+        "label": "Ɗakuna",
+        "more": "4 ko fiye"
+      },
+      "area": {
+        "label": "Unguwa",
+        "placeholder": "Wane ɓangare na Ibadan?"
+      },
+      "rentBudget": "Kasafin kuɗin haya",
+      "buyBudget": "Kasafin kuɗin saya",
+      "perYear": "a shekara",
+      "perMonth": "a wata",
+      "questions": {
+        "label": "Ina son sani game da",
+        "water": "Ruwa",
+        "power": "Wutar lantarki",
+        "road": "Hanyar shiga",
+        "parking": "Wurin ajiye mota",
+        "papers": "Takardun gida"
+      }
+    },
+    "areas": {
+      "title": "Muna zaune a Ibadan",
+      "body": "Faɗa mana ɓangaren garin da kake so, za mu faɗa maka abin da muke da shi.",
+      "todo": "TODO: areas of the city we cover",
+      "caption": "Bodija, Ibadan",
+      "photoAlt": "Bodija, unguwa a Ibadan, daga sama"
+    },
+    "illustrationNote": "Hotunan gidaje da ɗakuna a wannan shafi misali ne. Ba gidajenmu ba ne, kuma ɗakunan ba daga gida ɗaya suke ba. Za mu maye gurbinsu da namu hotunan.",
+    "questions": {
+      "title": "Tambayoyin da ake yawan yi",
+      "items": {
+        "visit": {
+          "question": "Zan iya ziyarta kafin na yanke shawara?",
+          "answer": "I. Aiko mana saƙo ta WhatsApp, mu yarda da rana."
+        },
+        "available": {
+          "question": "Gidan yana nan har yanzu?",
+          "answer": "Tambaye mu ta WhatsApp kafin ka taho. Za mu faɗa maka ko har yanzu yana nan."
+        },
+        "ask": {
+          "question": "Me ya kamata na tambaya kafin ziyara?",
+          "answer": "Tambayi game da ruwa, wutar lantarki, hanya, wurin ajiye mota da takardun gida. Za ka iya ƙara waɗannan tambayoyi a saƙonka a wannan shafi."
+        },
+        "none": {
+          "question": "Idan babu gidan da ya dace da ni fa?",
+          "answer": "Faɗa mana yawan ɗakunan da kake buƙata, unguwar da kake so da kasafin kuɗinka. Za mu amsa maka ta WhatsApp."
+        }
+      }
+    }
+  },
+  "construction": {
+    "nav": {
+      "services": "Ayyuka",
+      "projects": "Gine-gine",
+      "quote": "Nemi farashi",
+      "contact": "Tuntuɓe mu"
+    },
+    "hero": {
+      "title": "Bari mu gina aikinka na gaba",
+      "body": "Urikas Construction Company tana gina wa abokan ciniki a Ibadan. Faɗa mana game da aikinka ka tambayi farashi.",
+      "action": "Yadda ake samun farashi",
+      "message": "Sannu Urikas Construction Company, ina son farashin aikin gini.",
+      "photoAlt": "Gidan kankare mai hawa biyu da ake ginawa"
+    },
+    "services": {
+      "title": "Daga zane zuwa fenti",
+      "body": "Gini yana bi ta matakai da yawa. Faɗa mana inda naka ya kai, da abin da kake buƙata gaba.",
+      "todo": "TODO: confirm the services we offer",
+      "items": {
+        "plans": {
+          "title": "Zane",
+          "body": "Tsarin ɗakuna da girman gini, a takarda tukuna."
+        },
+        "walls": {
+          "title": "Tushe da bango",
+          "body": "Tushe, ginshiƙai da bangon bulo da ke ɗauke da sauran."
+        },
+        "roof": {
+          "title": "Rufi",
+          "body": "Katakan rufi da kwanon da ke hana ruwan sama shiga."
+        },
+        "paint": {
+          "title": "Ƙarashen aiki",
+          "body": "Filasta, tayil da fenti, ciki da waje."
+        }
+      }
+    },
+    "projects": {
+      "title": "Gine-ginenmu",
+      "body": "Hotunan gine-ginen da muka gama za su zo nan, da izinin kowane abokin ciniki.",
+      "todo": "TODO: project, place and year",
+      "photoAlt": {
+        "brickHouse": "Ginin bulo da aka gama mai rufin kwano",
+        "twoFloors": "Gidan bulo mai hawa biyu da ake ginawa",
+        "smallBuilding": "Ƙaramin ginin bulo kafin filasta",
+        "modernHouse": "Babban gidan zamani mai bishiyoyin kwakwa da ciyawa",
+        "upperFloor": "Magina suna aiki a saman gini"
+      }
+    },
+    "quote": {
+      "title": "Yadda ake samun farashi",
+      "steps": {
+        "describe": {
+          "title": "Bayyana aikinka",
+          "body": "Faɗa mana abin da kake son ginawa ko gyarawa, da inda yake."
+        },
+        "talk": {
+          "title": "Mu tattauna",
+          "body": "Aiko zanenka ko hotunanka ta WhatsApp idan kana da su. Za mu tambayi abin da muke buƙatar sani."
+        },
+        "price": {
+          "title": "Karɓi farashinka",
+          "body": "Za mu aika maka farashi. Kai za ka yanke shawara ko za ka ci gaba."
+        }
+      }
+    },
+    "ask": {
+      "intro": "Sannu Urikas Construction Company, ina son farashi.",
+      "title": "Shirya buƙatarka",
+      "body": "Fara da aikinka. Tambayoyi na gaba sun dogara da amsoshinka, kuma saƙon WhatsApp naka zai rubuta kansa.",
+      "photoAlt": "Zanen gida da lambu da hannu, a kan teburin katako",
+      "fields": {
+        "work": {
+          "label": "Menene aikinka?",
+          "short": "Aiki",
+          "options": {
+            "house": "Sabon gida",
+            "extension": "Ƙari",
+            "repairs": "Gyara",
+            "other": "Wani abu"
+          }
+        },
+        "stage": {
+          "label": "Ina ka kai yanzu?",
+          "short": "Mataki",
+          "options": {
+            "idea": "Tunani ne kawai",
+            "land": "Ina da fili",
+            "started": "An fara aiki"
+          }
+        },
+        "landSize": {
+          "label": "Yaya girman filin yake?",
+          "short": "Girman fili"
+        },
+        "built": {
+          "label": "Me aka riga aka gina?",
+          "short": "An riga an gina",
+          "options": {
+            "foundation": "Tushe",
+            "walls": "Bango",
+            "slab": "Dekin kankare",
+            "roof": "Rufi"
+          }
+        },
+        "houseType": {
+          "label": "Wane irin gida?",
+          "short": "Irin gida",
+          "options": {
+            "bungalow": "Gidan ƙasa (bungalow)",
+            "duplex": "Duplex",
+            "flats": "Ginin falat-falat",
+            "unsure": "Ban sani ba tukuna"
+          }
+        },
+        "flats": {
+          "label": "Falat nawa?",
+          "short": "Yawan falat",
+          "options": {
+            "two": "2",
+            "three": "3",
+            "four": "4",
+            "more": "Fiye da 4"
+          }
+        },
+        "bedrooms": {
+          "label": "Ɗakuna nawa?",
+          "short": "Ɗakuna",
+          "options": {
+            "two": "1 ko 2",
+            "three": "3",
+            "four": "4",
+            "more": "5 ko fiye"
+          }
+        },
+        "add": {
+          "label": "Me kake son ƙarawa?",
+          "short": "Abin ƙarawa",
+          "options": {
+            "bedroom": "Ɗaki",
+            "kitchen": "Kicin",
+            "bathroom": "Banɗaki",
+            "floor": "Wani hawa",
+            "shop": "Shago",
+            "garage": "Garejin mota"
+          }
+        },
+        "roomCount": {
+          "label": "Ɗakuna nawa kake son ƙarawa?",
+          "short": "Ɗakunan ƙari",
+          "options": {
+            "one": "1",
+            "two": "2",
+            "more": "3 ko fiye"
+          }
+        },
+        "currentFloors": {
+          "label": "Hawa nawa ginin yake da shi yanzu?",
+          "short": "Hawan yanzu",
+          "options": {
+            "ground": "Ƙasa kawai",
+            "one": "Hawa 1 a sama",
+            "more": "Hawa 2 a sama ko fiye"
+          }
+        },
+        "currentRoof": {
+          "label": "Me yake saman ginin yanzu?",
+          "short": "Abin da ke sama",
+          "options": {
+            "slab": "Dekin kankare",
+            "sheets": "Kwanon rufi",
+            "unsure": "Ban sani ba"
+          }
+        },
+        "extensionSize": {
+          "label": "Yaya girman ƙarin zai kasance?",
+          "short": "Girman ƙari"
+        },
+        "repair": {
+          "label": "Me yake buƙatar gyara?",
+          "short": "Abin gyarawa",
+          "options": {
+            "roof": "Rufi",
+            "walls": "Bango",
+            "floor": "Ƙasa ko tayil",
+            "plumbing": "Aikin famfo",
+            "electricity": "Wutar lantarki",
+            "doors": "Ƙofofi ko tagogi",
+            "paint": "Fenti"
+          }
+        },
+        "roofProblem": {
+          "label": "Me ya sami rufin?",
+          "short": "Rufi",
+          "options": {
+            "leak": "Yana yoyo",
+            "sheets": "Kwanon rufi ya lalace",
+            "wood": "Katako ya lalace",
+            "replace": "Ina son sabon rufi"
+          }
+        },
+        "wallProblem": {
+          "label": "Me ya sami bangon?",
+          "short": "Bango",
+          "options": {
+            "cracks": "Tsagewa",
+            "damp": "Danshi",
+            "plaster": "Filasta tana faɗowa",
+            "fallen": "Wani bango ya faɗi"
+          }
+        },
+        "plumbingProblem": {
+          "label": "Me ya sami famfon?",
+          "short": "Aikin famfo",
+          "options": {
+            "leak": "Yoyon ruwa",
+            "blocked": "Bututu ya toshe",
+            "noWater": "Babu ruwa",
+            "newBathroom": "Ina son sabon banɗaki"
+          }
+        },
+        "electricityProblem": {
+          "label": "Me ya sami wutar lantarkin?",
+          "short": "Wutar lantarki",
+          "options": {
+            "noPower": "Babu wuta a wasu ɗakuna",
+            "sockets": "Soket ko fitilu",
+            "rewire": "Duk wayoyin suna buƙatar canji"
+          }
+        },
+        "paintArea": {
+          "label": "Ina kake son yin fenti?",
+          "short": "Fenti",
+          "options": {
+            "inside": "Ciki",
+            "outside": "Waje"
+          }
+        },
+        "urgency": {
+          "label": "Yaya gaggawar take?",
+          "short": "Gaggawa",
+          "options": {
+            "now": "Gaggawa sosai",
+            "month": "A wannan wata",
+            "wait": "Zai iya jira"
+          }
+        },
+        "description": {
+          "label": "Me kake son ginawa?",
+          "short": "Bayani",
+          "placeholder": "Misali, katanga, shago ko ma’ajiya"
+        },
+        "start": {
+          "label": "Yaushe kake son farawa?",
+          "short": "Farawa",
+          "options": {
+            "soon": "Da wuri-wuri",
+            "months": "Cikin watanni 3 masu zuwa",
+            "year": "Wannan shekara ko daga baya",
+            "unsure": "Ban sani ba tukuna"
+          }
+        },
+        "place": {
+          "label": "Ina yake?",
+          "short": "Wuri",
+          "placeholder": "Gari da unguwa"
+        },
+        "budget": {
+          "label": "Kana da kasafin kuɗi?",
+          "short": "Kasafin kuɗi"
+        },
+        "ready": {
+          "label": "Me za ka iya aiko mana ta WhatsApp?",
+          "short": "Zan iya aikawa",
+          "options": {
+            "plan": "Zane",
+            "photos": "Hotuna",
+            "measurements": "Ma’aunai"
+          }
+        }
+      }
+    },
+    "areas": {
+      "title": "Inda muke gini",
+      "body": "Muna zaune a Ibadan.",
+      "todo": "TODO: cities and areas we cover, office address"
+    },
+    "illustrationNote": "Duk hotunan wannan shafi misali ne. Ba wuraren gininmu ba ne. Za mu maye gurbinsu da namu hotunan.",
+    "stages": {
+      "title": "Ga yadda gida yake tashi",
+      "body": "Matsar da maɓallin don ganin kowane mataki. Hotunan suna nuna gine-gine daban-daban.",
+      "slider": "Matakin gini",
+      "items": {
+        "walls": {
+          "title": "Bango",
+          "body": "Bango yana tashi, da kankare a saman ƙofofi da tagogi.",
+          "alt": "Bangon bulo da kankare a wurin gini"
+        },
+        "roof": {
+          "title": "Rufi",
+          "body": "Katakai suna ba rufin siffarsa kafin a rufe shi.",
+          "alt": "Gidan bulo da katakan rufinsa"
+        },
+        "plaster": {
+          "title": "Filasta",
+          "body": "An rufe rufin, ana yi wa bango filasta.",
+          "alt": "Gida mai rufi da filasta, har yanzu ana aiki"
+        },
+        "finished": {
+          "title": "An gama",
+          "body": "Ƙofofi, tagogi da fenti. Sannan a share wurin aikin.",
+          "alt": "Gida mai launin toka da koren rufin kwano"
+        }
+      }
+    },
+    "questions": {
+      "title": "Tambayoyin da ake yawan yi",
+      "items": {
+        "price": {
+          "question": "Ta yaya zan sami farashi?",
+          "answer": "Amsa tambayoyin wannan shafi. Za su shirya saƙon WhatsApp da za ka aika, mu kuma mu tambayi abin da muke buƙatar sani."
+        },
+        "plan": {
+          "question": "Ina buƙatar zane tukuna?",
+          "answer": "A’a. Idan kana da zane ko hotuna, aiko su ta WhatsApp. In ba haka ba, bayyana aikinka."
+        },
+        "repairs": {
+          "question": "Zan iya neman gyara kawai?",
+          "answer": "I. Zaɓi “Gyara” a cikin tambayoyin, sannan ka faɗa mana abin da ke buƙatar aiki."
+        },
+        "decide": {
+          "question": "Dole ne na karɓi farashin?",
+          "answer": "A’a. Za mu aika maka farashi, kai kuma za ka yanke shawara ko za ka ci gaba."
+        }
+      }
+    }
+  },
+  "messageBuilder": {
+    "labels": {
+      "preview": "Saƙonka",
+      "send": "Aika ta WhatsApp",
+      "privacy": "Wannan shafi ba ya adana amsoshinka. WhatsApp zai buɗe da saƙon, kai kuma za ka aika da kanka.",
+      "length": "Tsawo",
+      "width": "Faɗi",
+      "number": "Adadi",
+      "amount": "Mafi yawan kuɗi"
+    },
+    "units": {
+      "feet": "ƙafa",
+      "metres": "mita",
+      "plots": "filoti",
+      "blocks": "bulo"
+    }
+  }
+}

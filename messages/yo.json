@@ -1,0 +1,1040 @@
+{
+  "sites": {
+    "group": {
+      "name": "Urikas Group",
+      "summary": "Ẹgbẹ́ ilé-iṣẹ́ ìdílé kan ní Ìbàdàn, Nàìjíríà: iṣẹ́ oko, yìnyín, ilé títà àti yíyá, àti ilé kíkọ́.",
+      "description": "Urikas Group jẹ́ ti ìdílé kan ní Ìbàdàn, Nàìjíríà: oúnjẹ tútù láti oko, yìnyín, ilé fún yíyá tàbí rírà, àti iṣẹ́ ilé kíkọ́."
+    },
+    "farm": {
+      "name": "Urikas Farm",
+      "summary": "Ata, tòmátì, ọ̀gẹ̀dẹ̀ àgbagbà, kùkúńbà, bàrà olómi, àgbàdo àti ẹyẹ ọ̀sìn, láti oko ìdílé kan ní Ìbàdàn.",
+      "description": "Ra ata, tòmátì, ọ̀gẹ̀dẹ̀ àgbagbà, kùkúńbà, bàrà olómi àti àgbàdo láti oko ìdílé kan ní Ìbàdàn. Béèrè lórí WhatsApp."
+    },
+    "ice-haven": {
+      "name": "Urikas Ice-Haven",
+      "summary": "Búlọ́ọ̀kù yìnyín tí a ń ṣe tí a sì ń tà fún ilé àti ilé-iṣẹ́.",
+      "description": "Yìnyín fún ilé, àríyá àti ilé-iṣẹ́. A ń fi ọkọ̀ wa gbé e wá ní àárọ̀ tàbí ní ọ̀sán. Béèrè lórí WhatsApp."
+    },
+    "real-estate": {
+      "name": "Urikas Real Estate",
+      "summary": "Ilé fún yíyá àti fún rírà.",
+      "description": "Wá ilé tí o máa yá tàbí rà ní Ìbàdàn. Sọ ohun tí o nílò fún wa lórí WhatsApp, kí o sì wo ilé náà kí o tó pinnu."
+    },
+    "construction": {
+      "name": "Urikas Construction Company",
+      "summary": "Iṣẹ́ ilé kíkọ́ fún àwọn oníbàárà.",
+      "description": "Iṣẹ́ ilé kíkọ́ ní Ìbàdàn: ilé tuntun, àfikún ilé tàbí àtúnṣe. Ṣàlàyé iṣẹ́ rẹ, kí o sì béèrè iye owó lórí WhatsApp."
+    },
+    "admin": {
+      "name": "Urikas Admin",
+      "summary": "Manage products, orders and listings. Sign-in is not available yet.",
+      "description": "Manage products, orders and listings. Sign-in is not available yet."
+    }
+  },
+  "navigation": {
+    "language": "Èdè",
+    "skipToContent": "Lọ sí àkóónú",
+    "home": "{site}, ojú-ìwé àkọ́kọ́",
+    "menu": "Àkójọ",
+    "sections": "Ní ojú-ìwé yìí",
+    "businesses": "Àwọn ìkànnì wa",
+    "whatsapp": "WhatsApp"
+  },
+  "footer": {
+    "contact": "Kàn sí wa",
+    "location": "Ìbàdàn, Nàìjíríà",
+    "copyright": "© Urikas Group",
+    "credit": "<link>SJRAFOB</link> ló ṣe ìkànnì yìí"
+  },
+  "notFound": {
+    "title": "Ojú-ìwé yìí kò sí",
+    "body": "Ó ṣeé ṣe kí àdírẹ́sì náà má tọ̀nà, tàbí kí a ti gbé ojú-ìwé náà lọ sí ibòmíràn.",
+    "action": "Lọ sí ojú-ìwé àkọ́kọ́"
+  },
+  "todo": {
+    "price": "TODO: price",
+    "unit": "TODO: unit",
+    "whatsapp": "TODO: WhatsApp number",
+    "availability": "TODO: availability"
+  },
+  "whatsapp": {
+    "action": "Kọ̀wé sí wa lórí WhatsApp"
+  },
+  "farm": {
+    "nav": {
+      "products": "Ọjà wa",
+      "poultry": "Ẹyẹ ọ̀sìn",
+      "how-to-order": "Béèrè ọjà",
+      "restaurants": "Ilé oúnjẹ",
+      "our-farm": "Oko wa",
+      "market": "Ọjà",
+      "contact": "Kàn sí wa"
+    },
+    "hero": {
+      "title": "Ata àti ọ̀gẹ̀dẹ̀ àgbagbà tútù, tààrà láti oko",
+      "body": "Urikas Farm jẹ́ oko ìdílé kan ní Ìbàdàn. A ń gbin ata, tòmátì, ọ̀gẹ̀dẹ̀ àgbagbà, kùkúńbà, bàrà olómi àti àgbàdo, a sì ń sin ẹyẹ.",
+      "shop": "Wo àwọn ọjà wa",
+      "photoAlt": "Ẹsẹ̀ ata kékeré pẹ̀lú igi ọ̀gẹ̀dẹ̀ lẹ́yìn wọn, bí oòrùn ṣe ń wọ̀",
+      "message": "Ẹ ǹlẹ́ Urikas Farm, mo fẹ́ béèrè ọjà."
+    },
+    "products": {
+      "title": "Àwọn ọjà wa",
+      "illustrationNote": "Àwọn àwòrán ọjà kan jẹ́ àpẹẹrẹ. A máa fi àwòrán tiwa rọ́pò wọn.",
+      "price": "{price} fún {unit}",
+      "units": {
+        "kg": "kg",
+        "basket": "apẹ̀rẹ̀",
+        "bag": "àpò",
+        "bunch": "ìdì",
+        "piece": "ẹyọ kan"
+      },
+      "status": {
+        "available": "Ó wà",
+        "coming_soon": "Ó ń bọ̀ láìpẹ́",
+        "out_of_stock": "Ó ti tán"
+      },
+      "items": {
+        "peppers": {
+          "name": "Ata",
+          "description": "Ata tó ta fún ọbẹ̀ àti ọbẹ̀ ata.",
+          "photoAlt": "Ata pupa, olómi ọsàn àti àwọ̀ ìyeyè"
+        },
+        "bell-peppers": {
+          "name": "Tàtàṣé",
+          "description": "Kò ta púpọ̀, ó dára fún ọbẹ̀ àti sàláàdì.",
+          "photoAlt": "Tàtàṣé pupa àti àwọ̀ ìyeyè"
+        },
+        "tomatoes": {
+          "name": "Tòmátì",
+          "description": "Fún ọbẹ̀ àti sàláàdì.",
+          "photoAlt": "Tòmátì pupa tó pọ́n"
+        },
+        "corn": {
+          "name": "Àgbàdo",
+          "description": "Gbígbẹ, lórí ṣùkù rẹ̀.",
+          "photoAlt": "Àgbàdo gbígbẹ láti oko, tí a tẹ́ sílẹ̀"
+        },
+        "plantains": {
+          "name": "Ọ̀gẹ̀dẹ̀ àgbagbà",
+          "description": "Fún dídín, sísè tàbí sísun.",
+          "photoAlt": "Ọ̀gẹ̀dẹ̀ àgbagbà tútù"
+        },
+        "cucumbers": {
+          "name": "Kùkúńbà",
+          "description": "Ó dára fún sàláàdì àti ìpanu.",
+          "photoAlt": "Kùkúńbà tútù"
+        },
+        "watermelons": {
+          "name": "Bàrà olómi",
+          "description": "Ó dùn, ó sì lómi, ẹ lè jọ pín in.",
+          "photoAlt": "Bàrà olómi tí a gé sí méjì, inú rẹ̀ pupa"
+        }
+      },
+      "body": "Ohun tí a ń tà máa ń yí padà pẹ̀lú àsìkò. Kọ̀wé sí wa láti mọ ohun tó wà.",
+      "ask": {
+        "title": "Kí ló wà ní ọ̀sẹ̀ yìí?",
+        "body": "Bi wá kí o tó béèrè ọjà. A máa sọ ohun tí a ní fún ọ.",
+        "action": "Béèrè lórí WhatsApp",
+        "message": "Ẹ ǹlẹ́ Urikas Farm, kí ló wà ní ọ̀sẹ̀ yìí?"
+      }
+    },
+    "restaurants": {
+      "title": "Ṣé o ń se oúnjẹ fún ilé oúnjẹ?",
+      "body": "Sọ ohun tí o nílò fún wa àti bí o ṣe ń fẹ́ ẹ sí. A lè pèsè ọjà púpọ̀, kí a sì máa gbé e wá déédéé. Béèrè iye owó fún ilé oúnjẹ lọ́wọ́ wa.",
+      "message": "Ẹ ǹlẹ́ Urikas Farm, mo ní ilé oúnjẹ, mo sì fẹ́ mọ iye owó fún ọjà tí màá máa rà déédéé.",
+      "photoAlt": "Ohun ọ̀gbìn kékeré lórí ẹsẹ̀ gígùn nínú oko"
+    },
+    "ourFarm": {
+      "title": "Oko wa",
+      "body": "A ń dáko lórí hẹ́kítà 3 sí 4, ní orí ilẹ̀ oríṣiríṣi. Ọ̀kan nínú wọn wà ní Ìbàdàn.",
+      "photos": {
+        "rows": {
+          "caption": "Bíbo ẹsẹ̀ oko ń jẹ́ kí ilẹ̀ tutù, kì í sì í jẹ́ kí èpò pọ̀.",
+          "alt": "Ẹsẹ̀ oko gígùn tí a bò, pẹ̀lú oòrùn tó ń wọ̀"
+        },
+        "plantains": {
+          "caption": "Igi ọ̀gẹ̀dẹ̀ ń hù láàárín àwọn ẹsẹ̀ oko.",
+          "alt": "Igi ọ̀gẹ̀dẹ̀ lókè àwọn ẹsẹ̀ oko gígùn"
+        },
+        "irrigation": {
+          "caption": "Ọ̀pá omi tó ń kán díẹ̀díẹ̀ ń gbé omi dé ọ̀dọ̀ ohun ọ̀gbìn.",
+          "alt": "Ọ̀pá omi dúdú láàárín igi ọ̀gẹ̀dẹ̀"
+        },
+        "water": {
+          "caption": "Àwọn táǹkì wa ló ń tọ́jú omi.",
+          "alt": "Táǹkì omi dúdú méjì lórí òpó irin nínú oko"
+        }
+      }
+    },
+    "market": {
+      "title": "Ohun oko wa ní ọjà",
+      "body": "Àwọn oníṣòwò ń rà láti oko wa, wọ́n sì ń ta ohun oko wa ní ọjà mẹ́ta wọ̀nyí.",
+      "findOnMap": "Wá a lórí máàpù",
+      "findOnMapOf": "Wá {name} lórí Google Maps",
+      "items": {
+        "bodija": "Ọjà Bódìjà",
+        "ogere": "Ọjà Ògèrè",
+        "ojaOba": "Ọjà Ọba, Ìbàdàn"
+      },
+      "photoNote": "Àwòrán Ògèrè àti Ọjà Ọba jẹ́ àpẹẹrẹ.",
+      "resell": {
+        "title": "Ṣé o ń tajà ní ọjà?",
+        "body": "Ra ọjà láti oko wa kí o sì tún un tà. Sọ ohun tí o nílò, a máa fi iye owó wa ránṣẹ́.",
+        "action": "Rà láti tún tà",
+        "message": "Ẹ ǹlẹ́ Urikas Farm, mo fẹ́ ra ọjà yín láti tún tà. Ọjà mi: ... Ohun tí mo fẹ́: ... Iye (kg, apẹ̀rẹ̀ tàbí àpò): ..."
+      }
+    },
+    "poultry": {
+      "title": "A tún ń sin ẹyẹ",
+      "body": "Adìyẹ, tòlótòló àti pẹ́pẹ́yẹ ń gbé nínú oko, lẹ́gbẹ̀ẹ́ ohun ọ̀gbìn wa. Kọ̀wé sí wa láti béèrè nípa wọn.",
+      "message": "Ẹ ǹlẹ́ Urikas Farm, mo ní ìbéèrè nípa àwọn ẹyẹ ọ̀sìn yín.",
+      "items": {
+        "chickens": {
+          "name": "Adìyẹ",
+          "photoAlt": "Adìyẹ aláwọ̀ ilẹ̀ kan àti aládìírẹ kan nínú koríko"
+        },
+        "turkeys": {
+          "name": "Tòlótòló",
+          "photoAlt": "Tòlótòló dúdú tó ń jẹ ọkà nílẹ̀"
+        },
+        "ducks": {
+          "name": "Pẹ́pẹ́yẹ",
+          "photoAlt": "Pẹ́pẹ́yẹ funfun àti dúdú tí ojú wọn pupa"
+        }
+      }
+    },
+    "howToOrder": {
+      "title": "Bí a ṣe ń béèrè ọjà",
+      "steps": {
+        "choose": {
+          "title": "Yan ọjà rẹ",
+          "body": "Pinnu ọjà tí o nílò, àti iye tí o fẹ́."
+        },
+        "message": {
+          "title": "Fi ọ̀rọ̀ ránṣẹ́ sí wa",
+          "body": "Kọ̀wé sí wa lórí WhatsApp. A máa fìdí ohun tó wà múlẹ̀, iye owó àti bí o ṣe máa sanwó."
+        },
+        "receive": {
+          "title": "Kí a gbé e wá tàbí kí o wá gbà á",
+          "body": "A ń gbé ọjà lọ sí Ìbàdàn àti Èkó, tàbí kí o wá gba ọjà rẹ."
+        }
+      }
+    },
+    "locations": {
+      "title": "Ibi tí a ti ń dáko",
+      "openMap": "Ṣí i nínú Google Maps",
+      "openMapOf": "Ṣí {name} nínú Google Maps",
+      "items": {
+        "main": {
+          "name": "Oko wa àgbà",
+          "body": "Ibí ni ewébẹ̀, ọ̀gẹ̀dẹ̀ àti ẹyẹ ọ̀sìn wa wà.",
+          "photoAlt": "Ohun ọ̀gbìn kékeré lórí ẹsẹ̀ gígùn nínú oko àgbà"
+        },
+        "second": {
+          "name": "Oko wa kejì",
+          "body": "Pápá àgbàdo àti ohun ọ̀gbìn mìíràn, kò tó kìlómítà 2 sí oko àgbà.",
+          "photoAlt": "Pápá tútù gbọ̀ọ̀rọ̀ nínú oko kejì, nígbà tí oòrùn ń wọ̀"
+        }
+      }
+    },
+    "questions": {
+      "title": "Ìbéèrè tí a sábà ń gbà",
+      "items": {
+        "available": {
+          "question": "Kí ni mo lè rà lónìí?",
+          "answer": "Ohun tí a ń tà máa ń yí padà pẹ̀lú àsìkò. Kọ̀wé sí wa lórí WhatsApp, a máa sọ ohun tó wà fún ọ."
+        },
+        "delivery": {
+          "question": "Ṣé ẹ máa ń gbé ọjà wá?",
+          "answer": "Bẹ́ẹ̀ ni, ní Ìbàdàn àti Èkó. O tún lè wá gba ọjà rẹ."
+        },
+        "markets": {
+          "question": "Ṣé mo lè rí ohun oko yín ní ọjà?",
+          "answer": "Bẹ́ẹ̀ ni. Àwọn oníṣòwò ń tà á ní Ọjà Bódìjà, Ọjà Ògèrè àti Ọjà Ọba ní Ìbàdàn."
+        },
+        "large": {
+          "question": "Ṣé mo lè béèrè ọjà púpọ̀?",
+          "answer": "Bẹ́ẹ̀ ni. A ń bá ilé oúnjẹ ṣiṣẹ́, àti àwọn oníṣòwò tó ń rà láti tún tà. Sọ ohun tí o nílò àti bí o ṣe ń fẹ́ ẹ sí, a máa fi iye owó wa ránṣẹ́."
+        },
+        "pay": {
+          "question": "Báwo ni mo ṣe máa sanwó?",
+          "answer": "A máa sọ bí o ṣe máa sanwó fún ọ lórí WhatsApp, nígbà tí a bá fìdí ohun tí o béèrè múlẹ̀."
+        }
+      }
+    }
+  },
+  "contact": {
+    "title": "Kàn sí wa",
+    "body": "Fi ọ̀rọ̀ ránṣẹ́ sí wa lórí WhatsApp. Nọ́ńbà kan ṣoṣo ni fún gbogbo Urikas Group.",
+    "message": "Ẹ ǹlẹ́ {site}, mo ní ìbéèrè kan."
+  },
+  "group": {
+    "businesses": "Àwọn ilé-iṣẹ́ wa",
+    "illustrationNote": "Àwòrán yìnyín, ilé àti ibi iṣẹ́ ilé jẹ́ àpẹẹrẹ. Wọn kì í ṣe iṣẹ́ tiwa.",
+    "nav": {
+      "needs": "Ohun tí o nílò",
+      "photos": "Àwòrán",
+      "about": "Nípa wa",
+      "contact": "Kàn sí wa"
+    },
+    "needs": {
+      "title": "Kí ni o nílò lónìí?",
+      "items": {
+        "farm": "Ra oúnjẹ tútù láti oko",
+        "ice-haven": "Jẹ́ kí a gbé yìnyín wá fún ọ",
+        "real-estate": "Wá ilé tí o máa yá tàbí rà",
+        "construction": "Béèrè iye owó iṣẹ́ ilé kíkọ́"
+      }
+    },
+    "about": {
+      "title": "Ìdílé kan, ilé-iṣẹ́ mẹ́rin",
+      "body": "Urikas Group jẹ́ ti ìdílé kan ní Ìbàdàn. A ń dáko, a ń ṣe yìnyín, a ń fi ilé yáni, a ń ta ilé, a sì ń kọ́ ilé fún àwọn oníbàárà wa.",
+      "contact": "O lè bá ilé-iṣẹ́ mẹ́rẹ̀ẹ̀rin sọ̀rọ̀ lórí nọ́ńbà WhatsApp kan náà.",
+      "todo": "TODO: how the group started, and when",
+      "photoAlt": "Ẹsẹ̀ oko gígùn ní Urikas Farm, bí oòrùn ṣe ń wọ̀"
+    },
+    "photos": {
+      "title": "Wo àwọn oko wa",
+      "body": "Inú oko tiwa gan-an ni a ti ya àwọn àwòrán yìí.",
+      "previous": "Padà",
+      "next": "Àwòrán sí i",
+      "pause": "Dúró",
+      "play": "Tẹ̀síwájú",
+      "items": {
+        "rows": {
+          "caption": "Ẹsẹ̀ oko tí a gbìn, ó ti ṣetán",
+          "alt": "Ẹsẹ̀ oko gígùn láàárín igi ọ̀gẹ̀dẹ̀"
+        },
+        "chickens": {
+          "caption": "Adìyẹ tí a ń sìn ní ìta gbangba",
+          "alt": "Adìyẹ nílẹ̀ nínú oko"
+        },
+        "sunset": {
+          "caption": "Oko ata nígbà tí oòrùn ń wọ̀",
+          "alt": "Oko ata gbọ̀ọ̀rọ̀ pẹ̀lú oòrùn tó ń wọ̀ lẹ́yìn rẹ̀"
+        },
+        "tanks": {
+          "caption": "Táǹkì omi fún ohun ọ̀gbìn",
+          "alt": "Táǹkì omi tó ga lókè oko"
+        },
+        "turkeys": {
+          "caption": "Tòlótòló",
+          "alt": "Tòlótòló tó ń rìn nínú oko"
+        },
+        "pipe": {
+          "caption": "Ọ̀pá tó ń gbé omi dé ibi ọ̀gẹ̀dẹ̀",
+          "alt": "Ọ̀pá omi láàárín igi ọ̀gẹ̀dẹ̀ kékeré"
+        },
+        "ducks": {
+          "caption": "Pẹ́pẹ́yẹ",
+          "alt": "Pẹ́pẹ́yẹ nílẹ̀ nínú oko"
+        },
+        "secondFarm": {
+          "caption": "Oko wa kejì",
+          "alt": "Oko tí a gbìn ní oko kejì, pẹ̀lú igi ọ̀pẹ lẹ́yìn"
+        }
+      }
+    },
+    "questions": {
+      "title": "Ìbéèrè tí a sábà ń gbà",
+      "items": {
+        "order": {
+          "question": "Báwo ni mo ṣe máa béèrè ọjà?",
+          "answer": "Fi ọ̀rọ̀ ránṣẹ́ sí wa lórí WhatsApp. Sọ ohun tí o nílò, iye tí o fẹ́ àti ibi tí o wà. A máa dáhùn pẹ̀lú iye owó àti ohun tó wà."
+        },
+        "markets": {
+          "question": "Níbo ni mo ti lè ra ohun oko yín?",
+          "answer": "Àwọn oníṣòwò ń ta ohun oko wa ní Ọjà Bódìjà, Ọjà Ògèrè àti Ọjà Ọba ní Ìbàdàn. O tún lè béèrè lọ́wọ́ wa lórí WhatsApp."
+        },
+        "visit": {
+          "question": "Ṣé mo lè wo ilé kí n tó pinnu?",
+          "answer": "Bẹ́ẹ̀ ni. Yan ilé kan ní ojú-ìwé Urikas Real Estate, kí o sì ṣètò láti wá wò ó lórí WhatsApp."
+        },
+        "price": {
+          "question": "Báwo ni mo ṣe máa mọ iye owó iṣẹ́ ilé kíkọ́?",
+          "answer": "Ṣí ojú-ìwé Urikas Construction Company kí o sì dáhùn ìbéèrè díẹ̀. Ó máa kọ ọ̀rọ̀ WhatsApp tí o máa fi ránṣẹ́."
+        },
+        "where": {
+          "question": "Níbo ni ẹ wà?",
+          "answer": "A wà ní Ìbàdàn, Nàìjíríà. Ojú-ìwé Urikas Farm fi oko wa méjèèjì hàn lórí máàpù."
+        }
+      }
+    }
+  },
+  "iceHaven": {
+    "nav": {
+      "ice-blocks": "Búlọ́ọ̀kù yìnyín",
+      "delivery": "Gbígbé wá",
+      "how-to-order": "Béèrè ọjà",
+      "businesses": "Ilé-iṣẹ́",
+      "contact": "Kàn sí wa"
+    },
+    "hero": {
+      "title": "Yìnyín fún ilé tàbí ilé-iṣẹ́ rẹ",
+      "body": "A ń ṣe búlọ́ọ̀kù yìnyín, a sì ń fi ọkọ̀ wa gbé e wá fún ọ, ní àárọ̀ tàbí ní ọ̀sán.",
+      "action": "Yan àkókò tí a máa gbé e wá",
+      "message": "Ẹ ǹlẹ́ Urikas Ice-Haven, mo fẹ́ béèrè búlọ́ọ̀kù yìnyín.",
+      "photoAlt": "Búlọ́ọ̀kù yìnyín ńlá kan"
+    },
+    "blocks": {
+      "title": "Búlọ́ọ̀kù yìnyín wa",
+      "body": "Lò ó láti jẹ́ kí oúnjẹ àti ohun mímu tutù nílé, níbi àríyá tàbí ní ṣọ́ọ̀bù rẹ. Sọ ohun tí o fẹ́ kó tutù, a máa ràn ọ́ lọ́wọ́ láti yan iye búlọ́ọ̀kù.",
+      "facts": {
+        "size": {
+          "label": "Ìwọ̀n àti ìwúwo",
+          "todo": "TODO: block sizes"
+        },
+        "price": {
+          "label": "Iye owó",
+          "todo": "TODO: price per block"
+        },
+        "availability": {
+          "label": "Bóyá ó wà",
+          "todo": "TODO: availability"
+        }
+      }
+    },
+    "delivery": {
+      "title": "Yìnyín máa ń yọ́, nítorí náà ìwọ ló máa yan àkókò",
+      "body": "Yan àkókò tó rọrùn fún ọ. A máa fìdí àkókò náà múlẹ̀ pẹ̀lú rẹ lórí WhatsApp.",
+      "slots": {
+        "morning": {
+          "title": "Àárọ̀",
+          "hours": "TODO: morning hours",
+          "action": "Béèrè kí a gbé e wá ní àárọ̀",
+          "message": "Ẹ ǹlẹ́ Urikas Ice-Haven, mo fẹ́ kí ẹ gbé búlọ́ọ̀kù yìnyín wá ní àárọ̀."
+        },
+        "afternoon": {
+          "title": "Ọ̀sán",
+          "hours": "TODO: afternoon hours",
+          "action": "Béèrè kí a gbé e wá ní ọ̀sán",
+          "message": "Ẹ ǹlẹ́ Urikas Ice-Haven, mo fẹ́ kí ẹ gbé búlọ́ọ̀kù yìnyín wá ní ọ̀sán."
+        }
+      },
+      "areas": "Ibi tí a ń gbé e lọ:",
+      "areasTodo": "TODO: delivery areas and fees"
+    },
+    "howToOrder": {
+      "title": "Bí a ṣe ń béèrè ọjà",
+      "steps": {
+        "amount": {
+          "title": "Ka iye búlọ́ọ̀kù rẹ",
+          "body": "Pinnu iye búlọ́ọ̀kù yìnyín tí o nílò, àti ọjọ́ tí o fẹ́ ẹ."
+        },
+        "time": {
+          "title": "Yan àkókò",
+          "body": "Yan àárọ̀ tàbí ọ̀sán, nígbà tí ẹnìkan lè gba yìnyín náà."
+        },
+        "message": {
+          "title": "Fi ọ̀rọ̀ ránṣẹ́ sí wa",
+          "body": "Kọ̀wé sí wa lórí WhatsApp pẹ̀lú àdírẹ́sì rẹ. A máa fìdí iye owó, àkókò àti bí o ṣe máa sanwó múlẹ̀."
+        }
+      }
+    },
+    "businesses": {
+      "title": "Ṣé o nílò yìnyín fún ilé-iṣẹ́ rẹ?",
+      "body": "Sọ iye búlọ́ọ̀kù tí o nílò àti bí o ṣe ń fẹ́ ẹ sí. A máa sọ ohun tí a lè gbé wá àti iye owó rẹ̀.",
+      "message": "Ẹ ǹlẹ́ Urikas Ice-Haven, mo ní ilé-iṣẹ́, mo sì fẹ́ mọ iye owó búlọ́ọ̀kù yìnyín.",
+      "photoAlt": "Ìgò omi nínú yìnyín fífọ́ ní ibi ìtajà kan"
+    },
+    "place": {
+      "title": "Ibi tí o ti lè rí wa",
+      "body": "Fi ọ̀rọ̀ ránṣẹ́ kí o tó wá, kí yìnyín rẹ lè ti wà ní sẹpẹ́.",
+      "todo": "TODO: address and opening hours"
+    },
+    "illustrationNote": "Àwọn àwòrán ojú-ìwé yìí jẹ́ àpẹẹrẹ. A máa fi àwòrán tiwa rọ́pò wọn.",
+    "questions": {
+      "title": "Ìbéèrè tí a sábà ń gbà",
+      "items": {
+        "time": {
+          "question": "Ìgbà wo ni ẹ máa ń gbé e wá?",
+          "answer": "Ní àárọ̀ tàbí ní ọ̀sán. Ìwọ ló máa yàn, a sì máa fìdí àkókò náà múlẹ̀ lórí WhatsApp."
+        },
+        "amount": {
+          "question": "Búlọ́ọ̀kù mélòó ni mo nílò?",
+          "answer": "Sọ ohun tí o fẹ́ kó tutù àti bí yóò ṣe pẹ́ tó. A máa ràn ọ́ lọ́wọ́ láti yàn."
+        },
+        "collect": {
+          "question": "Ṣé mo lè wá gba yìnyín mi?",
+          "answer": "Bẹ́ẹ̀ ni. Fi ọ̀rọ̀ ránṣẹ́ kí o tó wá, kí yìnyín rẹ lè ti wà ní sẹpẹ́."
+        },
+        "regular": {
+          "question": "Ṣé ilé-iṣẹ́ mi lè máa béèrè déédéé?",
+          "answer": "Bẹ́ẹ̀ ni, bi wá. Sọ iye búlọ́ọ̀kù tí o nílò àti bí o ṣe ń fẹ́ ẹ sí. A máa sọ ohun tí a lè gbé wá àti iye owó rẹ̀."
+        },
+        "pay": {
+          "question": "Báwo ni mo ṣe máa sanwó?",
+          "answer": "A máa sọ bí o ṣe máa sanwó fún ọ lórí WhatsApp, nígbà tí a bá fìdí ohun tí o béèrè múlẹ̀."
+        }
+      }
+    },
+    "ask": {
+      "title": "Múra ìbéèrè yìnyín rẹ sílẹ̀",
+      "body": "Dáhùn èyí tí o bá lè dáhùn. Ọ̀rọ̀ WhatsApp rẹ máa kọ ara rẹ̀.",
+      "intro": "Ẹ ǹlẹ́ Urikas Ice-Haven, mo fẹ́ béèrè búlọ́ọ̀kù yìnyín.",
+      "fields": {
+        "use": {
+          "label": "Kí ni o fẹ́ fi yìnyín náà ṣe?",
+          "short": "Fún",
+          "options": {
+            "home": "Ilé mi",
+            "party": "Àríyá",
+            "business": "Ilé-iṣẹ́ mi"
+          }
+        },
+        "often": {
+          "label": "Báwo ni o ṣe ń nílò rẹ̀ sí?",
+          "short": "Iye ìgbà",
+          "options": {
+            "once": "Ẹ̀ẹ̀kan péré",
+            "week": "Lọ́sọ̀ọ̀sẹ̀",
+            "day": "Lójoojúmọ́"
+          }
+        },
+        "blocks": {
+          "label": "Búlọ́ọ̀kù mélòó? Tí o kò bá mọ̀, fi í sílẹ̀ lófìfo, a máa ràn ọ́ lọ́wọ́.",
+          "short": "Búlọ́ọ̀kù"
+        },
+        "keepCold": {
+          "label": "Kí ni o fẹ́ kó tutù?",
+          "short": "Ohun tó máa tutù",
+          "options": {
+            "drinks": "Ohun mímu",
+            "food": "Oúnjẹ",
+            "fish": "Ẹja tàbí ẹran",
+            "other": "Nǹkan mìíràn"
+          }
+        },
+        "day": {
+          "label": "Ọjọ́ wo ni o nílò rẹ̀?",
+          "short": "Ọjọ́",
+          "placeholder": "Fún àpẹẹrẹ, Sátidé"
+        },
+        "time": {
+          "label": "Àkókò wo nínú ọjọ́ náà?",
+          "short": "Àkókò",
+          "options": {
+            "morning": "Àárọ̀",
+            "afternoon": "Ọ̀sán",
+            "any": "Ìgbàkígbà"
+          }
+        },
+        "receive": {
+          "label": "Báwo ni o ṣe fẹ́ gba yìnyín rẹ?",
+          "short": "Bí màá ṣe gbà á",
+          "options": {
+            "delivery": "Ẹ gbé e wá fún mi",
+            "collect": "Màá wá gbà á"
+          }
+        },
+        "place": {
+          "label": "Níbo ni kí a gbé e wá?",
+          "short": "Ibi",
+          "placeholder": "Ìlú, àdúgbò àti òpópónà"
+        }
+      }
+    }
+  },
+  "examplePhoto": {
+    "label": "Àwòrán àpẹẹrẹ"
+  },
+  "realEstate": {
+    "nav": {
+      "to-rent": "Fún yíyá",
+      "to-buy": "Fún rírà",
+      "visit": "Wá wò ó",
+      "contact": "Kàn sí wa"
+    },
+    "hero": {
+      "title": "Wá ilé tí o máa yá tàbí rà",
+      "body": "Sọ ohun tí o ń wá ní Ìbàdàn fún wa, kí o sì wo ilé náà kí o tó pinnu.",
+      "choices": {
+        "rent": "Yá ilé",
+        "buy": "Ra ilé"
+      }
+    },
+    "listings": {
+      "rent": {
+        "title": "Ilé fún yíyá",
+        "body": "Fi àdúgbò, iye yàrá àti iye owó ilé kọ̀ọ̀kan wé ara wọn.",
+        "example": "Àpẹẹrẹ ilé fún yíyá",
+        "message": "Ẹ ǹlẹ́ Urikas Real Estate, mo ń wá ilé tí màá yá. Èwo ni mo lè wá wò?"
+      },
+      "sale": {
+        "title": "Ilé fún rírà",
+        "body": "A máa yọ ilé kúrò ní ojú-ìwé yìí gbàrà tí a bá ti tà á.",
+        "example": "Àpẹẹrẹ ilé fún títà",
+        "message": "Ẹ ǹlẹ́ Urikas Real Estate, mo ń wá ilé tí màá rà. Èwo ni mo lè wá wò?"
+      },
+      "visit": "Ṣètò láti wá wò ó",
+      "empty": "Kò sí ilé kankan nísinsìnyí. Fi ọ̀rọ̀ ránṣẹ́ sí wa láti mọ èyí tó ń bọ̀.",
+      "facts": {
+        "area": {
+          "label": "Àdúgbò",
+          "todo": "TODO: area"
+        },
+        "bedrooms": {
+          "label": "Yàrá",
+          "todo": "TODO: number"
+        },
+        "price": {
+          "label": "Iye owó",
+          "todo": "TODO: price"
+        }
+      },
+      "photoAlt": {
+        "smallHouse": "Ilé kékeré pẹ̀lú òrùlé alámọ̀ àti géètì iwájú",
+        "street": "Òpópónà láàárín àwọn ilé funfun",
+        "courtyardHouse": "Ilé ńlá yí àgbàlá kan ká, pẹ̀lú igi ọ̀pẹ",
+        "whiteHouse": "Ilé funfun pẹ̀lú koríko àti igi ọ̀pẹ"
+      },
+      "rooms": {
+        "outside": {
+          "label": "Ìta"
+        },
+        "living": {
+          "label": "Pálọ̀",
+          "alt": "Àpẹẹrẹ pálọ̀"
+        },
+        "kitchen": {
+          "label": "Ilé ìdáná",
+          "alt": "Àpẹẹrẹ ilé ìdáná"
+        },
+        "bedroom": {
+          "label": "Yàrá",
+          "alt": "Àpẹẹrẹ yàrá ìsùn"
+        }
+      }
+    },
+    "visit": {
+      "title": "Bí o ṣe lè ṣètò láti wá wo ilé",
+      "steps": {
+        "choose": {
+          "title": "Yan ilé kan",
+          "body": "Wo àwọn ilé fún yíyá tàbí fún rírà, kí o sì yan èyí tó wù ọ́."
+        },
+        "message": {
+          "title": "Fi ọ̀rọ̀ ránṣẹ́ sí wa",
+          "body": "Kọ̀wé sí wa lórí WhatsApp. A máa sọ bóyá ilé náà ṣì wà, a sì máa jọ yan ọjọ́ kan."
+        },
+        "visit": {
+          "title": "Fi ojú ara rẹ rí i",
+          "body": "Wo ilé náà kí o sì béèrè ìbéèrè rẹ kí o tó pinnu."
+        }
+      }
+    },
+    "search": {
+      "title": "Sọ ohun tí o nílò fún wa",
+      "body": "Dáhùn èyí tí o bá lè dáhùn. Ọ̀rọ̀ WhatsApp rẹ máa kọ ara rẹ̀.",
+      "intro": "Ẹ ǹlẹ́ Urikas Real Estate, mo ń wá ilé.",
+      "offer": {
+        "label": "Yíyá tàbí rírà",
+        "rent": "Fún yíyá",
+        "buy": "Fún rírà"
+      },
+      "bedrooms": {
+        "label": "Yàrá",
+        "more": "4 tàbí jù bẹ́ẹ̀ lọ"
+      },
+      "area": {
+        "label": "Àdúgbò",
+        "placeholder": "Apá ibo ní Ìbàdàn?"
+      },
+      "rentBudget": "Owó tí mo ní fún ìyálé",
+      "buyBudget": "Owó tí mo ní láti fi rà á",
+      "perYear": "lọ́dún",
+      "perMonth": "lóṣù",
+      "questions": {
+        "label": "Mo fẹ́ mọ̀ nípa",
+        "water": "Omi",
+        "power": "Iná mànàmáná",
+        "road": "Ọ̀nà tó dé ibẹ̀",
+        "parking": "Ibi ìgbọ́kọ̀sí",
+        "papers": "Ìwé ilé"
+      }
+    },
+    "areas": {
+      "title": "Ìbàdàn ni a fi ṣe ibùjókòó",
+      "body": "Sọ apá ìlú tí o fẹ́ràn fún wa, a máa sọ ohun tí a ní fún ọ.",
+      "todo": "TODO: areas of the city we cover",
+      "caption": "Bódìjà, Ìbàdàn",
+      "photoAlt": "Bódìjà, àdúgbò kan ní Ìbàdàn, láti òkè"
+    },
+    "illustrationNote": "Àwọn àwòrán ilé àti yàrá ní ojú-ìwé yìí jẹ́ àpẹẹrẹ. Wọn kì í ṣe ilé wa, àwọn yàrá náà kò sì wá láti inú ilé kan náà. A máa fi àwòrán tiwa rọ́pò wọn.",
+    "questions": {
+      "title": "Ìbéèrè tí a sábà ń gbà",
+      "items": {
+        "visit": {
+          "question": "Ṣé mo lè wá wò ó kí n tó pinnu?",
+          "answer": "Bẹ́ẹ̀ ni. Fi ọ̀rọ̀ ránṣẹ́ sí wa lórí WhatsApp, a máa jọ yan ọjọ́ kan."
+        },
+        "available": {
+          "question": "Ṣé ilé náà ṣì wà?",
+          "answer": "Bi wá lórí WhatsApp kí o tó wá. A máa sọ bóyá ó ṣì wà fún ọ."
+        },
+        "ask": {
+          "question": "Kí ni kí n béèrè kí n tó wá wò ó?",
+          "answer": "Béèrè nípa omi, iná mànàmáná, ọ̀nà, ibi ìgbọ́kọ̀sí àti ìwé ilé. O lè fi àwọn ìbéèrè yìí kún ọ̀rọ̀ rẹ ní ojú-ìwé yìí."
+        },
+        "none": {
+          "question": "Tí kò bá sí ilé tó bá mi mu ńkọ́?",
+          "answer": "Sọ iye yàrá tí o nílò, àdúgbò tí o fẹ́ràn àti iye owó tí o ní. A máa dá ọ lóhùn lórí WhatsApp."
+        }
+      }
+    }
+  },
+  "construction": {
+    "nav": {
+      "services": "Iṣẹ́ wa",
+      "projects": "Iṣẹ́ tí a ṣe",
+      "quote": "Béèrè iye owó",
+      "contact": "Kàn sí wa"
+    },
+    "hero": {
+      "title": "Jẹ́ kí a kọ́ ilé rẹ tó ń bọ̀",
+      "body": "Urikas Construction Company ń kọ́ ilé fún àwọn oníbàárà ní Ìbàdàn. Sọ nípa iṣẹ́ rẹ fún wa, kí o sì béèrè iye owó.",
+      "action": "Bí o ṣe lè mọ iye owó",
+      "message": "Ẹ ǹlẹ́ Urikas Construction Company, mo fẹ́ mọ iye owó iṣẹ́ ilé kíkọ́ kan.",
+      "photoAlt": "Ilé alájà méjì oníkọnkéré tí a ń kọ́ lọ́wọ́"
+    },
+    "services": {
+      "title": "Láti orí àwòrán ilé títí dé ọ̀dà kíkùn",
+      "body": "Ilé kíkọ́ ní ìpele púpọ̀. Sọ ibi tí tìrẹ dé fún wa, àti ohun tí o nílò tẹ̀ lé e.",
+      "todo": "TODO: confirm the services we offer",
+      "items": {
+        "plans": {
+          "title": "Àwòrán ilé",
+          "body": "Ètò àwọn yàrá àti ìwọ̀n ilé náà, lórí ìwé ná."
+        },
+        "walls": {
+          "title": "Ìpìlẹ̀ àti ògiri",
+          "body": "Ìpìlẹ̀, òpó àti ògiri búlọ́ọ̀kù tó gbé gbogbo ìyókù dúró."
+        },
+        "roof": {
+          "title": "Òrùlé",
+          "body": "Igi òrùlé àti páànù tí kì í jẹ́ kí òjò wọlé."
+        },
+        "paint": {
+          "title": "Ìparí iṣẹ́",
+          "body": "Rírẹ́ ògiri, táìlì àti ọ̀dà, nínú àti níta."
+        }
+      }
+    },
+    "projects": {
+      "title": "Àwọn iṣẹ́ wa",
+      "body": "Àwòrán àwọn ilé tí a ti parí máa wà níbí, pẹ̀lú ìyọ̀ǹda oníbàárà kọ̀ọ̀kan.",
+      "todo": "TODO: project, place and year",
+      "photoAlt": {
+        "brickHouse": "Ilé bíríkì tí a ti parí pẹ̀lú òrùlé páànù",
+        "twoFloors": "Ilé bíríkì alájà méjì tí a ń kọ́ lọ́wọ́",
+        "smallBuilding": "Ilé bíríkì kékeré kí a tó rẹ́ ẹ",
+        "modernHouse": "Ilé ńlá ìgbàlódé pẹ̀lú igi ọ̀pẹ àti koríko",
+        "upperFloor": "Àwọn òṣìṣẹ́ tó ń ṣiṣẹ́ lókè ilé kan"
+      }
+    },
+    "quote": {
+      "title": "Bí o ṣe lè mọ iye owó",
+      "steps": {
+        "describe": {
+          "title": "Ṣàlàyé iṣẹ́ rẹ",
+          "body": "Sọ ohun tí o fẹ́ kọ́ tàbí tún ṣe, àti ibi tó wà."
+        },
+        "talk": {
+          "title": "Jẹ́ kí a sọ̀rọ̀ nípa rẹ̀",
+          "body": "Fi àwòrán ilé tàbí fọ́tò ránṣẹ́ lórí WhatsApp tí o bá ní. A máa béèrè ohun tí a nílò láti mọ̀."
+        },
+        "price": {
+          "title": "Gba iye owó rẹ",
+          "body": "A máa fi iye owó ránṣẹ́ sí ọ. Ìwọ ló máa pinnu bóyá o fẹ́ tẹ̀síwájú."
+        }
+      }
+    },
+    "ask": {
+      "intro": "Ẹ ǹlẹ́ Urikas Construction Company, mo fẹ́ mọ iye owó.",
+      "title": "Múra ìbéèrè rẹ sílẹ̀",
+      "body": "Bẹ̀rẹ̀ pẹ̀lú iṣẹ́ rẹ. Ìdáhùn rẹ ló máa pinnu ìbéèrè tó tẹ̀ lé e, ọ̀rọ̀ WhatsApp rẹ sì máa kọ ara rẹ̀.",
+      "photoAlt": "Àwòrán ilé àti ọgbà tí a fi ọwọ́ yà, lórí tábìlì onígi",
+      "fields": {
+        "work": {
+          "label": "Kí ni iṣẹ́ tí o fẹ́ ṣe?",
+          "short": "Iṣẹ́",
+          "options": {
+            "house": "Ilé tuntun",
+            "extension": "Àfikún ilé",
+            "repairs": "Àtúnṣe",
+            "other": "Nǹkan mìíràn"
+          }
+        },
+        "stage": {
+          "label": "Ibo ni o dé báyìí?",
+          "short": "Ìpele",
+          "options": {
+            "idea": "Èrò lásán ni",
+            "land": "Mo ti ní ilẹ̀",
+            "started": "Iṣẹ́ ti bẹ̀rẹ̀"
+          }
+        },
+        "landSize": {
+          "label": "Báwo ni ilẹ̀ náà ṣe tóbi tó?",
+          "short": "Ìwọ̀n ilẹ̀"
+        },
+        "built": {
+          "label": "Kí ni a ti kọ́?",
+          "short": "Ohun tí a ti kọ́",
+          "options": {
+            "foundation": "Ìpìlẹ̀",
+            "walls": "Ògiri",
+            "slab": "Dẹ́kì kọnkéré",
+            "roof": "Òrùlé"
+          }
+        },
+        "houseType": {
+          "label": "Irú ilé wo?",
+          "short": "Irú ilé",
+          "options": {
+            "bungalow": "Ilé ilẹ̀ (bungalow)",
+            "duplex": "Duplex",
+            "flats": "Ilé onífúláàtì",
+            "unsure": "Mi ò tíì mọ̀"
+          }
+        },
+        "flats": {
+          "label": "Fúláàtì mélòó?",
+          "short": "Iye fúláàtì",
+          "options": {
+            "two": "2",
+            "three": "3",
+            "four": "4",
+            "more": "Ju 4 lọ"
+          }
+        },
+        "bedrooms": {
+          "label": "Yàrá mélòó?",
+          "short": "Yàrá",
+          "options": {
+            "two": "1 tàbí 2",
+            "three": "3",
+            "four": "4",
+            "more": "5 tàbí jù bẹ́ẹ̀ lọ"
+          }
+        },
+        "add": {
+          "label": "Kí ni o fẹ́ fi kún un?",
+          "short": "Àfikún",
+          "options": {
+            "bedroom": "Yàrá",
+            "kitchen": "Ilé ìdáná",
+            "bathroom": "Balùwẹ̀",
+            "floor": "Àjà mìíràn",
+            "shop": "Ṣọ́ọ̀bù",
+            "garage": "Ilé ọkọ̀"
+          }
+        },
+        "roomCount": {
+          "label": "Yàrá mélòó ni o fẹ́ fi kún un?",
+          "short": "Yàrá àfikún",
+          "options": {
+            "one": "1",
+            "two": "2",
+            "more": "3 tàbí jù bẹ́ẹ̀ lọ"
+          }
+        },
+        "currentFloors": {
+          "label": "Àjà mélòó ni ilé náà ní báyìí?",
+          "short": "Àjà tó wà báyìí",
+          "options": {
+            "ground": "Ilẹ̀ nìkan",
+            "one": "Àjà òkè 1",
+            "more": "Àjà òkè 2 tàbí jù bẹ́ẹ̀ lọ"
+          }
+        },
+        "currentRoof": {
+          "label": "Kí ló wà lókè ilé náà báyìí?",
+          "short": "Ohun tó wà lókè",
+          "options": {
+            "slab": "Dẹ́kì kọnkéré",
+            "sheets": "Páànù òrùlé",
+            "unsure": "Mi ò mọ̀"
+          }
+        },
+        "extensionSize": {
+          "label": "Báwo ni àfikún náà ṣe máa tóbi tó?",
+          "short": "Ìwọ̀n àfikún"
+        },
+        "repair": {
+          "label": "Kí ló nílò àtúnṣe?",
+          "short": "Ohun tí a máa tún ṣe",
+          "options": {
+            "roof": "Òrùlé",
+            "walls": "Ògiri",
+            "floor": "Ilẹ̀ tàbí táìlì",
+            "plumbing": "Iṣẹ́ omi",
+            "electricity": "Iná mànàmáná",
+            "doors": "Ilẹ̀kùn tàbí fèrèsé",
+            "paint": "Ọ̀dà"
+          }
+        },
+        "roofProblem": {
+          "label": "Kí ló ṣe òrùlé náà?",
+          "short": "Òrùlé",
+          "options": {
+            "leak": "Ó ń jò",
+            "sheets": "Páànù ti bàjẹ́",
+            "wood": "Igi ti bàjẹ́",
+            "replace": "Mo fẹ́ òrùlé tuntun"
+          }
+        },
+        "wallProblem": {
+          "label": "Kí ló ṣe ògiri náà?",
+          "short": "Ògiri",
+          "options": {
+            "cracks": "Ó ti sán",
+            "damp": "Ó ń rin",
+            "plaster": "Rírẹ́ ògiri ń ṣí",
+            "fallen": "Ògiri kan ti wó"
+          }
+        },
+        "plumbingProblem": {
+          "label": "Kí ló ṣe iṣẹ́ omi náà?",
+          "short": "Iṣẹ́ omi",
+          "options": {
+            "leak": "Omi ń jò",
+            "blocked": "Ọ̀pá omi ti dí",
+            "noWater": "Kò sí omi",
+            "newBathroom": "Mo fẹ́ balùwẹ̀ tuntun"
+          }
+        },
+        "electricityProblem": {
+          "label": "Kí ló ṣe iná mànàmáná náà?",
+          "short": "Iná mànàmáná",
+          "options": {
+            "noPower": "Kò sí iná ní àwọn yàrá kan",
+            "sockets": "Sọ́kẹ́ẹ̀tì tàbí gílóòbù",
+            "rewire": "Gbogbo wáyà nílò ìyípadà"
+          }
+        },
+        "paintArea": {
+          "label": "Níbo ni o fẹ́ kùn ní ọ̀dà?",
+          "short": "Ọ̀dà",
+          "options": {
+            "inside": "Inú",
+            "outside": "Ìta"
+          }
+        },
+        "urgency": {
+          "label": "Ṣé ó jẹ́ kánjúkánjú?",
+          "short": "Bó ṣe yá sí",
+          "options": {
+            "now": "Ó jẹ́ kánjúkánjú gan-an",
+            "month": "Ní oṣù yìí",
+            "wait": "Ó lè dúró díẹ̀"
+          }
+        },
+        "description": {
+          "label": "Kí ni o fẹ́ kọ́?",
+          "short": "Àlàyé",
+          "placeholder": "Fún àpẹẹrẹ, ògiri ọgbà, ṣọ́ọ̀bù tàbí ilé ìkẹ́rùsí"
+        },
+        "start": {
+          "label": "Nígbà wo ni o fẹ́ bẹ̀rẹ̀?",
+          "short": "Ìbẹ̀rẹ̀",
+          "options": {
+            "soon": "Ní kété tó bá ti ṣeé ṣe",
+            "months": "Láàárín oṣù 3 tó ń bọ̀",
+            "year": "Ní ọdún yìí tàbí lẹ́yìn náà",
+            "unsure": "Mi ò tíì mọ̀"
+          }
+        },
+        "place": {
+          "label": "Níbo ló wà?",
+          "short": "Ibi",
+          "placeholder": "Ìlú àti àdúgbò"
+        },
+        "budget": {
+          "label": "Ṣé o ní iye owó tí o fẹ́ ná?",
+          "short": "Iye owó tí mo ní"
+        },
+        "ready": {
+          "label": "Kí ni o lè fi ránṣẹ́ sí wa lórí WhatsApp?",
+          "short": "Mo lè fi ránṣẹ́",
+          "options": {
+            "plan": "Àwòrán ilé",
+            "photos": "Àwòrán",
+            "measurements": "Ìwọ̀n"
+          }
+        }
+      }
+    },
+    "areas": {
+      "title": "Ibi tí a ti ń kọ́lé",
+      "body": "Ìbàdàn ni a fi ṣe ibùjókòó.",
+      "todo": "TODO: cities and areas we cover, office address"
+    },
+    "illustrationNote": "Gbogbo àwòrán ojú-ìwé yìí jẹ́ àpẹẹrẹ. Wọn kì í ṣe ibi iṣẹ́ wa. A máa fi àwòrán tiwa rọ́pò wọn.",
+    "stages": {
+      "title": "Wo bí ilé ṣe ń di ilé",
+      "body": "Fa bọ́tìnnì náà láti wo ìpele kọ̀ọ̀kan. Ilé ọ̀tọ̀ọ̀tọ̀ ló wà nínú àwọn àwòrán náà.",
+      "slider": "Ìpele ilé kíkọ́",
+      "items": {
+        "walls": {
+          "title": "Ògiri",
+          "body": "Ògiri ń ga sókè, pẹ̀lú kọnkéré lókè ilẹ̀kùn àti fèrèsé.",
+          "alt": "Ògiri bíríkì pẹ̀lú kọnkéré ní ibi iṣẹ́"
+        },
+        "roof": {
+          "title": "Òrùlé",
+          "body": "Igi ló ń fún òrùlé ní ìrísí rẹ̀ kí a tó fi páànù bò ó.",
+          "alt": "Ilé bíríkì pẹ̀lú igi òrùlé rẹ̀"
+        },
+        "plaster": {
+          "title": "Rírẹ́ ògiri",
+          "body": "A ti bo òrùlé, a sì ń rẹ́ ògiri.",
+          "alt": "Ilé tí òrùlé rẹ̀ ti parí tí a sì ti rẹ́ ògiri rẹ̀, iṣẹ́ ṣì ń lọ"
+        },
+        "finished": {
+          "title": "Ó ti parí",
+          "body": "Ilẹ̀kùn, fèrèsé àti ọ̀dà. Lẹ́yìn náà, a máa gbá ibi iṣẹ́ mọ́.",
+          "alt": "Ilé aláwọ̀ eérú pẹ̀lú òrùlé páànù aláwọ̀ ewé"
+        }
+      }
+    },
+    "questions": {
+      "title": "Ìbéèrè tí a sábà ń gbà",
+      "items": {
+        "price": {
+          "question": "Báwo ni mo ṣe máa mọ iye owó?",
+          "answer": "Dáhùn àwọn ìbéèrè ní ojú-ìwé yìí. Wọ́n máa kọ ọ̀rọ̀ WhatsApp tí o máa fi ránṣẹ́, a sì máa béèrè ohun tí a nílò láti mọ̀."
+        },
+        "plan": {
+          "question": "Ṣé mo gbọ́dọ̀ kọ́kọ́ ní àwòrán ilé?",
+          "answer": "Rárá. Tí o bá ní àwòrán ilé tàbí fọ́tò, fi wọ́n ránṣẹ́ lórí WhatsApp. Bí bẹ́ẹ̀ kọ́, ṣàlàyé iṣẹ́ rẹ."
+        },
+        "repairs": {
+          "question": "Ṣé mo lè béèrè fún àtúnṣe nìkan?",
+          "answer": "Bẹ́ẹ̀ ni. Yan “Àtúnṣe” nínú àwọn ìbéèrè, kí o sì sọ ohun tó nílò iṣẹ́ fún wa."
+        },
+        "decide": {
+          "question": "Ṣé dandan ni kí n gba iye owó náà?",
+          "answer": "Rárá. A máa fi iye owó ránṣẹ́ sí ọ, ìwọ ló sì máa pinnu bóyá o fẹ́ tẹ̀síwájú."
+        }
+      }
+    }
+  },
+  "messageBuilder": {
+    "labels": {
+      "preview": "Ọ̀rọ̀ rẹ",
+      "send": "Fi ránṣẹ́ lórí WhatsApp",
+      "privacy": "Ìkànnì yìí kì í tọ́jú ìdáhùn rẹ. WhatsApp máa ṣí pẹ̀lú ọ̀rọ̀ náà, ìwọ fúnra rẹ ló sì máa fi ránṣẹ́.",
+      "length": "Gígùn",
+      "width": "Fífẹ̀",
+      "number": "Iye",
+      "amount": "Iye owó tó pọ̀ jù"
+    },
+    "units": {
+      "feet": "ẹsẹ̀ bàtà",
+      "metres": "mítà",
+      "plots": "pulọ́ọ̀tì",
+      "blocks": "búlọ́ọ̀kù"
+    }
+  }
+}

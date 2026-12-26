@@ -1,0 +1,1040 @@
+{
+  "sites": {
+    "group": {
+      "name": "Urikas Group",
+      "summary": "Otu ụlọ ọrụ ezinụlọ dị n’Ibadan, Naịjirịa: ọrụ ugbo, akpụrụmmiri, ụlọ na owuwu ụlọ.",
+      "description": "Urikas Group bụ nke otu ezinụlọ n’Ibadan, Naịjirịa: nri ọhụrụ si n’ugbo, akpụrụmmiri, ụlọ ịgbazite ma ọ bụ ịzụta, na owuwu ụlọ."
+    },
+    "farm": {
+      "name": "Urikas Farm",
+      "summary": "Ose, tomato, ogede, kukumba, anyụ mmiri, ọka na anụ ụlọ nwere nku, si n’ugbo ezinụlọ dị n’Ibadan.",
+      "description": "Zụta ose, tomato, ogede, kukumba, anyụ mmiri na ọka n’ugbo ezinụlọ dị n’Ibadan. Nye iwu na WhatsApp."
+    },
+    "ice-haven": {
+      "name": "Urikas Ice-Haven",
+      "summary": "Akpụrụmmiri anyị na-eme ma na-ere maka ụlọ na azụmahịa.",
+      "description": "Akpụrụmmiri maka ụlọ, oriri na azụmahịa. Anyị ji ụgbọala anyị ebute ya n’ụtụtụ ma ọ bụ n’ehihie. Nye iwu na WhatsApp."
+    },
+    "real-estate": {
+      "name": "Urikas Real Estate",
+      "summary": "Ụlọ ịgbazite na ụlọ ịzụta.",
+      "description": "Chọta ụlọ ịgbazite ma ọ bụ ịzụta n’Ibadan. Gwa anyị ihe ị chọrọ na WhatsApp, leta ụlọ ahụ tupu i kpebie."
+    },
+    "construction": {
+      "name": "Urikas Construction Company",
+      "summary": "Ọrụ owuwu ụlọ maka ndị ahịa.",
+      "description": "Owuwu ụlọ n’Ibadan: ụlọ ọhụrụ, mgbakwunye ma ọ bụ ndozi. Kọwaa ọrụ gị ma jụọ ọnụ ahịa na WhatsApp."
+    },
+    "admin": {
+      "name": "Urikas Admin",
+      "summary": "Manage products, orders and listings. Sign-in is not available yet.",
+      "description": "Manage products, orders and listings. Sign-in is not available yet."
+    }
+  },
+  "navigation": {
+    "language": "Asụsụ",
+    "skipToContent": "Gaa n’ọdịnaya",
+    "home": "{site}, ibe mbụ",
+    "menu": "Menu",
+    "sections": "N’ibe a",
+    "businesses": "Webụsaịtị anyị",
+    "whatsapp": "WhatsApp"
+  },
+  "footer": {
+    "contact": "Kpọtụrụ anyị",
+    "location": "Ibadan, Naịjirịa",
+    "copyright": "© Urikas Group",
+    "credit": "Onye mere webụsaịtị a: <link>SJRAFOB</link>"
+  },
+  "notFound": {
+    "title": "Ibe a adịghị",
+    "body": "Adreesị ahụ nwere ike ọ bụghị ya, ma ọ bụ ebugharịrị ibe ahụ.",
+    "action": "Gaa n’ibe mbụ"
+  },
+  "todo": {
+    "price": "TODO: price",
+    "unit": "TODO: unit",
+    "whatsapp": "TODO: WhatsApp number",
+    "availability": "TODO: availability"
+  },
+  "whatsapp": {
+    "action": "Degara anyị na WhatsApp"
+  },
+  "farm": {
+    "nav": {
+      "products": "Ngwahịa",
+      "poultry": "Anụ ụlọ nwere nku",
+      "how-to-order": "Nye iwu",
+      "restaurants": "Ụlọ oriri",
+      "our-farm": "Ugbo anyị",
+      "market": "Ahịa",
+      "contact": "Kpọtụrụ anyị"
+    },
+    "hero": {
+      "title": "Ose na ogede ọhụrụ, si n’ugbo kpọmkwem",
+      "body": "Urikas Farm bụ ugbo ezinụlọ dị n’Ibadan. Anyị na-akọ ose, tomato, ogede, kukumba, anyụ mmiri na ọka, anyị na-azụkwa ọkụkọ, torotoro na ọbọgwụ.",
+      "shop": "Lee ngwahịa anyị",
+      "photoAlt": "Ahịrị osisi ose na-eto eto, osisi ogede dị n’azụ ha, anwụ na-ada",
+      "message": "Ndewo Urikas Farm, achọrọ m inye iwu."
+    },
+    "products": {
+      "title": "Ngwahịa anyị",
+      "illustrationNote": "Ụfọdụ foto ngwahịa bụ ihe atụ. Foto nke anyị ga-anọchi ha.",
+      "price": "{price} maka {unit}",
+      "units": {
+        "kg": "kg",
+        "basket": "nkata",
+        "bag": "akpa",
+        "bunch": "ụyọkọ",
+        "piece": "otu"
+      },
+      "status": {
+        "available": "Ọ dị",
+        "coming_soon": "Ọ na-abịa n’oge na-adịghị anya",
+        "out_of_stock": "Ọ gwụla"
+      },
+      "items": {
+        "peppers": {
+          "name": "Ose",
+          "description": "Ose na-ere ọkụ maka stew, ofe na ihendori.",
+          "photoAlt": "Ose uhie, oroma na edo edo"
+        },
+        "bell-peppers": {
+          "name": "Tatashe",
+          "description": "Ọ naghị ere ọkụ, ọ dị mma maka stew na salad.",
+          "photoAlt": "Tatashe uhie na edo edo"
+        },
+        "tomatoes": {
+          "name": "Tomato",
+          "description": "Maka stew, ihendori na salad.",
+          "photoAlt": "Tomato uhie chara acha"
+        },
+        "corn": {
+          "name": "Ọka",
+          "description": "Akpọrọ akpọ, n’isi ya.",
+          "photoAlt": "Ọka akpọrọ akpọ si n’ugbo, agbasara n’ala"
+        },
+        "plantains": {
+          "name": "Ogede",
+          "description": "Maka ighe eghe, isi esi ma ọ bụ ịhụ ọkụ.",
+          "photoAlt": "Ogede ndụ"
+        },
+        "cucumbers": {
+          "name": "Kukumba",
+          "description": "Ọ dị mma maka salad na ihe ọtịta.",
+          "photoAlt": "Kukumba ọhụrụ"
+        },
+        "watermelons": {
+          "name": "Anyụ mmiri",
+          "description": "Ọ na-atọ ụtọ ma jupụta na mmiri, maka ikekọ.",
+          "photoAlt": "Anyụ mmiri e gburu abụọ, ime ya na-acha uhie"
+        }
+      },
+      "body": "Ihe anyị na-ere na-agbanwe dịka oge si dị. Degara anyị ka ị mata ihe dị.",
+      "ask": {
+        "title": "Gịnị dị njikere n’izu a?",
+        "body": "Jụọ anyị tupu ị nye iwu. Anyị ga-agwa gị ihe anyị nwere.",
+        "action": "Jụọ na WhatsApp",
+        "message": "Ndewo Urikas Farm, gịnị dị n’izu a?"
+      }
+    },
+    "restaurants": {
+      "title": "Ị na-esi nri maka ụlọ oriri?",
+      "body": "Gwa anyị ihe ị chọrọ na ugboro ole. Anyị nwere ike ịkwadebe nnukwu iwu ma na-ebute ya mgbe niile. Jụọ anyị ọnụ ahịa maka ụlọ oriri.",
+      "message": "Ndewo Urikas Farm, enwere m ụlọ oriri, achọrọ m ọnụ ahịa maka iwu m ga-na-enye mgbe niile.",
+      "photoAlt": "Osisi na-eto eto n’ogologo ahịrị n’ubi"
+    },
+    "ourFarm": {
+      "title": "Ugbo anyị",
+      "body": "Anyị na-akọ ihe na hekta 3 ruo 4, n’ala dị iche iche. Otu n’ime ha dị n’Ibadan.",
+      "photos": {
+        "rows": {
+          "caption": "Ahịrị ekpuchiri ekpuchi na-eme ka ala dị mmiri mmiri ma gbochie ahịhịa.",
+          "alt": "Ogologo ahịrị ekpuchiri ekpuchi n’ubi, anwụ na-ada"
+        },
+        "plantains": {
+          "caption": "Osisi ogede na-eto n’etiti ahịrị.",
+          "alt": "Osisi ogede n’elu ogologo ahịrị akụrụ akụ"
+        },
+        "irrigation": {
+          "caption": "Ọkpọkọ na-atasa mmiri nta nta na-ebutere osisi mmiri.",
+          "alt": "Ọkpọkọ mmiri ojii n’etiti osisi ogede"
+        },
+        "water": {
+          "caption": "Tankị nke anyị na-echekwa mmiri.",
+          "alt": "Tankị mmiri ojii abụọ n’elu ụlọ elu ígwè n’ugbo"
+        }
+      }
+    },
+    "market": {
+      "title": "Ihe ubi anyị n’ahịa",
+      "body": "Ndị ahịa na-azụ n’ugbo anyị ma na-ere ihe ubi anyị n’ahịa atọ ndị a.",
+      "findOnMap": "Chọta ya na map",
+      "findOnMapOf": "Chọta {name} na Google Maps",
+      "items": {
+        "bodija": "Ahịa Bodija",
+        "ogere": "Ahịa Ogere",
+        "ojaOba": "Ahịa Oja Oba, Ibadan"
+      },
+      "photoNote": "Foto Ogere na Oja Oba bụ ihe atụ.",
+      "resell": {
+        "title": "Ị na-ere ahịa n’ahịa?",
+        "body": "Zụta n’ugbo anyị ka i resị ndị ọzọ. Gwa anyị ihe ị chọrọ, anyị ga-ezitere gị ọnụ ahịa anyị.",
+        "action": "Zụta ka i ree",
+        "message": "Ndewo Urikas Farm, achọrọ m ịzụta ihe ubi unu ka m ree. Ahịa m: ... Ngwahịa: ... Ọnụọgụ (kg, nkata ma ọ bụ akpa): ..."
+      }
+    },
+    "poultry": {
+      "title": "Anyị na-azụkwa anụ ụlọ nwere nku",
+      "body": "Ọkụkọ, torotoro na ọbọgwụ bi n’ugbo, n’akụkụ ihe anyị kụrụ. Degara anyị ka ị jụọ maka ha.",
+      "message": "Ndewo Urikas Farm, enwere m ajụjụ gbasara anụ ụlọ unu nwere nku.",
+      "items": {
+        "chickens": {
+          "name": "Ọkụkọ",
+          "photoAlt": "Nnekwu ọkụkọ aja aja na nke nwere ntụpọ n’ime ahịhịa"
+        },
+        "turkeys": {
+          "name": "Torotoro",
+          "photoAlt": "Torotoro ojii na-eri ọka n’ala"
+        },
+        "ducks": {
+          "name": "Ọbọgwụ",
+          "photoAlt": "Ọbọgwụ ọcha na ojii nwere ihu uhie"
+        }
+      }
+    },
+    "howToOrder": {
+      "title": "Otu esi enye iwu",
+      "steps": {
+        "choose": {
+          "title": "Họrọ ngwahịa gị",
+          "body": "Kpebie ngwahịa ị chọrọ, na ole ị chọrọ."
+        },
+        "message": {
+          "title": "Zitere anyị ozi",
+          "body": "Degara anyị na WhatsApp. Anyị ga-akwado ihe dị, ọnụ ahịa na otu ị ga-esi kwụọ ụgwọ."
+        },
+        "receive": {
+          "title": "Mbute ma ọ bụ ịbịa were",
+          "body": "Anyị na-ebute ngwahịa n’Ibadan na Legọs, ma ọ bụ ị bịa were iwu gị."
+        }
+      }
+    },
+    "locations": {
+      "title": "Ebe anyị na-akọ ugbo",
+      "openMap": "Mepee na Google Maps",
+      "openMapOf": "Mepee {name} na Google Maps",
+      "items": {
+        "main": {
+          "name": "Ugbo anyị bụ isi",
+          "body": "Akwụkwọ nri, ogede na anụ ụlọ anyị nwere nku dị ebe a.",
+          "photoAlt": "Osisi na-eto eto n’ogologo ahịrị n’ugbo bụ isi"
+        },
+        "second": {
+          "name": "Ugbo anyị nke abụọ",
+          "body": "Ubi ọka na ihe ọkụkụ ndị ọzọ, erughị kilomita 2 site n’ugbo bụ isi.",
+          "photoAlt": "Nnukwu ubi ndụ n’ugbo nke abụọ, mgbe anwụ na-ada"
+        }
+      }
+    },
+    "questions": {
+      "title": "Ajụjụ a na-ajụkarị",
+      "items": {
+        "available": {
+          "question": "Gịnị ka m nwere ike ịzụta taa?",
+          "answer": "Ihe anyị na-ere na-agbanwe dịka oge si dị. Degara anyị na WhatsApp, anyị ga-agwa gị ihe dị njikere."
+        },
+        "delivery": {
+          "question": "Unu na-ebute ngwahịa?",
+          "answer": "Ee, n’Ibadan na Legọs. Ị nwekwara ike ịbịa were iwu gị."
+        },
+        "markets": {
+          "question": "Enwere m ike ịhụ ihe ubi unu n’ahịa?",
+          "answer": "Ee. Ndị ahịa na-ere ya n’Ahịa Bodija, Ahịa Ogere na Ahịa Oja Oba n’Ibadan."
+        },
+        "large": {
+          "question": "Enwere m ike inye nnukwu iwu?",
+          "answer": "Ee. Anyị na ụlọ oriri na ndị ahịa na-azụ ka ha ree na-arụkọ ọrụ. Gwa anyị ihe ị chọrọ na ugboro ole, anyị ga-ezitere gị ọnụ ahịa anyị."
+        },
+        "pay": {
+          "question": "Kedu ka m ga-esi kwụọ ụgwọ?",
+          "answer": "Anyị ga-agwa gị otu ị ga-esi kwụọ ụgwọ na WhatsApp, mgbe anyị kwadoro iwu gị."
+        }
+      }
+    }
+  },
+  "contact": {
+    "title": "Kpọtụrụ anyị",
+    "body": "Zitere anyị ozi na WhatsApp. Otu nọmba maka Urikas Group dum.",
+    "message": "Ndewo {site}, enwere m ajụjụ."
+  },
+  "group": {
+    "businesses": "Ụlọ ọrụ anyị",
+    "illustrationNote": "Foto akpụrụmmiri, ụlọ na ebe a na-ewu ụlọ bụ ihe atụ. Ha egosighị ọrụ nke anyị.",
+    "nav": {
+      "needs": "Ihe ị chọrọ",
+      "photos": "Foto",
+      "about": "Banyere anyị",
+      "contact": "Kpọtụrụ anyị"
+    },
+    "needs": {
+      "title": "Gịnị ka ị chọrọ taa?",
+      "items": {
+        "farm": "Zụta nri ọhụrụ si n’ugbo",
+        "ice-haven": "Ka e butere gị akpụrụmmiri",
+        "real-estate": "Chọta ụlọ ịgbazite ma ọ bụ ịzụta",
+        "construction": "Jụọ ọnụ ahịa owuwu ụlọ"
+      }
+    },
+    "about": {
+      "title": "Otu ezinụlọ, ụlọ ọrụ anọ",
+      "body": "Urikas Group bụ nke otu ezinụlọ n’Ibadan. Anyị na-akọ nri, na-eme akpụrụmmiri, na-agbazite ma na-ere ụlọ, na-ewukwara ndị ahịa anyị ụlọ.",
+      "contact": "Ị nwere ike ịkpọtụrụ ụlọ ọrụ anọ ahụ niile n’otu nọmba WhatsApp.",
+      "todo": "TODO: how the group started, and when",
+      "photoAlt": "Ogologo ahịrị akụrụ akụ n’Urikas Farm, anwụ na-ada"
+    },
+    "photos": {
+      "title": "Lee ugbo anyị",
+      "body": "E sere foto ndị a n’ugbo nke anyị.",
+      "previous": "Azụ",
+      "next": "Foto ndị ọzọ",
+      "pause": "Kwụsịtụ",
+      "play": "Gaa n’ihu",
+      "items": {
+        "rows": {
+          "caption": "Ahịrị akụrụ akụ, dị njikere maka ụbọchị",
+          "alt": "Ogologo ahịrị akụrụ akụ n’etiti osisi ogede"
+        },
+        "chickens": {
+          "caption": "Ọkụkọ a na-azụ n’èzí",
+          "alt": "Ọkụkọ n’ala n’ugbo"
+        },
+        "sunset": {
+          "caption": "Ubi ose mgbe anwụ na-ada",
+          "alt": "Nnukwu ubi ose, anwụ na-ada n’azụ ya"
+        },
+        "tanks": {
+          "caption": "Tankị mmiri maka ihe ọkụkụ",
+          "alt": "Tankị mmiri guzo n’elu ugbo"
+        },
+        "turkeys": {
+          "caption": "Torotoro",
+          "alt": "Torotoro na-agagharị n’ugbo"
+        },
+        "pipe": {
+          "caption": "Ọkpọkọ na-ebutere ogede mmiri",
+          "alt": "Ọkpọkọ mmiri n’etiti obere osisi ogede"
+        },
+        "ducks": {
+          "caption": "Ọbọgwụ",
+          "alt": "Ọbọgwụ n’ala n’ugbo"
+        },
+        "secondFarm": {
+          "caption": "Ugbo anyị nke abụọ",
+          "alt": "Ubi akụrụ akụ n’ugbo nke abụọ, nkwụ dị n’azụ"
+        }
+      }
+    },
+    "questions": {
+      "title": "Ajụjụ a na-ajụkarị",
+      "items": {
+        "order": {
+          "question": "Kedu ka m ga-esi nye iwu?",
+          "answer": "Zitere anyị ozi na WhatsApp. Gwa anyị ihe ị chọrọ, ole na ebe ị nọ. Anyị ga-aza gị ọnụ ahịa na ihe dị."
+        },
+        "markets": {
+          "question": "Ebee ka m ga-azụta ihe ubi unu?",
+          "answer": "Ndị ahịa na-ere ihe ubi anyị n’Ahịa Bodija, Ahịa Ogere na Ahịa Oja Oba n’Ibadan. Ị nwekwara ike inye anyị iwu na WhatsApp."
+        },
+        "visit": {
+          "question": "Enwere m ike ịhụ ụlọ tupu m kpebie?",
+          "answer": "Ee. Họrọ ụlọ n’ibe Urikas Real Estate ma hazie nleta na WhatsApp."
+        },
+        "price": {
+          "question": "Kedu ka m ga-esi nweta ọnụ ahịa owuwu ụlọ?",
+          "answer": "Mepee ibe Urikas Construction Company ma zaa ajụjụ ole na ole. Ọ ga-akwadebe ozi WhatsApp ka i zipu."
+        },
+        "where": {
+          "question": "Ebee ka unu nọ?",
+          "answer": "Anyị nọ n’Ibadan, Naịjirịa. Ibe Urikas Farm na-egosi ugbo anyị abụọ na map."
+        }
+      }
+    }
+  },
+  "iceHaven": {
+    "nav": {
+      "ice-blocks": "Akpụrụmmiri",
+      "delivery": "Mbute",
+      "how-to-order": "Nye iwu",
+      "businesses": "Azụmahịa",
+      "contact": "Kpọtụrụ anyị"
+    },
+    "hero": {
+      "title": "Akpụrụmmiri maka ụlọ ma ọ bụ azụmahịa gị",
+      "body": "Anyị na-eme akpụrụmmiri ma jiri ụgbọala anyị butere gị ya, n’ụtụtụ ma ọ bụ n’ehihie.",
+      "action": "Họrọ oge mbute",
+      "message": "Ndewo Urikas Ice-Haven, achọrọ m inye iwu akpụrụmmiri.",
+      "photoAlt": "Nnukwu akpụrụmmiri"
+    },
+    "blocks": {
+      "title": "Akpụrụmmiri anyị",
+      "body": "Jiri ya mee ka nri na ihe ọṅụṅụ jụọ oyi n’ụlọ, n’oriri ma ọ bụ n’ụlọ ahịa gị. Gwa anyị ihe ị chọrọ ka ọ jụọ oyi, anyị ga-enyere gị aka ịhọrọ ole ị ga-ewere.",
+      "facts": {
+        "size": {
+          "label": "Nha na ibu",
+          "todo": "TODO: block sizes"
+        },
+        "price": {
+          "label": "Ọnụ ahịa",
+          "todo": "TODO: price per block"
+        },
+        "availability": {
+          "label": "Ọ dị ka ọ dịghị",
+          "todo": "TODO: availability"
+        }
+      }
+    },
+    "delivery": {
+      "title": "Akpụrụmmiri na-agbaze, ya mere ị na-ahọrọ oge",
+      "body": "Họrọ oge dabara gị. Anyị na gị ga-ekwekọrịta oge ahụ na WhatsApp.",
+      "slots": {
+        "morning": {
+          "title": "Ụtụtụ",
+          "hours": "TODO: morning hours",
+          "action": "Rịọ ka e bute ya n’ụtụtụ",
+          "message": "Ndewo Urikas Ice-Haven, achọrọ m ka e butere m akpụrụmmiri n’ụtụtụ."
+        },
+        "afternoon": {
+          "title": "Ehihie",
+          "hours": "TODO: afternoon hours",
+          "action": "Rịọ ka e bute ya n’ehihie",
+          "message": "Ndewo Urikas Ice-Haven, achọrọ m ka e butere m akpụrụmmiri n’ehihie."
+        }
+      },
+      "areas": "Ebe anyị na-ebute ya:",
+      "areasTodo": "TODO: delivery areas and fees"
+    },
+    "howToOrder": {
+      "title": "Otu esi enye iwu",
+      "steps": {
+        "amount": {
+          "title": "Gụọ ole ị chọrọ",
+          "body": "Kpebie akpụrụmmiri ole ị chọrọ, na ụbọchị ole."
+        },
+        "time": {
+          "title": "Họrọ oge",
+          "body": "Họrọ ụtụtụ ma ọ bụ ehihie, mgbe mmadụ ga-anọ nara ya."
+        },
+        "message": {
+          "title": "Zitere anyị ozi",
+          "body": "Degara anyị na WhatsApp ma tinye adreesị gị. Anyị ga-akwado ọnụ ahịa, oge na otu ị ga-esi kwụọ ụgwọ."
+        }
+      }
+    },
+    "businesses": {
+      "title": "Ị chọrọ akpụrụmmiri maka azụmahịa gị?",
+      "body": "Gwa anyị akpụrụmmiri ole ị chọrọ na ugboro ole. Anyị ga-agwa gị ihe anyị nwere ike ibute na ọnụ ahịa ya.",
+      "message": "Ndewo Urikas Ice-Haven, enwere m azụmahịa, achọrọ m ọnụ ahịa akpụrụmmiri.",
+      "photoAlt": "Karama mmiri n’ime akpụrụmmiri e gweriri egweri n’ahịa"
+    },
+    "place": {
+      "title": "Ebe ị ga-ahụ anyị",
+      "body": "Zitere anyị ozi tupu ị bịa, ka akpụrụmmiri gị dị njikere.",
+      "todo": "TODO: address and opening hours"
+    },
+    "illustrationNote": "Foto ndị dị n’ibe a bụ ihe atụ. Foto nke anyị ga-anọchi ha.",
+    "questions": {
+      "title": "Ajụjụ a na-ajụkarị",
+      "items": {
+        "time": {
+          "question": "Olee mgbe unu na-ebute ya?",
+          "answer": "N’ụtụtụ ma ọ bụ n’ehihie. Ị na-ahọrọ, anyị na gị ekwekọrịta oge na WhatsApp."
+        },
+        "amount": {
+          "question": "Akpụrụmmiri ole ka m chọrọ?",
+          "answer": "Gwa anyị ihe ị chọrọ ka ọ jụọ oyi na ogologo oge ole. Anyị ga-enyere gị aka ịhọrọ."
+        },
+        "collect": {
+          "question": "Enwere m ike ịbịa were akpụrụmmiri m?",
+          "answer": "Ee. Zitere anyị ozi tupu ị bịa, ka akpụrụmmiri gị dị njikere."
+        },
+        "regular": {
+          "question": "Azụmahịa m ọ nwere ike inye iwu mgbe niile?",
+          "answer": "Ee, jụọ anyị. Gwa anyị akpụrụmmiri ole ị chọrọ na ugboro ole. Anyị ga-agwa gị ihe anyị nwere ike ibute na ọnụ ahịa ya."
+        },
+        "pay": {
+          "question": "Kedu ka m ga-esi kwụọ ụgwọ?",
+          "answer": "Anyị ga-agwa gị otu ị ga-esi kwụọ ụgwọ na WhatsApp, mgbe anyị kwadoro iwu gị."
+        }
+      }
+    },
+    "ask": {
+      "title": "Kwadebe arịrịọ akpụrụmmiri gị",
+      "body": "Zaa nke ị nwere ike. Ozi WhatsApp gị ga-ede onwe ya.",
+      "intro": "Ndewo Urikas Ice-Haven, achọrọ m inye iwu akpụrụmmiri.",
+      "fields": {
+        "use": {
+          "label": "Gịnị ka akpụrụmmiri ahụ bụ maka ya?",
+          "short": "Maka",
+          "options": {
+            "home": "Ụlọ m",
+            "party": "Oriri",
+            "business": "Azụmahịa m"
+          }
+        },
+        "often": {
+          "label": "Ugboro ole ka ị chọrọ ya?",
+          "short": "Ugboro ole",
+          "options": {
+            "once": "Naanị otu ugboro",
+            "week": "Kwa izu",
+            "day": "Kwa ụbọchị"
+          }
+        },
+        "blocks": {
+          "label": "Akpụrụmmiri ole? Ọ bụrụ na ị maghị, hapụ ya oghere, anyị ga-enyere gị aka.",
+          "short": "Akpụrụmmiri"
+        },
+        "keepCold": {
+          "label": "Gịnị ka ị chọrọ ka ọ jụọ oyi?",
+          "short": "Ihe ga-ajụ oyi",
+          "options": {
+            "drinks": "Ihe ọṅụṅụ",
+            "food": "Nri",
+            "fish": "Azụ ma ọ bụ anụ",
+            "other": "Ihe ọzọ"
+          }
+        },
+        "day": {
+          "label": "Kedu ụbọchị ị chọrọ ya?",
+          "short": "Ụbọchị",
+          "placeholder": "Dịka ọmụmaatụ, Satọdee"
+        },
+        "time": {
+          "label": "Kedu oge n’ụbọchị ahụ?",
+          "short": "Oge",
+          "options": {
+            "morning": "Ụtụtụ",
+            "afternoon": "Ehihie",
+            "any": "Oge ọ bụla"
+          }
+        },
+        "receive": {
+          "label": "Kedu ka ị chọrọ isi nweta akpụrụmmiri gị?",
+          "short": "Otu m ga-esi nweta ya",
+          "options": {
+            "delivery": "Buteere m ya",
+            "collect": "Aga m abịa were ya"
+          }
+        },
+        "place": {
+          "label": "Ebee ka anyị ga-ebute ya?",
+          "short": "Ebe",
+          "placeholder": "Obodo, mpaghara na okporo ụzọ"
+        }
+      }
+    }
+  },
+  "examplePhoto": {
+    "label": "Foto ihe atụ"
+  },
+  "realEstate": {
+    "nav": {
+      "to-rent": "Ịgbazite",
+      "to-buy": "Ịzụta",
+      "visit": "Nleta",
+      "contact": "Kpọtụrụ anyị"
+    },
+    "hero": {
+      "title": "Chọta ụlọ ịgbazite ma ọ bụ ịzụta",
+      "body": "Gwa anyị ihe ị na-achọ n’Ibadan, leta ụlọ ahụ tupu i kpebie.",
+      "choices": {
+        "rent": "Gbazite",
+        "buy": "Zụta"
+      }
+    },
+    "listings": {
+      "rent": {
+        "title": "Ụlọ ịgbazite",
+        "body": "Tụlee mpaghara, ọnụọgụ ime ụlọ na ọnụ ahịa nke ụlọ ọ bụla.",
+        "example": "Ihe atụ ụlọ ịgbazite",
+        "message": "Ndewo Urikas Real Estate, ana m achọ ụlọ m ga-agbazite. Kedu nke m nwere ike ileta?"
+      },
+      "sale": {
+        "title": "Ụlọ ịzụta",
+        "body": "A na-ewepụ ụlọ n’ibe a ozugbo e rere ya.",
+        "example": "Ihe atụ ụlọ a na-ere ere",
+        "message": "Ndewo Urikas Real Estate, ana m achọ ụlọ m ga-azụta. Kedu nke m nwere ike ileta?"
+      },
+      "visit": "Hazie nleta",
+      "empty": "Enweghị ụlọ dị ugbu a. Zitere anyị ozi ka ị mata nke na-abịa.",
+      "facts": {
+        "area": {
+          "label": "Mpaghara",
+          "todo": "TODO: area"
+        },
+        "bedrooms": {
+          "label": "Ime ụlọ",
+          "todo": "TODO: number"
+        },
+        "price": {
+          "label": "Ọnụ ahịa",
+          "todo": "TODO: price"
+        }
+      },
+      "photoAlt": {
+        "smallHouse": "Obere ụlọ nwere elu ụlọ taịlị na ọnụ ụzọ ámá",
+        "street": "Okporo ụzọ dị n’etiti ụlọ ndị ọcha",
+        "courtyardHouse": "Nnukwu ụlọ gbara ogige gburugburu, nwere nkwụ",
+        "whiteHouse": "Ụlọ ọcha nwere ahịhịa na nkwụ"
+      },
+      "rooms": {
+        "outside": {
+          "label": "Èzí"
+        },
+        "living": {
+          "label": "Palọ",
+          "alt": "Ihe atụ palọ"
+        },
+        "kitchen": {
+          "label": "Usekwu",
+          "alt": "Ihe atụ usekwu"
+        },
+        "bedroom": {
+          "label": "Ime ụlọ",
+          "alt": "Ihe atụ ime ụlọ ihi ụra"
+        }
+      }
+    },
+    "visit": {
+      "title": "Otu esi ahazi nleta",
+      "steps": {
+        "choose": {
+          "title": "Họrọ ụlọ",
+          "body": "Lee ụlọ ịgbazite ma ọ bụ ịzụta, họrọ nke masịrị gị."
+        },
+        "message": {
+          "title": "Zitere anyị ozi",
+          "body": "Degara anyị na WhatsApp. Anyị ga-agwa gị ma ụlọ ahụ ka dị, anyị na gị ekwekọrịta ụbọchị."
+        },
+        "visit": {
+          "title": "Jiri anya gị hụ ya",
+          "body": "Leta ụlọ ahụ ma jụọ ajụjụ gị tupu i kpebie."
+        }
+      }
+    },
+    "search": {
+      "title": "Gwa anyị ihe ị chọrọ",
+      "body": "Zaa nke ị nwere ike. Ozi WhatsApp gị ga-ede onwe ya.",
+      "intro": "Ndewo Urikas Real Estate, ana m achọ ụlọ.",
+      "offer": {
+        "label": "Ịgbazite ma ọ bụ ịzụta",
+        "rent": "Ịgbazite",
+        "buy": "Ịzụta"
+      },
+      "bedrooms": {
+        "label": "Ime ụlọ",
+        "more": "4 ma ọ bụ karịa"
+      },
+      "area": {
+        "label": "Mpaghara",
+        "placeholder": "Kedu akụkụ Ibadan?"
+      },
+      "rentBudget": "Ego m nwere maka mgbazinye",
+      "buyBudget": "Ego m nwere iji zụta",
+      "perYear": "kwa afọ",
+      "perMonth": "kwa ọnwa",
+      "questions": {
+        "label": "Achọrọ m ịma maka",
+        "water": "Mmiri",
+        "power": "Ọkụ eletrik",
+        "road": "Ụzọ ruru ya",
+        "parking": "Ebe ọdụdọ ụgbọala",
+        "papers": "Akwụkwọ ụlọ"
+      }
+    },
+    "areas": {
+      "title": "Anyị bi n’Ibadan",
+      "body": "Gwa anyị akụkụ obodo masịrị gị, anyị ga-agwa gị ihe anyị nwere.",
+      "todo": "TODO: areas of the city we cover",
+      "caption": "Bodija, Ibadan",
+      "photoAlt": "Bodija, mpaghara dị n’Ibadan, site n’elu"
+    },
+    "illustrationNote": "Foto ụlọ na ime ụlọ dị n’ibe a bụ ihe atụ. Ha abụghị ụlọ anyị, ime ụlọ ndị ahụ esighịkwa n’otu ụlọ. Foto nke anyị ga-anọchi ha.",
+    "questions": {
+      "title": "Ajụjụ a na-ajụkarị",
+      "items": {
+        "visit": {
+          "question": "Enwere m ike ileta tupu m kpebie?",
+          "answer": "Ee. Zitere anyị ozi na WhatsApp, anyị na gị ekwekọrịta ụbọchị."
+        },
+        "available": {
+          "question": "Ụlọ ahụ ọ ka dị?",
+          "answer": "Jụọ anyị na WhatsApp tupu ị bịa. Anyị ga-agwa gị ma ọ ka dị."
+        },
+        "ask": {
+          "question": "Gịnị ka m ga-ajụ tupu nleta?",
+          "answer": "Jụọ maka mmiri, ọkụ eletrik, ụzọ, ebe ọdụdọ ụgbọala na akwụkwọ ụlọ. Ị nwere ike itinye ajụjụ ndị a n’ozi gị n’ibe a."
+        },
+        "none": {
+          "question": "Ọ bụrụ na enweghị ụlọ dabara m?",
+          "answer": "Gwa anyị ime ụlọ ole ị chọrọ, mpaghara masịrị gị na ego i nwere. Anyị ga-aza gị na WhatsApp."
+        }
+      }
+    }
+  },
+  "construction": {
+    "nav": {
+      "services": "Ọrụ anyị",
+      "projects": "Ihe anyị wuru",
+      "quote": "Jụọ ọnụ ahịa",
+      "contact": "Kpọtụrụ anyị"
+    },
+    "hero": {
+      "title": "Ka anyị wuoro gị ihe ọzọ ị chọrọ",
+      "body": "Urikas Construction Company na-ewuru ndị ahịa ụlọ n’Ibadan. Gwa anyị maka ọrụ gị ma jụọ ọnụ ahịa.",
+      "action": "Otu ị ga-esi nweta ọnụ ahịa",
+      "message": "Ndewo Urikas Construction Company, achọrọ m ọnụ ahịa maka ọrụ owuwu ụlọ.",
+      "photoAlt": "Ụlọ elu konkriti a na-ewu ewu"
+    },
+    "services": {
+      "title": "Site n’atụmatụ ruo n’agba",
+      "body": "Owuwu ụlọ na-agafe n’ọtụtụ ọkwa. Gwa anyị ebe nke gị ruru, na ihe ị chọrọ ọzọ.",
+      "todo": "TODO: confirm the services we offer",
+      "items": {
+        "plans": {
+          "title": "Atụmatụ ụlọ",
+          "body": "Nhazi ime ụlọ na nha ụlọ ahụ, na mbụ n’akwụkwọ."
+        },
+        "walls": {
+          "title": "Ntọala na mgbidi",
+          "body": "Ntọala, ogidi na mgbidi blọk na-ebu ihe ndị ọzọ niile."
+        },
+        "roof": {
+          "title": "Elu ụlọ",
+          "body": "Osisi elu ụlọ na ihe mkpuchi na-egbochi mmiri ozuzo."
+        },
+        "paint": {
+          "title": "Mmecha",
+          "body": "Nte mgbidi, taịlị na agba, n’ime na n’èzí."
+        }
+      }
+    },
+    "projects": {
+      "title": "Ihe ndị anyị wuru",
+      "body": "Foto ụlọ ndị anyị wuchara ga-adị ebe a, site na nkwenye onye ahịa ọ bụla.",
+      "todo": "TODO: project, place and year",
+      "photoAlt": {
+        "brickHouse": "Ụlọ brik e wuchara ewucha nwere elu ụlọ zink",
+        "twoFloors": "Ụlọ elu brik a na-ewu ewu",
+        "smallBuilding": "Obere ụlọ brik tupu e tee ya",
+        "modernHouse": "Nnukwu ụlọ ọgbara ọhụrụ nwere nkwụ na ahịhịa",
+        "upperFloor": "Ndị ọrụ na-arụ ọrụ n’elu ụlọ"
+      }
+    },
+    "quote": {
+      "title": "Otu ị ga-esi nweta ọnụ ahịa",
+      "steps": {
+        "describe": {
+          "title": "Kọwaa ọrụ gị",
+          "body": "Gwa anyị ihe ị chọrọ iwu ma ọ bụ imezi, na ebe ọ dị."
+        },
+        "talk": {
+          "title": "Ka anyị kparịta ya",
+          "body": "Zipu atụmatụ ma ọ bụ foto gị na WhatsApp ma i nwere ha. Anyị ga-ajụ ihe anyị kwesịrị ịma."
+        },
+        "price": {
+          "title": "Nata ọnụ ahịa gị",
+          "body": "Anyị ga-ezitere gị ọnụ ahịa. Ị ga-ekpebi ma ị chọrọ ịga n’ihu."
+        }
+      }
+    },
+    "ask": {
+      "intro": "Ndewo Urikas Construction Company, achọrọ m ọnụ ahịa.",
+      "title": "Kwadebe arịrịọ gị",
+      "body": "Malite n’ọrụ gị. Azịza gị ga-ekpebi ajụjụ ndị na-esonụ, ozi WhatsApp gị ga-ede onwe ya.",
+      "photoAlt": "Atụmatụ ụlọ na ubi e ji aka see, n’elu tebụl osisi",
+      "fields": {
+        "work": {
+          "label": "Gịnị bụ ọrụ ị chọrọ?",
+          "short": "Ọrụ",
+          "options": {
+            "house": "Ụlọ ọhụrụ",
+            "extension": "Mgbakwunye",
+            "repairs": "Ndozi",
+            "other": "Ihe ọzọ"
+          }
+        },
+        "stage": {
+          "label": "Ebee ka i ruru ugbu a?",
+          "short": "Ọkwa",
+          "options": {
+            "idea": "Naanị echiche",
+            "land": "Enwere m ala",
+            "started": "Ọrụ amalitela"
+          }
+        },
+        "landSize": {
+          "label": "Kedu ka ala ahụ hà?",
+          "short": "Nha ala"
+        },
+        "built": {
+          "label": "Gịnị ka e wuru?",
+          "short": "Ihe e wurula",
+          "options": {
+            "foundation": "Ntọala",
+            "walls": "Mgbidi",
+            "slab": "Dekin konkriti",
+            "roof": "Elu ụlọ"
+          }
+        },
+        "houseType": {
+          "label": "Kedu ụdị ụlọ?",
+          "short": "Ụdị ụlọ",
+          "options": {
+            "bungalow": "Ụlọ ala (bungalow)",
+            "duplex": "Duplex",
+            "flats": "Ụlọ nwere ọtụtụ flat",
+            "unsure": "Amabeghị m"
+          }
+        },
+        "flats": {
+          "label": "Flat ole?",
+          "short": "Ọnụọgụ flat",
+          "options": {
+            "two": "2",
+            "three": "3",
+            "four": "4",
+            "more": "Karịrị 4"
+          }
+        },
+        "bedrooms": {
+          "label": "Ime ụlọ ole?",
+          "short": "Ime ụlọ",
+          "options": {
+            "two": "1 ma ọ bụ 2",
+            "three": "3",
+            "four": "4",
+            "more": "5 ma ọ bụ karịa"
+          }
+        },
+        "add": {
+          "label": "Gịnị ka ị chọrọ itinye?",
+          "short": "Ihe a ga-etinye",
+          "options": {
+            "bedroom": "Ime ụlọ",
+            "kitchen": "Usekwu",
+            "bathroom": "Ụlọ ịsa ahụ",
+            "floor": "Ụlọ elu ọzọ",
+            "shop": "Ụlọ ahịa",
+            "garage": "Ụlọ ụgbọala"
+          }
+        },
+        "roomCount": {
+          "label": "Ime ụlọ ole ka ị chọrọ itinye?",
+          "short": "Ime ụlọ a ga-etinye",
+          "options": {
+            "one": "1",
+            "two": "2",
+            "more": "3 ma ọ bụ karịa"
+          }
+        },
+        "currentFloors": {
+          "label": "Ụlọ elu ole ka ụlọ ahụ nwere ugbu a?",
+          "short": "Ụlọ elu dị ugbu a",
+          "options": {
+            "ground": "Naanị ala ala",
+            "one": "1 ụlọ elu",
+            "more": "2 ụlọ elu ma ọ bụ karịa"
+          }
+        },
+        "currentRoof": {
+          "label": "Gịnị dị n’elu ụlọ ahụ ugbu a?",
+          "short": "Ihe dị n’elu",
+          "options": {
+            "slab": "Dekin konkriti",
+            "sheets": "Zink",
+            "unsure": "Amaghị m"
+          }
+        },
+        "extensionSize": {
+          "label": "Kedu ka mgbakwunye ahụ ga-aha?",
+          "short": "Nha mgbakwunye"
+        },
+        "repair": {
+          "label": "Gịnị chọrọ ndozi?",
+          "short": "Ihe a ga-edozi",
+          "options": {
+            "roof": "Elu ụlọ",
+            "walls": "Mgbidi",
+            "floor": "Ala ma ọ bụ taịlị",
+            "plumbing": "Ọrụ mmiri",
+            "electricity": "Ọkụ eletrik",
+            "doors": "Ụzọ ma ọ bụ windo",
+            "paint": "Agba"
+          }
+        },
+        "roofProblem": {
+          "label": "Gịnị mere elu ụlọ ahụ?",
+          "short": "Elu ụlọ",
+          "options": {
+            "leak": "Ọ na-ehihi mmiri",
+            "sheets": "Zink mebiri emebi",
+            "wood": "Osisi mebiri emebi",
+            "replace": "Achọrọ m elu ụlọ ọhụrụ"
+          }
+        },
+        "wallProblem": {
+          "label": "Gịnị mere mgbidi ahụ?",
+          "short": "Mgbidi",
+          "options": {
+            "cracks": "Mgbawa",
+            "damp": "Mmiri mmiri",
+            "plaster": "Nte na-ada",
+            "fallen": "Otu mgbidi adaala"
+          }
+        },
+        "plumbingProblem": {
+          "label": "Gịnị mere ọrụ mmiri ahụ?",
+          "short": "Ọrụ mmiri",
+          "options": {
+            "leak": "Mmiri na-ehihi",
+            "blocked": "Ọkpọkọ kpọchiri",
+            "noWater": "Enweghị mmiri",
+            "newBathroom": "Achọrọ m ụlọ ịsa ahụ ọhụrụ"
+          }
+        },
+        "electricityProblem": {
+          "label": "Gịnị mere ọkụ eletrik ahụ?",
+          "short": "Ọkụ eletrik",
+          "options": {
+            "noPower": "Enweghị ọkụ n’ụfọdụ ime ụlọ",
+            "sockets": "Sọketi ma ọ bụ bọlbụ",
+            "rewire": "Ekwesịrị ịgbanwe waya niile"
+          }
+        },
+        "paintArea": {
+          "label": "Ebee ka ị chọrọ ite agba?",
+          "short": "Agba",
+          "options": {
+            "inside": "Ime",
+            "outside": "Èzí"
+          }
+        },
+        "urgency": {
+          "label": "Ọ dị ngwa?",
+          "short": "Ịdị ngwa",
+          "options": {
+            "now": "Ọ dị ezigbo ngwa",
+            "month": "N’ọnwa a",
+            "wait": "Ọ nwere ike ichere"
+          }
+        },
+        "description": {
+          "label": "Gịnị ka ị chọrọ iwu?",
+          "short": "Nkọwa",
+          "placeholder": "Dịka ọmụmaatụ, ogige, ụlọ ahịa ma ọ bụ ụlọ nkwakọba"
+        },
+        "start": {
+          "label": "Olee mgbe ị chọrọ ịmalite?",
+          "short": "Mmalite",
+          "options": {
+            "soon": "Ngwa ngwa o kwere mee",
+            "months": "N’ime ọnwa 3 na-abịa",
+            "year": "N’afọ a ma ọ bụ ma emechaa",
+            "unsure": "Amabeghị m"
+          }
+        },
+        "place": {
+          "label": "Ebee ka ọ dị?",
+          "short": "Ebe",
+          "placeholder": "Obodo na mpaghara"
+        },
+        "budget": {
+          "label": "I nwere ego i zubere?",
+          "short": "Ego m nwere"
+        },
+        "ready": {
+          "label": "Gịnị ka ị nwere ike izitere anyị na WhatsApp?",
+          "short": "Enwere m ike izipu",
+          "options": {
+            "plan": "Atụmatụ ma ọ bụ eserese",
+            "photos": "Foto",
+            "measurements": "Nha"
+          }
+        }
+      }
+    },
+    "areas": {
+      "title": "Ebe anyị na-ewu ụlọ",
+      "body": "Anyị bi n’Ibadan.",
+      "todo": "TODO: cities and areas we cover, office address"
+    },
+    "illustrationNote": "Foto niile dị n’ibe a bụ ihe atụ. Ha abụghị ebe anyị na-ewu ụlọ. Foto nke anyị ga-anọchi ha.",
+    "stages": {
+      "title": "Hụ ka ụlọ si apụta",
+      "body": "Bugharịa bọtịnụ ahụ ka ị hụ ọkwa ọ bụla. Foto ndị ahụ na-egosi ụlọ dị iche iche.",
+      "slider": "Ọkwa owuwu ụlọ",
+      "items": {
+        "walls": {
+          "title": "Mgbidi",
+          "body": "Mgbidi na-ebili, konkriti dị n’elu ụzọ na windo.",
+          "alt": "Mgbidi brik nwere konkriti n’ebe a na-ewu ụlọ"
+        },
+        "roof": {
+          "title": "Elu ụlọ",
+          "body": "Osisi na-enye elu ụlọ ọdịdị ya tupu e kpuchie ya.",
+          "alt": "Ụlọ brik na osisi elu ụlọ ya"
+        },
+        "plaster": {
+          "title": "Nte mgbidi",
+          "body": "E kpuchiela elu ụlọ, a na-ete mgbidi.",
+          "alt": "Ụlọ e mechara elu ya ma tee mgbidi ya, ọrụ ka na-aga"
+        },
+        "finished": {
+          "title": "Agwụla",
+          "body": "Ụzọ, windo na agba. E mesịa, a na-ehicha ebe ahụ.",
+          "alt": "Ụlọ ntụ ntụ nwere elu ụlọ zink akwụkwọ ndụ"
+        }
+      }
+    },
+    "questions": {
+      "title": "Ajụjụ a na-ajụkarị",
+      "items": {
+        "price": {
+          "question": "Kedu ka m ga-esi nweta ọnụ ahịa?",
+          "answer": "Zaa ajụjụ ndị dị n’ibe a. Ha ga-akwadebe ozi WhatsApp ka i zipu, anyị ga-ajụkwa ihe anyị kwesịrị ịma."
+        },
+        "plan": {
+          "question": "Ekwesịrị m ibu ụzọ nwee atụmatụ?",
+          "answer": "Mba. Ọ bụrụ na i nwere atụmatụ, eserese ma ọ bụ foto, zipu ha na WhatsApp. Ma ọ bụghị ya, kọwaa ọrụ gị."
+        },
+        "repairs": {
+          "question": "Enwere m ike ịrịọ naanị ndozi?",
+          "answer": "Ee. Họrọ “Ndozi” n’ajụjụ ndị ahụ, gwazie anyị ihe chọrọ ọrụ."
+        },
+        "decide": {
+          "question": "Ọ bụ iwu ka m nabata ọnụ ahịa ahụ?",
+          "answer": "Mba. Anyị ga-ezitere gị ọnụ ahịa, ị ga-ekpebi ma ị chọrọ ịga n’ihu."
+        }
+      }
+    }
+  },
+  "messageBuilder": {
+    "labels": {
+      "preview": "Ozi gị",
+      "send": "Zipu na WhatsApp",
+      "privacy": "Webụsaịtị a anaghị echekwa azịza gị. WhatsApp ga-emepe na ozi ahụ, gị onwe gị ga-ezipu ya.",
+      "length": "Ogologo",
+      "width": "Obosara",
+      "number": "Ọnụọgụ",
+      "amount": "Ego kacha elu"
+    },
+    "units": {
+      "feet": "ụkwụ",
+      "metres": "mita",
+      "plots": "plọt",
+      "blocks": "blọk"
+    }
+  }
+}
